@@ -1,0 +1,29 @@
+// @ts-check
+import { defineConfig } from 'astro/config';
+import starlight from '@astrojs/starlight';
+
+// On GitHub Actions, derive the GitHub Pages URL and base path from the repository
+// (e.g. https://<user>.github.io/Playbook_MSc/). Locally the site is served from "/".
+const [owner, repo] = (process.env.GITHUB_REPOSITORY ?? '').split('/');
+
+export default defineConfig({
+	site: owner ? `https://${owner}.github.io` : undefined,
+	base: repo ? `/${repo}` : '/',
+	integrations: [
+		starlight({
+			title: 'Playbook Digitale Transformation',
+			description:
+				'Wiederverwendbarer Leitfaden für Transformationsprojekte – MSc Digital Government, BFH',
+			defaultLocale: 'root',
+			locales: {
+				root: { label: 'Deutsch', lang: 'de' },
+			},
+			customCss: ['./src/styles/custom.css'],
+			sidebar: [
+				{ label: 'Einstieg', items: [{ label: 'Übersicht', link: '/' }] },
+				{ label: 'Kapitel', items: [{ autogenerate: { directory: 'kapitel' } }] },
+				{ label: 'Theorie', collapsed: true, items: [{ autogenerate: { directory: 'theorie' } }] },
+			],
+		}),
+	],
+});

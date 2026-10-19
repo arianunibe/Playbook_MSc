@@ -1,0 +1,148 @@
+---
+/**
+ * Interactive milestone checklist for a chapter.
+ * Progress is stored in the visitor's browser (localStorage) – no server, no tracking.
+ *
+ * Usage in an .mdx chapter:
+ *   <Milestones id="kapitel-01" items={['Auftrag geklärt', 'Stakeholder identifiziert']} />
+ */
+interface Props {
+	/** Unique, stable key for this chapter. Changing it resets saved progress. */
+	id: string;
+	items: string[];
+	title?: string;
+}
+
+const { id, items, title = 'Meilensteine' } = Astro.props;
+---
+
+<section class="milestones not-content" data-milestones={id}>
+	<header>
+		<h3>{title}</h3>
+		<span class="count" aria-live="polite">0 / {items.length}</span>
+	</header>
+	<progress max={items.length} value="0"></progress>
+	<ul>
+		{
+			items.map((item, i) => (
+				<li>
+					<label>
+						<input type="checkbox" data-index={i} />
+						<span>{item}</span>
+					</label>
+				</li>
+			))
+		}
+	</ul>
+	<button type="button" class="reset">Zurücksetzen</button>
+</section>
+
+<script>
+	const PREFIX = 'playbook:milestones:';
+
+	function load(key: string): number[] {
+		try {
+			return JSON.parse(localStorage.getItem(PREFIX + key) ?? '[]');
+		} catch {
+			return [];
+		}
+	}
+
+	function save(key: string, done: number[]) {
+		try {
+			localStorage.setItem(PREFIX + key, JSON.stringify(done));
+		} catch {
+			// Storage unavailable (private mode etc.) – checklist still works for this visit.
+		}
+	}
+
+	for (const root of document.querySelectorAll<HTMLElement>('[data-milestones]')) {
+		const key = root.dataset.milestones!;
+		const boxes = [...root.querySelectorAll<HTMLInputElement>('input[type="checkbox"]')];
+		const bar = root.querySelector('progress')!;
+		const count = root.querySelector('.count')!;
+
+		const update = () => {
+			const done = boxes.filter((b) => b.checked).map((b) => Number(b.dataset.index));
+			bar.value = done.length;
+			count.textContent = `${done.length} / ${boxes.length}`;
+			root.classList.toggle('complete', done.length === boxes.length);
+			save(key, done);
+		};
+
+		const saved = new Set(load(key));
+		boxes.forEach((b) => (b.checked = saved.has(Number(b.dataset.index))));
+		boxes.forEach((b) => b.addEventListener('change', update));
+		root.querySelector('.reset')!.addEventListener('click', () => {
+			boxes.forEach((b) => (b.checked = false));
+			update();
+		});
+		update();
+	}
+</script>
+
+<style>
+	.milestones {
+		margin-block: 2rem;
+		padding: 1rem 1.25rem;
+		border: 1px solid var(--sl-color-gray-5);
+		border-left: 4px solid var(--sl-color-accent);
+		border-radius: 0.5rem;
+		background: var(--sl-color-gray-7, var(--sl-color-gray-6));
+	}
+	.milestones.complete {
+		border-left-color: var(--sl-color-green);
+	}
+	header {
+		display: flex;
+		justify-content: space-between;
+		align-items: baseline;
+		gap: 1rem;
+	}
+	h3 {
+		margin: 0;
+		font-size: var(--sl-text-lg);
+	}
+	.count {
+		font-variant-numeric: tabular-nums;
+		color: var(--sl-color-gray-3);
+	}
+	progress {
+		width: 100%;
+		height: 0.5rem;
+		margin-block: 0.75rem;
+		accent-color: var(--sl-color-accent);
+	}
+	ul {
+		list-style: none;
+		padding: 0;
+		margin: 0;
+	}
+	li + li {
+		margin-top: 0.4rem;
+	}
+	label {
+		display: flex;
+		gap: 0.6rem;
+		align-items: flex-start;
+		cursor: pointer;
+	}
+	input {
+		margin-top: 0.3rem;
+		accent-color: var(--sl-color-accent);
+	}
+	input:checked + span {
+		color: var(--sl-color-gray-3);
+		text-decoration: line-through;
+	}
+	.reset {
+		margin-top: 1rem;
+		font-size: var(--sl-text-sm);
+		background: none;
+		border: 1px solid var(--sl-color-gray-5);
+		border-radius: 0.25rem;
+		padding: 0.2rem 0.6rem;
+		color: var(--sl-color-gray-2);
+		cursor: pointer;
+	}
+</style>
