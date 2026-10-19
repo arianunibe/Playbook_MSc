@@ -1,6 +1,6 @@
 # Playbook Digitale Transformation
 
-Ein wiederverwendbarer Leitfaden für Projekte der digitalen Transformation – entstanden im Kurs
+Ein wiederverwendbarer Leitfaden für Projekte der digitalen Transformation im Wissensmanagement – entstanden im Kurs
 *Grundlagen Transformation* des MSc Digital Government (BFH).
 
 Das Playbook enthält:

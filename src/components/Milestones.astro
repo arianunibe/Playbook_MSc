@@ -5,15 +5,23 @@
  *
  * Usage in an .mdx chapter:
  *   <Milestones id="kapitel-01" items={['Auftrag geklärt', 'Stakeholder identifiziert']} />
+ *
+ * An item can also carry details (e.g. completion criteria) shown below its label:
+ *   { label: 'Zielbild formuliert', details: ['Abgeschlossen, wenn …'] }
  */
+type Item = string | { label: string; details?: string[] };
+
 interface Props {
 	/** Unique, stable key for this chapter. Changing it resets saved progress. */
 	id: string;
-	items: string[];
+	items: Item[];
 	title?: string;
 }
 
-const { id, items, title = 'Meilensteine' } = Astro.props;
+const { id, items: rawItems, title = 'Meilensteine' } = Astro.props;
+const items = rawItems.map((item) =>
+	typeof item === 'string' ? { label: item, details: [] } : { details: [], ...item },
+);
 ---
 
 <section class="milestones not-content" data-milestones={id}>
@@ -28,8 +36,13 @@ const { id, items, title = 'Meilensteine' } = Astro.props;
 				<li>
 					<label>
 						<input type="checkbox" data-index={i} />
-						<span>{item}</span>
+						<span>{item.label}</span>
 					</label>
+					{item.details.length > 0 && (
+						<ul class="details">
+							{item.details.map((detail) => <li>{detail}</li>)}
+						</ul>
+					)}
 				</li>
 			))
 		}
@@ -134,6 +147,15 @@ const { id, items, title = 'Meilensteine' } = Astro.props;
 	input:checked + span {
 		color: var(--sl-color-gray-3);
 		text-decoration: line-through;
+	}
+	.details {
+		list-style: disc;
+		margin: 0.25rem 0 0 2.4rem;
+		font-size: var(--sl-text-sm);
+		color: var(--sl-color-gray-2);
+	}
+	.details li + li {
+		margin-top: 0.15rem;
 	}
 	.reset {
 		margin-top: 1rem;

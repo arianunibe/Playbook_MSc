@@ -11,9 +11,9 @@ export default defineConfig({
 	base: repo ? `/${repo}` : '/',
 	integrations: [
 		starlight({
-			title: 'Playbook Digitale Transformation',
+			title: 'Playbook Digitale Transformation im Wissensmanagement',
 			description:
-				'Wiederverwendbarer Leitfaden für Transformationsprojekte – MSc Digital Government, BFH',
+				'Wiederverwendbarer Leitfaden für Transformationsprojekte im Wissensmanagement – MSc Digital Government, BFH',
 			defaultLocale: 'root',
 			locales: {
 				root: { label: 'Deutsch', lang: 'de' },

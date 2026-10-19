@@ -1,19 +1,43 @@
 ---
-title: Playbook Digitale Transformation
-description: Schritt-für-Schritt-Leitfaden für Transformationsprojekte in der öffentlichen Verwaltung.
+title: Playbook Digitale Transformation im Wissensmanagement
+description: Schritt-für-Schritt-Leitfaden für Projekte der digitalen Transformation im Wissensmanagement.
 template: splash
 hero:
-  tagline: Ein wiederverwendbarer Leitfaden für Projekte der digitalen Transformation – mit Schritt-für-Schritt-Anleitung, verlinkter Theorie und Meilensteinen pro Kapitel.
+  tagline: Ein wiederverwendbarer Leitfaden für Projekte der digitalen Transformation im Wissensmanagement – mit Schritt-für-Schritt-Anleitung, verlinkter Theorie und Meilensteinen pro Kapitel.
   actions:
-    - text: Zum ersten Kapitel
-      link: kapitel/anlass/
+    - text: Zum Kapitel Zielbild
+      link: kapitel/zielbild/
       icon: right-arrow
-    - text: Theorie
-      link: theorie/beispieltheorie/
-      variant: minimal
+    - text: Zum Kapitel Werteversprechen
+      link: kapitel/werteversprechen/
+      icon: right-arrow
+      variant: secondary
 ---
 
-import { Card, CardGrid } from '@astrojs/starlight/components';
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+:::caution[Work in Progress]
+Dieses Playbook entsteht schrittweise im Kurs *Grundlagen Transformation* des MSc Digital Government (BFH). Die Kapitel werden laufend ergänzt; noch nicht ausgearbeitete Kapitel sind als Entwurf markiert.
+:::
+
+## Für die Bewertung
+
+Per 18. Oktober 2026 sind die folgenden zwei Kapitel ausgearbeitet:
+
+<CardGrid>
+	<LinkCard
+		title="4. Zielbild"
+		href="kapitel/zielbild/"
+		description="Ziel, Wirkung und Leitplanken der Transformation festlegen."
+	/>
+	<LinkCard
+		title="5. Werteversprechen"
+		href="kapitel/werteversprechen/"
+		description="Klären, welchen Nutzen die Transformation für wen stiftet."
+	/>
+</CardGrid>
+
+## Aufbau des Playbooks
 
 <CardGrid>
 	<Card title="Schritt für Schritt" icon="list-format">
