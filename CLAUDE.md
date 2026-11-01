@@ -29,13 +29,17 @@ Decisions made:
 - Chapter is called "Zielbild" (not "Vision / Zielbild").
 - Sentence limit for the Zielbild: "höchstens drei Sätzen".
 - Werteversprechen formula ends "unter Wahrung der [nicht verhandelbaren Anforderungen]"; the price section uses "Zusicherung".
-- Course term is "Value Wheel" (Schwartz); Hedonismus deliberately left out.
+- Course term is "Value Wheel" (Schwartz); Hedonismus is included (staff happiness matters; changed Nov 2026 after feedback).
+- Text Claude drafts in `konzept/` is wrapped in `<!-- ▼ CLAUDE NEU -->` / `<!-- ▲ CLAUDE -->` markers so the user can edit it.
 - `konzept/` may be public.
 
 ## Open points
 
-- Zielbild: "Werkzeuge & Vorlagen" and "Quellen" are still empty (user is researching Stakeholder-Map,
-  Transformations-Canvas). Section is hidden on the web page until filled.
+- Feedback from Christian Geiger (23 Oct 2026, `konzept/Feedback_chapter1&2.txt`) is worked into both chapters
+  (Nov 2026). Still open from it: graphics (user does them), chapter 3 Stakeholder (user is writing it).
+- Zielbild: Werkzeuge & Vorlagen still lacks Stakeholder-Map and Transformations-Canvas (user researching).
+- Map strategies table (eng einbinden / zufriedenstellen / …) has no source yet; usually attributed to Johnson &
+  Scholes' version of Mendelow's matrix. Settle in chapter 3.
 - Werteversprechen: what happens to groups that don't get their own value proposition (optional).
 - Cosmetic: browser tab on the overview shows the site title twice.
 - Later the playbook will be shaped by a real-world case and the repo may go private. GitHub Pages on a private
