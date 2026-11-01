@@ -61,7 +61,7 @@ Der Kreis ist ein Kontinuum. Benachbarte Werte lassen sich gleichzeitig verfolge
 | Bewahrung (Sicherheit, Konformität, Tradition) | Die gewohnte Ablage geht verloren, Fehler werden sichtbar | klare Regeln, nichts geht verloren, Übergangsphase |
 | Offenheit für Veränderung (Selbststeuerung, Stimulation) | Die eigene Ordnung wird fremdbestimmt | Struktur gemeinsam gestalten |
 | Selbstverstärkung (Erfolg, Macht) | Wer Wissen teilt, wird ersetzbar | Beiträge sichtbar machen, z.B. als verantwortliche Person |
-| Selbsttranszendenz (Wohltätigkeit, Universalismus) | kaum eine Sorge, oft der stärkste Antrieb | Teilen als Unterstützung für das Team betonen |
+| Selbsttranszendenz (Wohlwollen, Universalismus) | kaum eine Sorge, oft der stärkste Antrieb | Teilen als Unterstützung für das Team betonen |
 | Hedonismus (Freude, Genuss) | Zusätzlicher Aufwand und Frust durch eine ungewohnte Ablage | weniger Suchfrust, einfache Bedienung, erste Erfolge früh sichtbar machen |
 
 Hedonismus wird bewusst miteinbezogen, da die Zufriedenheit der Mitarbeitenden im Wissensmanagement ein relevanter Faktor ist. Wer sich beim Suchen und Ablegen ärgert, umgeht das System.
