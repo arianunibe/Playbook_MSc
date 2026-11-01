@@ -7,3 +7,6 @@ dist/
 Thumbs.db
 .vscode/*
 !.vscode/extensions.json
+
+# Reviewer feedback (contains personal names, not for the public repo)
+konzept/Feedback_*.txt
