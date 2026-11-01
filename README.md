@@ -39,7 +39,7 @@ npm run build     # statische Seite nach dist/
 - **Neues Kapitel:** `src/content/docs/kapitel/titel.mdx` anlegen (Vorlage: ein bestehendes Kapitel kopieren).
   Reihenfolge über `sidebar.order` im Frontmatter. Dateinamen ohne Nummer, damit Links stabil bleiben, wenn Kapitel umsortiert werden.
 - **Neue Theorieseite:** `src/content/docs/theorie/titel.md` anlegen.
-- **Bilder:** in `src/assets/images/` ablegen und relativ einbinden, z. B. `![Beschreibung](../../../assets/images/bild.png)`.
+- **Bilder/Diagramme:** in `src/assets/images/` ablegen. In Kapiteln (`.mdx`) über die Komponente `Figure` einbinden (Alt-Text und Bildunterschrift), in Theorieseiten (`.md`) als Markdown-Bild, z. B. `![Beschreibung](../../../assets/images/bild.png)`.
 - **Meilensteine:** im Kapitel die Komponente `<Milestones id="titel" items={[...]} />` verwenden.
   Die `id` nicht mehr ändern, sonst geht gespeicherter Fortschritt verloren.
 

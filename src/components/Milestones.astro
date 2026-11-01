@@ -87,6 +87,7 @@ const items = rawItems.map((item) =>
 		boxes.forEach((b) => (b.checked = saved.has(Number(b.dataset.index))));
 		boxes.forEach((b) => b.addEventListener('change', update));
 		root.querySelector('.reset')!.addEventListener('click', () => {
+			if (!confirm('Fortschritt dieser Checkliste zurücksetzen?')) return;
 			boxes.forEach((b) => (b.checked = false));
 			update();
 		});

@@ -1,6 +1,7 @@
 ---
 title: Beispieltheorie
 description: Vorlage für eine Theorieseite.
+draft: true
 ---
 
 Theorieseiten sind kurz und erklären ein Konzept, auf das ein oder mehrere Kapitel verweisen.

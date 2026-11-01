@@ -1,4 +1,4 @@
-**Decsription of Project: Playbook for MSc Digital Government in the Course "Grundlagen Transformation"**
+**Description of Project: Playbook for MSc Digital Government in the Course "Grundlagen Transformation"**
 
 
 
@@ -6,7 +6,7 @@ The goal for this project is to create a webapplication containing a playbook fo
 
 
 
-It will be a reuusable guideline for transformation processes. 
+It will be a reusable guideline for transformation processes. 
 
 
 

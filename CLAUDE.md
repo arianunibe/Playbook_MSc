@@ -18,30 +18,49 @@ Playbook for digital transformation in **knowledge management** projects, writte
 Build: Node isn't on the Git Bash PATH; run npm from PowerShell after
 `$env:Path = [Environment]::GetEnvironmentVariable('Path','Machine') + ';' + [Environment]::GetEnvironmentVariable('Path','User')`.
 
-## Status (19 Oct 2026)
+## Status (1 Nov 2026)
 
 - Done and live: **4. Zielbild** and **5. Werteversprechen** (part due 18 Oct 2026).
-- Overview page: knowledge-management focus, "Work in Progress" note, links professors to these two chapters.
+- Overview page: knowledge-management focus, "Work in Progress" note, links professors to these two chapters,
+  audience/usage paragraph (public administration, chapters build on each other, iteration is expected).
 - Other 8 chapters are placeholders (`Entwurf`). Chapter list is a first draft and may change.
 - Chapter 3 "Anspruchsgruppen & Stakeholder" owns the Stakeholder-Map; Zielbild and Werteversprechen refer to it.
+- Full consistency review done (1 Nov 2026); fixes applied to both chapters, overview, README, SVGs.
+- First theory page exists: `theorie/wertekreis-schwartz.md` (linked from Werteversprechen); `beispieltheorie.md`
+  is `draft: true` (hidden on the live site).
 
 Decisions made:
 - Chapter is called "Zielbild" (not "Vision / Zielbild").
 - Sentence limit for the Zielbild: "höchstens drei Sätzen".
 - Werteversprechen formula ends "unter Wahrung der [nicht verhandelbaren Anforderungen]"; the price section uses "Zusicherung".
 - Course term is "Value Wheel" (Schwartz); Hedonismus is included (staff happiness matters; changed Nov 2026 after feedback).
+- Schwartz labels use the standard German terms: **Selbsterhöhung** (not Selbstverstärkung) and **Leistung**
+  (not Erfolg) – in text and SVGs (decided 1 Nov 2026).
+- The four criteria of a good Werteversprechen are called **Gütekriterien** (renamed from Qualitätsmerkmale to
+  avoid collision with the Zielbild's Qualitätsmerkmale).
+- The measurement chain is Qualitätsmerkmal → überprüfbare Anforderung → Indikator; explained in the Zielbild text.
+- Example table in Werteversprechen has a "Preis und Zusicherung" column.
+- Framing is "öffentliche Organisation" (public sector incl. universities), **not** "öffentliche Verwaltung":
+  the user's examples come from their work at a public university; a verwaltungs-only framing falls short
+  (decided 1 Nov 2026). The overview names the university origin of the running example.
 - Text Claude drafts in `konzept/` is wrapped in `<!-- ▼ CLAUDE NEU -->` / `<!-- ▲ CLAUDE -->` markers so the user can edit it.
 - `konzept/` may be public.
 
 ## Open points
 
 - Feedback from Christian Geiger (23 Oct 2026, `konzept/Feedback_chapter1&2.txt`) is worked into both chapters
-  (Nov 2026). Still open from it: graphics (user does them), chapter 3 Stakeholder (user is writing it).
-- Zielbild: Werkzeuge & Vorlagen still lacks Stakeholder-Map and Transformations-Canvas (user researching).
-- Map strategies table (eng einbinden / zufriedenstellen / …) has no source yet; usually attributed to Johnson &
-  Scholes' version of Mendelow's matrix. Settle in chapter 3.
-- Werteversprechen: what happens to groups that don't get their own value proposition (optional).
-- Cosmetic: browser tab on the overview shows the site title twice.
+  (Nov 2026). Still open from it: chapter 3 Stakeholder (user is writing it).
+- Diagrams: eight SVGs from `konzept/grafiken-briefing.md` are in `src/assets/images/`, embedded via
+  `src/components/Figure.astro` (alt + caption). Nos. 7 (Ablauf Zielbild) and 8 (Stakeholder-Map, sits in the
+  chapter-3 placeholder) added 1 Nov 2026. Awaiting the user's review.
+- Transformations-Canvas: removed from the Zielbild milestone for now (user still researching); re-add to
+  milestone 1 and Werkzeuge & Vorlagen once settled.
+- Map strategies table (eng einbinden / zufriedenstellen / …): the map itself is now provisionally cited as
+  "nach Mendelow, 1981"; the strategies' source is still to settle in chapter 3 (Johnson & Scholes?).
+- Chapter numbers are hardcoded in titles AND inside `formel-bausteine.svg` ("Kap. 3", "Kap. 4") – update the SVG
+  too if chapters are renumbered.
+- Printable/downloadable templates (Zielbild-Canvas as PDF, Werteversprechen table) would strengthen the tool
+  character – proposed, not yet decided.
 - Later the playbook will be shaped by a real-world case and the repo may go private. GitHub Pages on a private
   repo needs a paid plan (GitHub Education is free with unibe.ch) – otherwise the site goes offline. Alternative:
   a separate private repo for the case material.

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 604" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" role="img" aria-labelledby="title">
+  <title id="title">Ablauf Zielbild</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#888"/>
+    </marker>
+  </defs>
+
+  <!-- Meilensteine 1 und 2 (über der ersten Reihe) -->
+  <g font-size="18" fill="#1a1a1a" text-anchor="middle">
+    <rect x="20" y="20" width="226" height="86" rx="8" fill="#e3ecf7" stroke="#3b6fb6" stroke-width="2"/>
+    <text x="133" y="46" font-weight="700">Meilenstein 1</text>
+    <text x="133" y="72">Ausgangslage</text>
+    <text x="133" y="96">verstanden</text>
+
+    <rect x="287" y="20" width="493" height="86" rx="8" fill="#ddf0ee" stroke="#2a9d8f" stroke-width="2"/>
+    <text x="533" y="56" font-weight="700">Meilenstein 2</text>
+    <text x="533" y="84">Zielbild formuliert</text>
+  </g>
+
+  <!-- Pfeile -->
+  <g stroke="#888" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <line x1="248" y1="178" x2="283" y2="178"/>
+    <line x1="515" y1="178" x2="550" y2="178"/>
+    <polyline points="600,240 600,270 133,270 133,298"/>
+    <line x1="248" y1="362" x2="283" y2="362"/>
+  </g>
+  <g stroke="#888" stroke-width="2" fill="none" stroke-dasharray="6 5" marker-end="url(#arrow)">
+    <line x1="515" y1="362" x2="550" y2="362"/>
+    <line x1="734" y1="298" x2="734" y2="244"/>
+  </g>
+
+  <!-- Schritte, erste Reihe -->
+  <g font-size="18" fill="#1a1a1a">
+    <rect x="20" y="118" width="226" height="120" rx="8" fill="#e3ecf7" stroke="#3b6fb6" stroke-width="2"/>
+    <circle cx="46" cy="146" r="14" fill="#3b6fb6"/>
+    <text x="46" y="152" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+    <text x="68" y="153" font-size="20" font-weight="700">Ausgangslage</text>
+    <text x="40" y="190">Probleme erfassen,</text>
+    <text x="40" y="216">Gruppen einordnen</text>
+
+    <rect x="287" y="118" width="226" height="120" rx="8" fill="#ddf0ee" stroke="#2a9d8f" stroke-width="2"/>
+    <circle cx="313" cy="146" r="14" fill="#2a9d8f"/>
+    <text x="313" y="152" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+    <text x="335" y="153" font-size="20" font-weight="700">Bausteine</text>
+    <text x="307" y="190">vom Ist-Zustand zu den</text>
+    <text x="307" y="216">Qualitätsmerkmalen</text>
+
+    <rect x="554" y="118" width="226" height="120" rx="8" fill="#ddf0ee" stroke="#2a9d8f" stroke-width="2"/>
+    <circle cx="580" cy="146" r="14" fill="#2a9d8f"/>
+    <text x="580" y="152" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+    <text x="602" y="153" font-size="20" font-weight="700">Kurzform</text>
+    <text x="574" y="190">höchstens drei Sätze,</text>
+    <text x="574" y="216">keine Lösung</text>
+  </g>
+
+  <!-- Schritte, zweite Reihe -->
+  <g font-size="18" fill="#1a1a1a">
+    <rect x="20" y="302" width="226" height="120" rx="8" fill="#fbecd3" stroke="#e9a23b" stroke-width="2"/>
+    <circle cx="46" cy="330" r="14" fill="#c27c12"/>
+    <text x="46" y="336" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+    <text x="68" y="337" font-size="20" font-weight="700">Messung</text>
+    <text x="40" y="374">Merkmal → Anforderung</text>
+    <text x="40" y="400">→ Indikator</text>
+
+    <rect x="287" y="302" width="226" height="120" rx="8" fill="#f6e0db" stroke="#c8553d" stroke-width="2"/>
+    <circle cx="313" cy="330" r="14" fill="#c8553d"/>
+    <text x="313" y="336" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+    <text x="335" y="337" font-size="20" font-weight="700">Verabschieden</text>
+    <text x="307" y="374">Freigabe und</text>
+    <text x="307" y="400">Review-Termin</text>
+
+    <rect x="554" y="302" width="226" height="120" rx="8" fill="#f6e0db" stroke="#c8553d" stroke-width="2" stroke-dasharray="6 5"/>
+    <text x="574" y="348">nach dem Review</text>
+    <text x="574" y="374">bei Bedarf</text>
+    <text x="574" y="400">anpassen</text>
+  </g>
+
+  <!-- Meilensteine 3 und 4 (unter der zweiten Reihe) -->
+  <g font-size="18" fill="#1a1a1a" text-anchor="middle">
+    <rect x="20" y="498" width="226" height="86" rx="8" fill="#fbecd3" stroke="#e9a23b" stroke-width="2"/>
+    <text x="133" y="524" font-weight="700">Meilenstein 3</text>
+    <text x="133" y="550">Zielbild</text>
+    <text x="133" y="574">operationalisiert</text>
+
+    <rect x="287" y="498" width="226" height="86" rx="8" fill="#f6e0db" stroke="#c8553d" stroke-width="2"/>
+    <text x="400" y="524" font-weight="700">Meilenstein 4</text>
+    <text x="400" y="550">Zielbild geprüft und</text>
+    <text x="400" y="574">verabschiedet</text>
+  </g>
+</svg>
