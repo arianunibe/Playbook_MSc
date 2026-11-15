@@ -64,6 +64,12 @@ Decisions made:
 - konzept/ skeletons for chapters 6–10 (16 Nov 2026) are Claude drafts: Ziel der Phase, Hilfen, step outline,
   milestone ideas, theory candidates. Theory candidates (Stacey/Cynefin, HERMES, AKV/RACI, Prosci/ADKAR, Kotter,
   Lewin, Schein) are unverified suggestions – check against course material before citing; APA + link check applies.
+- Chapter 7 Governance & Rollen: full konzept draft written 16 Nov 2026 from the user's five literature summaries
+  in `C:\Users\aerus\organized\Order\University\Grundlagen Transformation\Literature\md` (Hegele & Stoll 2026
+  Sammelband, HERMES 2022, SAFe 6.0, Singler & Guenduez 2025, PM-Guide video 2020 – all governance-focused).
+  Awaiting the user's edit before transfer to the .mdx. Open in the draft: Sammelband chapter titles/initials
+  to complete from the PDF; escalation deadlines are Claude's suggestions, not sourced; video claims could be
+  additionally backed by PRINCE2/PMI. Chapters 6, 8, 9, 10 still have no sources.
 - Feedback from Christian Geiger (23 Oct 2026, `konzept/Feedback_chapter1&2.txt`) is worked into both chapters
   (Nov 2026). Still open from it: chapter 3 Stakeholder (user is writing it).
 - Diagrams: eight SVGs from `konzept/grafiken-briefing.md` are in `src/assets/images/`, embedded via
