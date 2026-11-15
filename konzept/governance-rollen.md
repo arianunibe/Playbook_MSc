@@ -31,7 +31,7 @@ Ob das Steuerungsgremium selbst entscheidet oder nur empfiehlt, ist eine Gestalt
 
 Ergänzend hat sich ein informelles **Sounding Board** bewährt: wichtige Stakeholder, die kein formales Gremium bilden, aber Wissen einbringen, auf Abhängigkeiten hinweisen und Erkenntnisse in ihre Bereiche zurücktragen (Andres & Meyer, 2026). Die Besetzung ergibt sich direkt aus der Stakeholder-Map (Kapitel 3): Gruppen im Feld «zufriedenstellen» oder «informieren» finden hier einen Ort, ohne die Steuerung zu verlangsamen.
 
-Beispiel: Bei der Neuorganisation der Ablage ist die Abteilungsleiterin Auftraggeberin. Ein eigener Lenkungsausschuss lohnt sich bei dieser Grösse nicht – sie übernimmt dessen Funktion allein, aber mit einem festen, protokollierten Steuerungstermin pro Monat, damit Entscheidungen nachvollziehbar bleiben (The Project Management Guide, 2020). Die Leitungsrunde der Abteilung dient als Sounding Board.
+Beispiel: Bei der Neuorganisation der Ablage ist die Abteilungsleiterin Auftraggeberin. Ein eigener Lenkungsausschuss lohnt sich bei dieser Grösse nicht – sie übernimmt dessen Funktion allein, aber mit einem festen, protokollierten Steuerungstermin pro Monat, damit Entscheidungen nachvollziehbar bleiben. Die Leitungsrunde der Abteilung dient als Sounding Board.
 
 ### Rollen und AKV
 
@@ -57,7 +57,7 @@ Beispiel: Im Ablage-Projekt ist die Abteilungsleiterin Auftraggeberin, eine Mita
 
 ### Handlungsspielraum: was das Team ohne Rückfrage darf
 
-AKV regeln nicht nur, wer nach oben entscheidet, sondern auch den Freiraum nach unten. Unklarheit über den eigenen Spielraum hemmt Veränderung genauso wie fehlender Spielraum: Mitarbeitende brauchen die ausdrückliche – subjektive und objektive – Erlaubnis, Dinge anders zu machen (Singler & Guenduez, 2025, S. 395–396). Deshalb hält der Projektauftrag ausdrücklich fest, was das Team ohne Rückfrage darf, zum Beispiel Pilotgruppen auswählen, die Ordnerstruktur ausprobieren und anpassen oder Arbeitsinstrumente wählen.
+AKV regeln nicht nur, wer nach oben entscheidet, sondern auch den Freiraum nach unten. Unklarheit über den eigenen Spielraum hemmt Veränderung genauso wie fehlender Spielraum: Mitarbeitende brauchen die ausdrückliche – subjektive und objektive – Erlaubnis, Dinge anders zu machen (Singler & Guenduez, 2025, S. 395–396). Deshalb hält der Projektauftrag ausdrücklich fest, was das Team ohne Rückfrage darf, zum Beispiel Pilotgruppen auswählen, die Ablagestruktur ausprobieren und anpassen oder Arbeitsinstrumente wählen.
 
 Als Faustregel gilt: Entscheidungen werden dort getroffen, wo das Wissen liegt. Zentral bleiben nur Entscheide, die strategisch und übergreifend sind (Scaled Agile, Inc., 2023). Zwei Grenzen sind dabei offen zu benennen: Rechtlich nicht delegierbare Führungsaufgaben (Personalrecht, Unterschriften, Beurteilungen) bleiben bei der Linie (Wiesmann, 2026), und Routineaufgaben mit hoher Anforderung an Rechtssicherheit gehören bewusst nicht ins Experimentierfeld (Kirklies & Neumann, 2026).
 
@@ -69,11 +69,11 @@ Eskalation ist kein Versagen, sondern ein Führungsinstrument: Ein Problem, das 
 2. **Projektleitung → Auftraggeber:in:** Was ausserhalb des Mandats der Projektleitung liegt (Umfang, Budget, Konflikte zwischen Bereichen), entscheidet die Auftraggeberin, beraten durch das Steuerungsgremium.
 3. **Auftraggeber:in → Leitung der Organisation:** Was ausserhalb ihrer Kompetenzordnung liegt, eskaliert sie an die Leitung (Schweizerische Bundeskanzlei, 2023, S. 122, 148).
 
-Da HERMES weder Fristen noch Auslöser vorgibt, ergänzt das Playbook beides: Jede Stufe entscheidet innert einer vereinbarten Frist (z. B. fünf Arbeitstage) oder reicht weiter – liegen lassen ist keine Option.
+Da HERMES weder Fristen noch Auslöser vorgibt, ergänzen wir beides: Jede Stufe entscheidet innert einer vereinbarten Frist (z. B. fünf Arbeitstage) oder reicht weiter – liegen lassen ist keine Option.
 
-Zwei Ergänzungen aus der Praxis machen Eskalation verträglicher: Erstens lassen sich viele Eskalationen vermeiden, wenn Prioritäten und Abhängigkeiten in regelmässigen, gemeinsamen Planungsformaten verhandelt werden statt in Einzel-Eskalationen, die stets Gewinner und Verlierer erzeugen (Keiser & Heimrich, 2026; Scaled Agile, Inc., 2026). Zweitens braucht es ein eigenes Format für Konflikte zwischen Projekt und Linie, wenn die Zuständigkeiten über Rollen statt über eine Umstrukturierung geregelt werden – genau dort entstehen die Spannungen (Andres & Meyer, 2026).
+Zwei Ergänzungen aus der Praxis machen Eskalation verträglicher. Erstens lassen sich viele Eskalationen vermeiden, wenn Prioritäten und Abhängigkeiten in regelmässigen, gemeinsamen Planungsformaten verhandelt werden statt in Einzel-Eskalationen, die stets Gewinner und Verlierer erzeugen (Keiser & Heimrich, 2026; Scaled Agile, Inc., 2026). Zweitens braucht es ein eigenes Format für Konflikte zwischen Projekt und Linie, wenn die Zuständigkeiten über Rollen statt über eine Umstrukturierung geregelt werden – genau dort entstehen die Spannungen (Andres & Meyer, 2026).
 
-Beispiel: Wie tief die Ordnerstruktur gegliedert wird, entscheidet das Team selbst. Dass eine Gruppe ihre Ablagepflicht ablehnt, bespricht die Projektleiterin mit der betroffenen Gruppenleitung; kommt keine Einigung zustande, entscheidet die Abteilungsleiterin innert zwei Wochen – und das Team weiss von Anfang an, dass dieser Weg so vorgesehen ist.
+Beispiel: Wie tief die Ablagestruktur gegliedert wird, entscheidet das Team selbst. Dass eine Gruppe ihre Ablagepflicht ablehnt, bespricht die Projektleiterin mit der betroffenen Gruppenleitung; kommt keine Einigung zustande, entscheidet die Abteilungsleiterin innert zwei Wochen – und das Team weiss von Anfang an, dass dieser Weg so vorgesehen ist.
 
 ### Projekt und Linie
 
@@ -82,6 +82,8 @@ Governance im Projekt ersetzt die Linie nicht: Linienvorgesetzte bleiben trotz a
 Für eine Transformation im Wissensmanagement lohnt sich ein zweiter Blick auf Formate, die Steuerung und Wissensfluss verbinden: Communities of Practice für den informellen Austausch über Abteilungsgrenzen, Kompetenzzentren als gebündelte Anlaufstelle für Expertise und verbindliche Fachzirkel (Gilden) mit Standardagenda und Ergebnissicherung (Huber & Stoll, 2026; Keiser & Heimrich, 2026). Sie sind zugleich Governance-Baustein und Wissensmanagement-Instrument – und damit ein Stück der Lösung, die das Vorhaben anstrebt.
 
 ## Meilensteine und Anwendung
+
+Diese Meilensteine dienen als Hilfe zur Selbsteinschätzung, ob die Governance trägt. Der Test ist einfach: Wenn für die nächste anstehende Entscheidung sofort klar ist, wer sie trifft und bis wann – und niemand zweiter sie genehmigen muss –, ist die Governance brauchbar.
 
 1. **Gremien definiert**
 - Auftraggeber:in ist benannt (eine Person, nicht zugleich Projektleitung); Steuerungsgremium mit Mitgliedern, Takt und Stimmrecht ist festgelegt – oder bei kleinen Vorhaben ein fester, protokollierter Steuerungstermin mit der Auftraggeberin.
@@ -102,28 +104,17 @@ Für eine Transformation im Wissensmanagement lohnt sich ein zweiter Blick auf F
 
 ## Quellen
 
-- Andres, X., & Meyer, B. (2026). [Kapiteltitel gemäss PDF ergänzen – Fallstudie Energieversorger ewz]. In Y. Hegele & A. Stoll (Hrsg.), *Agiles Arbeiten im öffentlichen Sektor: Erfahrungen aus Deutschland, Österreich und der Schweiz* (S. 309–322). Springer VS. https://doi.org/10.1007/978-3-658-48296-1_17
-- Hegele, Y. (2026). [Kapiteltitel gemäss PDF ergänzen – Kompetenzpools] (S. 283–291). https://doi.org/10.1007/978-3-658-48296-1_15
-- Herrmann, [Initiale]. (2026). [Kapiteltitel gemäss PDF ergänzen – SAFe im Kanton Zürich] (S. 271–282). https://doi.org/10.1007/978-3-658-48296-1_14
-- Huber, [Initiale], & Stoll, A. (2026). [Kapiteltitel gemäss PDF ergänzen – Hochschulverwaltung ZHAW] (S. 293–307). https://doi.org/10.1007/978-3-658-48296-1_16
-- Keiser, [Initiale], & Heimrich, [Initiale]. (2026). [Kapiteltitel gemäss PDF ergänzen – ISC-EJPD] (S. 255–270). https://doi.org/10.1007/978-3-658-48296-1_13
+- Andres, S., & Meyer, B. (2026). Agile Transformation bei einem Energieversorger – mit agilen Methoden zu mehr Kundenzentrierung und Zusammenarbeit. In Y. Hegele & A. Stoll (Hrsg.), *Agiles Arbeiten im öffentlichen Sektor* (S. 309–322). Springer VS. https://doi.org/10.1007/978-3-658-48296-1_17
+- Hegele, Y. (2026). Agile Teamstrukturen: Die Einführung von Kompetenzpools in einer kantonalen Geoinformationsstelle. In Y. Hegele & A. Stoll (Hrsg.), *Agiles Arbeiten im öffentlichen Sektor* (S. 283–291). Springer VS. https://doi.org/10.1007/978-3-658-48296-1_15
+- Herrmann, S. (2026). Einsatz des Scaled Agile Frameworks für die Entwicklung digitaler Verwaltungsleistungen – Rollen und Erfolgsfaktoren. In Y. Hegele & A. Stoll (Hrsg.), *Agiles Arbeiten im öffentlichen Sektor* (S. 271–282). Springer VS. https://doi.org/10.1007/978-3-658-48296-1_14
+- Huber, A., & Stoll, A. (2026). «Our Agile Way» – Agile Transformation in der Hochschulverwaltung. In Y. Hegele & A. Stoll (Hrsg.), *Agiles Arbeiten im öffentlichen Sektor* (S. 293–307). Springer VS. https://doi.org/10.1007/978-3-658-48296-1_16
+- Keiser, M., & Heimrich, S. (2026). Agile Transformation im IT-Service Center des Eidgenössischen Justiz- und Polizeidepartements (ISC-EJPD). In Y. Hegele & A. Stoll (Hrsg.), *Agiles Arbeiten im öffentlichen Sektor* (S. 255–270). Springer VS. https://doi.org/10.1007/978-3-658-48296-1_13
 - Kirklies, P.-C., & Neumann, O. (2026). Die Übersetzung von Agilität in die öffentliche Verwaltung: Kultur, Governance oder Methode? In Y. Hegele & A. Stoll (Hrsg.), *Agiles Arbeiten im öffentlichen Sektor* (S. 41–66). Springer VS. https://doi.org/10.1007/978-3-658-48296-1_3
-- Kühler, [Initiale], Drathschmidt, [Initiale], & Grossmann, [Initiale]. (2026). [Kapiteltitel gemäss PDF ergänzen] (S. 67–87). https://doi.org/10.1007/978-3-658-48296-1_4
+- Kühler, J., Drathschmidt, N., & Großmann, D. (2026). Ich tue, also bin ich? Facetten und Auswirkungen von Agilität auf öffentliche Organisationen. In Y. Hegele & A. Stoll (Hrsg.), *Agiles Arbeiten im öffentlichen Sektor* (S. 67–87). Springer VS. https://doi.org/10.1007/978-3-658-48296-1_4
 - Scaled Agile, Inc. (2023, 4. Mai). *SAFe Lean-Agile principles*. SAFe 6.0. https://framework.scaledagile.com/safe-lean-agile-principles
 - Scaled Agile, Inc. (2026, 20. März). *ART sync*. SAFe 6.0. https://framework.scaledagile.com/art-sync
-- Schweizerische Bundeskanzlei. (2023). *HERMES Referenzhandbuch – Projektmanagement* (Ausgabe 2022, 1. Aufl.). Bundeskanzlei BK, Digitale Transformation und IKT-Lenkung.
+- Schweizerische Bundeskanzlei. (2023). *HERMES Referenzhandbuch – Projektmanagement* (Ausgabe 2022, 1. Aufl.). Bundeskanzlei BK, Digitale Transformation und IKT-Lenkung. https://www.hermes.admin.ch
 - Singler, S., & Guenduez, A. A. (2025). Barriers to public sector innovation in Switzerland: A phase-based investigation. *Australian Journal of Public Administration, 84*(2), 381–402. https://doi.org/10.1111/1467-8500.12639
 - The Project Management Guide. (2020, 4. September). *What is project governance?* [Video]. YouTube. https://www.youtube.com/watch?v=OlS7cqdPljw
-- Wiesmann, [Initiale]. (2026). [Kapiteltitel gemäss PDF ergänzen – Selbstverwaltung im SEM] (S. 241–254). https://doi.org/10.1007/978-3-658-48296-1_12
-
-<!-- Offene Punkte für dein Review:
-     1. Platzhalter [Kapiteltitel gemäss PDF ergänzen] und [Initiale] aus dem Sammelband-PDF vervollständigen
-        (die Zusammenfassung nennt nur Kurzbezeichnungen und Nachnamen).
-     2. Das Video (The Project Management Guide) ist ein Praxisvideo ohne wissenschaftlichen Anspruch – die
-        Zusammenfassung schlägt vor, die Aussagen (Board-Zusammensetzung = PRINCE2-Lenkungsausschuss) bei Bedarf
-        zusätzlich mit PRINCE2 oder PMI zu belegen. Aktuell stützt es: drei Funktionen, Gremiengrösse 4-6,
-        monatlicher protokollierter Sponsor-Termin.
-     3. Mögliche Grafiken: Eskalationstreppe (3 Stufen mit Auslösern/Fristen) und Gremienübersicht
-        (Sponsor - Steuerung - Team - Sounding Board). Falls gewünscht, ins grafiken-briefing.md aufnehmen.
-     4. Fristen-Vorschläge (5 Arbeitstage, 2 Wochen im Beispiel) sind von mir gesetzt, nicht aus den Quellen. -->
+- Wiesmann, A. (2026). Konzepte und Prinzipien der autonomen Organisation und Selbstverwaltung im Staatssekretariat für Migration. In Y. Hegele & A. Stoll (Hrsg.), *Agiles Arbeiten im öffentlichen Sektor* (S. 241–254). Springer VS. https://doi.org/10.1007/978-3-658-48296-1_12
 <!-- ▲ CLAUDE -->
