@@ -18,12 +18,16 @@ Playbook for digital transformation in **knowledge management** projects, writte
 Build: Node isn't on the Git Bash PATH; run npm from PowerShell after
 `$env:Path = [Environment]::GetEnvironmentVariable('Path','Machine') + ';' + [Environment]::GetEnvironmentVariable('Path','User')`.
 
-## Status (1 Nov 2026)
+## Status (16 Nov 2026)
 
 - Done and live: **4. Zielbild** and **5. Werteversprechen** (part due 18 Oct 2026).
 - Overview page: knowledge-management focus, "Work in Progress" note, links professors to these two chapters,
   audience/usage paragraph (public administration, chapters build on each other, iteration is expected).
-- Other 8 chapters are placeholders (`Entwurf`). Chapter list is a first draft and may change.
+- Chapter structure realigned (16 Nov 2026) to the course's list of ten "Hilfen" (Entscheidungs-/Gestaltungshilfen).
+  Visible chapters: 1 Anlass, 2 Kontext & Systemgrenzen, 3 Anspruchsgruppen & Stakeholder, 4 Zielbild,
+  5 Werteversprechen, 6 Projektorganisation & Vorgehen, 7 Governance & Rollen, 8 Phasen- & Meilensteinplanung,
+  9 Change Management, 10 Leadership & Kultur, 11 Indikatoren, Lernen und Anpassung. Chapters 6–10 are new
+  placeholders with konzept/ skeletons (CLAUDE markers) awaiting the user's rework.
 - Chapter 3 "Anspruchsgruppen & Stakeholder" owns the Stakeholder-Map; Zielbild and Werteversprechen refer to it.
 - Full consistency review done (1 Nov 2026); fixes applied to both chapters, overview, README, SVGs.
 - First theory page exists: `theorie/wertekreis-schwartz.md` (linked from Werteversprechen); `beispieltheorie.md`
@@ -45,9 +49,21 @@ Decisions made:
   (decided 1 Nov 2026). The overview names the university origin of the running example.
 - Text Claude drafts in `konzept/` is wrapped in `<!-- ▼ CLAUDE NEU -->` / `<!-- ▲ CLAUDE -->` markers so the user can edit it.
 - `konzept/` may be public.
+- Restructuring (16 Nov 2026): the ten course "Hilfen" map to chapters as follows – points 1+2 → ch. 6
+  Projektorganisation & Vorgehen; point 3 → ch. 7 Governance & Rollen (replaces "Umsetzungslogik und
+  Verantwortlichkeiten", file renamed to `governance-rollen.mdx`); point 4 → ch. 3 (in progress); point 5 → ch. 8
+  Phasen- & Meilensteinplanung; points 6+7+8 → ch. 9 Change Management; points 9+10 → ch. 10 Leadership & Kultur.
+  Numbers 3/4/5 stay stable (hardcoded in texts and `formel-bausteine.svg`); Indikatoren moved 10 → 11.
+- Public-Value-Dimensionen, Anforderungen & Gestaltungsprinzipien and Risiken & Zielkonflikte are hidden
+  (`draft: true`, numbers removed from titles), not deleted (16 Nov 2026). The two links to them in
+  Werteversprechen were replaced by link-free wordings (Meynhardt via Werkzeuge & Vorlagen; Zielkonflikte
+  resurface "bei der Planung der Umsetzung") – applied to both konzept and mdx.
 
 ## Open points
 
+- konzept/ skeletons for chapters 6–10 (16 Nov 2026) are Claude drafts: Ziel der Phase, Hilfen, step outline,
+  milestone ideas, theory candidates. Theory candidates (Stacey/Cynefin, HERMES, AKV/RACI, Prosci/ADKAR, Kotter,
+  Lewin, Schein) are unverified suggestions – check against course material before citing; APA + link check applies.
 - Feedback from Christian Geiger (23 Oct 2026, `konzept/Feedback_chapter1&2.txt`) is worked into both chapters
   (Nov 2026). Still open from it: chapter 3 Stakeholder (user is writing it).
 - Diagrams: eight SVGs from `konzept/grafiken-briefing.md` are in `src/assets/images/`, embedded via

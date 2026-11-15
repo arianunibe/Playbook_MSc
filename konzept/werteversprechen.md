@@ -73,7 +73,10 @@ Das Modell von Schwartz beschreibt Werte von Einzelpersonen. Es erklärt gut, we
 
 Deshalb ergänzen wir Schwartz: Für die einzelnen Anspruchsgruppen innerhalb der Organisation nutzen wir das Value Wheel. Für den Beitrag gegenüber der Öffentlichkeit nutzen wir das Public-Value-Modell nach Meynhardt (2009). Es leitet öffentliche Werte ebenfalls aus menschlichen Grundbedürfnissen ab und unterscheidet vier Dimensionen: moralisch-ethisch, politisch-sozial, utilitaristisch-instrumentell und hedonistisch-ästhetisch. Das Inventar von Jørgensen und Bozeman liefert dabei die konkreten öffentlichen Werte (etwa Rechtmässigkeit und Transparenz), Meynhardts Dimensionen ordnen sie für die Beurteilung. Dass auch hier eine hedonistische Dimension vorkommt, stützt den Entscheid, Hedonismus einzubeziehen.
 
-Im Werteversprechen zeigt sich der öffentliche Bezug im Gütekriterium «öffentlich verantwortbar». Die ausführliche Beurteilung erfolgt im Kapitel «Public-Value-Dimensionen».
+Im Werteversprechen zeigt sich der öffentliche Bezug im Gütekriterium «öffentlich verantwortbar».
+<!-- ▼ CLAUDE NEU -->
+Die vertiefte Beurteilung erfolgt mit dem Public-Value-Modell nach Meynhardt (siehe «Werkzeuge & Vorlagen»).
+<!-- ▲ CLAUDE -->
  
 
  
@@ -91,10 +94,13 @@ Jedes Versprechen hat einen Preis. Ein Versprechen, das nur Nutzen nennt, ist un
  
 Beispiel: Mitarbeitende finden schneller, was sie suchen, müssen ihre Dateien aber ablegen statt lokal zu behalten. Die als Ansprechpersonen benannten Mitarbeitenden übernehmen eine Pflegeaufgabe; die Leitung gibt dafür Zeit frei.
  
-Widersprechen sich die Versprechen zweier Gruppen, ist das ein Zielkonflikt. Entweder werden die Werteversprechen angepasst, oder es braucht eine Überarbeitung des Zielbildes. Zielkonflikte, die sich nicht auflösen lassen, halten wir fest und bearbeiten sie im Kapitel «Risiken und Zielkonflikte» weiter.
+Widersprechen sich die Versprechen zweier Gruppen, ist das ein Zielkonflikt. Entweder werden die Werteversprechen angepasst, oder es braucht eine Überarbeitung des Zielbildes.
+<!-- ▼ CLAUDE NEU -->
+Zielkonflikte, die sich nicht auflösen lassen, halten wir fest und nehmen sie bei der Planung der Umsetzung wieder auf.
+<!-- ▲ CLAUDE -->
 
 <!-- ▼ CLAUDE NEU -->
-Nicht jede Gruppe gewinnt. Verschlechtert die Transformation die Position einer Gruppe – etwa weil exklusives Wissen bisher Einfluss gesichert hat –, ist ein beschönigtes Versprechen wirkungslos. Stattdessen benennen wir den Verlust offen, suchen eine ehrliche Zusicherung (zum Beispiel eine neue, sichtbare Rolle als Wissensverantwortliche:r) und behandeln den verbleibenden Widerstand dort ebenfalls als Risiko.
+Nicht jede Gruppe gewinnt. Verschlechtert die Transformation die Position einer Gruppe – etwa weil exklusives Wissen bisher Einfluss gesichert hat –, ist ein beschönigtes Versprechen wirkungslos. Stattdessen benennen wir den Verlust offen, suchen eine ehrliche Zusicherung (zum Beispiel eine neue, sichtbare Rolle als Wissensverantwortliche:r) und behandeln den verbleibenden Widerstand ebenfalls als Risiko.
 <!-- ▲ CLAUDE -->
 
 ### Beispiel: Werteversprechen pro Anspruchsgruppe
