@@ -10,3 +10,9 @@ Thumbs.db
 
 # Reviewer feedback (contains personal names, not for the public repo)
 konzept/Feedback_*.txt
+
+# Other students' work and course slides (third-party, not for the public repo)
+examples/
+
+# Poster material (publication not decided by the user)
+Poster/

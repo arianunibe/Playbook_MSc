@@ -1,0 +1,113 @@
+---
+/**
+ * Chapter head of the reading view: guiding question, result, effort and links to neighbouring chapters.
+ *
+ * Usage in an .mdx chapter:
+ *   <ChapterHead
+ *     leitfrage="Wohin wollen wir?"
+ *     ergebnis="Zielbild in höchstens drei Sätzen"
+ *     aufwand="Workshop, 2 × 90 Min., Kernteam und Auftraggeberin"
+ *     bautAuf={[{ label: '2. Anspruchsgruppen', href: '../anspruchsgruppen-stakeholder/' }]}
+ *     liefertAn={[{ label: '4. Werteversprechen', href: '../werteversprechen/' }]}
+ *   />
+ */
+interface Link {
+	label: string;
+	href: string;
+}
+
+interface Props {
+	leitfrage: string;
+	ergebnis: string;
+	aufwand: string;
+	bautAuf?: Link[];
+	liefertAn?: Link[];
+}
+
+const { leitfrage, ergebnis, aufwand, bautAuf = [], liefertAn = [] } = Astro.props;
+---
+
+<section class="chapter-head not-content">
+	<p class="leitfrage">{leitfrage}</p>
+	<dl>
+		<div>
+			<dt>Ergebnis</dt>
+			<dd>{ergebnis}</dd>
+		</div>
+		<div>
+			<dt>Aufwand</dt>
+			<dd>{aufwand}</dd>
+		</div>
+		{
+			bautAuf.length > 0 && (
+				<div>
+					<dt>Baut auf</dt>
+					<dd>
+						{bautAuf.map((l, i) => (
+							<>
+								{i > 0 && ' · '}
+								<a href={l.href}>{l.label}</a>
+							</>
+						))}
+					</dd>
+				</div>
+			)
+		}
+		{
+			liefertAn.length > 0 && (
+				<div>
+					<dt>Liefert an</dt>
+					<dd>
+						{liefertAn.map((l, i) => (
+							<>
+								{i > 0 && ' · '}
+								<a href={l.href}>{l.label}</a>
+							</>
+						))}
+					</dd>
+				</div>
+			)
+		}
+	</dl>
+</section>
+
+<style>
+	.chapter-head {
+		margin-block: 1rem 2rem;
+		padding: 1rem 1.25rem;
+		border: 1px solid var(--sl-color-gray-5);
+		border-radius: 0.5rem;
+		background: var(--sl-color-gray-7, var(--sl-color-gray-6));
+	}
+	.leitfrage {
+		margin: 0 0 0.75rem;
+		font-size: var(--sl-text-xl);
+		font-weight: 600;
+		color: var(--sl-color-white);
+	}
+	dl {
+		display: grid;
+		gap: 0.4rem;
+		margin: 0;
+	}
+	dl > div {
+		display: grid;
+		grid-template-columns: 7rem 1fr;
+		gap: 0.75rem;
+	}
+	dt {
+		font-size: var(--sl-text-sm);
+		text-transform: uppercase;
+		letter-spacing: 0.04em;
+		color: var(--sl-color-gray-3);
+	}
+	dd {
+		margin: 0;
+	}
+	@media (max-width: 40rem) {
+		dl > div {
+			grid-template-columns: 1fr;
+			gap: 0;
+		}
+	}
+</style>

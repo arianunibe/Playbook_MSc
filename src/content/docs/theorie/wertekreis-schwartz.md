@@ -21,6 +21,6 @@ Eine Veränderung spricht immer bestimmte Werte an – und kann damit die gegen�
 
 ## Verwendet in
 
-- [5. Werteversprechen](../../kapitel/werteversprechen/)
+- [4. Werteversprechen und Public Value](../../kapitel/werteversprechen/)
 
 <!-- ▲ CLAUDE -->

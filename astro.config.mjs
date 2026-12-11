@@ -21,7 +21,30 @@ export default defineConfig({
 			customCss: ['./src/styles/custom.css'],
 			sidebar: [
 				{ label: 'Einstieg', items: [{ label: 'Übersicht', link: '/' }] },
-				{ label: 'Kapitel', items: [{ autogenerate: { directory: 'kapitel' } }] },
+				{
+					label: 'Teil 1 · Warum und wohin?',
+					items: [
+						'kapitel/transformationsnotwendigkeit',
+						'kapitel/anspruchsgruppen-stakeholder',
+						'kapitel/zielbild',
+						'kapitel/werteversprechen',
+						'kapitel/anforderungen',
+					],
+				},
+				{
+					label: 'Teil 2 · Wie?',
+					items: [
+						'kapitel/projektorganisation-vorgehen',
+						'kapitel/governance-rollen',
+						'kapitel/phasen-meilensteinplanung',
+						'kapitel/change-management',
+						'kapitel/leadership-kultur',
+					],
+				},
+				{
+					label: 'Abschluss',
+					items: ['kapitel/gestaltungsprinzipien-grenzen', 'kapitel/quellen-ki-deklaration'],
+				},
 				{ label: 'Theorie', collapsed: true, items: [{ autogenerate: { directory: 'theorie' } }] },
 			],
 		}),
