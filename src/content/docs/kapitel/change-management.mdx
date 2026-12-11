@@ -1,21 +1,23 @@
 ---
 title: '9. Change Management'
-description: 'Einschätzen, wen die Veränderung wie stark trifft und wie bereit die Gruppen sind, einen Change-Ansatz wählen und die Massnahmen mit den Meilensteinen abstimmen.'
+description: 'Einschätzen, wen die Veränderung wie stark trifft und wie bereit die Stakeholder sind, einen Change-Ansatz wählen und die Massnahmen mit den Meilensteinen verzahnen.'
 sidebar:
   order: 9
 ---
 
 import Milestones from '../../../components/Milestones.astro';
 import ChapterHead from '../../../components/ChapterHead.astro';
+import DecisionAid from '../../../components/DecisionAid.astro';
+import e6 from '../../../data/entscheidungen/e6-change-ansatz.json';
 
 :::caution[Entwurf]
-Dieses Kapitel wird gerade neu aufgebaut.
+Dieses Kapitel ist ein Entwurf und wird noch geprüft.
 :::
 
 <ChapterHead
-	leitfrage="…"
-	ergebnis="…"
-	format="…"
+	leitfrage="Wen trifft die Veränderung wie stark, wie bereit sind die Betroffenen, und wie begleiten wir sie im Takt der Meilensteine?"
+	ergebnis="Impact- und Readiness-Einschätzung für die drei bis fünf wichtigsten Stakeholder, begründeter Change-Ansatz und Change-Plan, der mit den Meilensteinen aus Kapitel 8 verzahnt ist."
+	format="Arbeitssitzung mit Projektleitung und fachlicher Vertretung, für die Einschätzung ergänzt durch Gespräche mit Vertretungen der Stakeholder; die Stakeholder-Matrix (Kapitel 7) und der Zeitplan (Kapitel 8) liegen vor."
 	bautAuf={[
 		{ label: '7. Governance und Stakeholder-Management', href: '../governance-rollen/' },
 		{ label: '8. Phasen und Meilensteine', href: '../phasen-meilensteinplanung/' },
@@ -25,39 +27,126 @@ Dieses Kapitel wird gerade neu aufgebaut.
 
 ## Kurz erklärt
 
-…
+Change Management ist Teil des Projektmanagements: Es begleitet alle Projektphasen, vom Initiieren über das Gestalten bis zum Verankern der Veränderung (Krapf, 2026b, Folie 17). Widerstand entsteht vor allem dann, wenn eine Veränderung überfordert oder aufgezwungen wird (Krapf, 2026b, Folien 5 und 9).
+
+**Impact – wen trifft es wie stark?** Veränderungen wirken auf drei Ebenen: auf den Aufbau (Strukturen, Zuständigkeiten), auf die Abläufe (Prozesse, Aufgaben) und auf die Zusammenarbeit und das persönliche Arbeitsverhalten. Die dritte Ebene wird bei der Planung oft unterschätzt (Stolzenberg & Heberle, 2021, S. 2–4). Wie viel Begleitung es braucht, hängt von der Zahl der Betroffenen und vom Neuigkeitswert der Veränderung ab (Stolzenberg & Heberle, 2021, S. 7).
+
+**Readiness – wie bereit sind sie?** Fehlende Bereitschaft hat unterschiedliche Quellen: Nicht-Wissen, Nicht-Können, Nicht-Wollen, Nicht-Dürfen und Nicht-Müssen (Krapf, 2026b, Folie 14). Jede Quelle verlangt eine andere Antwort. Nicht alle bewegen sich gleich schnell: Wenige gehen voran, die Mehrheit folgt, wenn sie sieht, dass es funktioniert (Krapf, 2026b, Folie 13, in Anlehnung an Rogers, 1962).
+
+**Change-Ansatz – geplant oder iterativ?** Weick und Quinn (1999) unterscheiden zwei Arten von Wandel. *Episodischer* Wandel ist selten und gezielt; er wird geplant herbeigeführt (auftauen, verändern, wieder festigen). Ein Beispiel ist das 8-Stufen-Modell von der Dringlichkeit bis zur Verankerung (Krapf, 2026b, Folie 15; Kotter, 2012). *Kontinuierlicher* Wandel geschieht laufend und in kleinen Schritten. Modernes Change Management arbeitet iterativ, um niemanden zu überfordern, zum Beispiel mit dem Lean Change Canvas (Krapf, 2026b, Folien 6–8; Lean Change Inc., o. J.). Wie tief der Wandel geht, hilft bei der Wahl: Eine Anpassung im laufenden Betrieb braucht anderes als eine grundlegende Neuausrichtung (Tokarski et al., 2024, S. 2–3).
+
+**Change-Netzwerk.** Getragen wird die Veränderung von einem Kernteam, das sie vorantreibt, einer Community of Practice als verlängertem Arm in der Organisation und einer Community of Interest mit den weiteren Stakeholdern, die informiert und angemessen einbezogen werden (Krapf, 2026b, Folie 12). Für Vorhaben im Wissensmanagement ist die Community of Practice doppelt wertvoll: Sie trägt die Veränderung und ist zugleich ein Ort, an dem Wissen über Bereichsgrenzen hinweg geteilt wird.
 
 ## So gehst du vor
 
-1. …
+1. **Die wichtigsten Stakeholder auswählen:** drei bis fünf aus der Stakeholder-Matrix (Kapitel 7), vor allem jene, die stark betroffen sind oder viel Einfluss haben.
+2. **Impact einschätzen:** pro Stakeholder auf den drei Ebenen Aufbau, Ablauf und Verhalten (tief, mittel, hoch).
+3. **Readiness einschätzen:** pro Stakeholder die wichtigste Quelle von Widerstand bestimmen; die Einschätzung im Gespräch mit einer Vertretung prüfen.
+4. **Change-Ansatz wählen** mit der Entscheidungshilfe E6 und begründen.
+5. **Massnahmen ableiten:** pro Widerstandsquelle die passende Antwort; dazu die Massnahmen aus der Stakeholder-Matrix (Kapitel 7).
+6. **Change-Plan erstellen:** jede Massnahme einem Gestaltungsfeld, einer Phase und einem Meilenstein aus Kapitel 8 zuordnen, mit verantwortlicher Rolle. An jedem Meilenstein prüfen, ob die Betroffenen bereit sind (Meilenstein-Check, Kapitel 8).
 
 ## Werkzeug / Entscheidungshilfe
 
-- Einschätzungshilfe: Change Impact und Readiness
-- Entscheidungshilfe: Change-Ansatz
-- Darstellungshilfe: Change-Plan im Takt der Meilensteine
+### Impact- und Readiness-Einschätzung
+
+| Stakeholder | Impact (Aufbau · Ablauf · Verhalten) | Readiness | Wichtigste Quelle von Widerstand | Strategie |
+|---|---|---|---|---|
+| … | tief / mittel / hoch | tief / mittel / hoch | Nicht-Wissen · -Können · -Wollen · -Dürfen · -Müssen | … |
+
+**Lesart (eigene Zuordnung):** Hoher Impact und tiefe Readiness – hier braucht es die meiste Begleitung. Hoher Impact und hohe Readiness – diese Stakeholder als Treiber gewinnen, etwa als Botschafter:innen. Tiefer Impact – informieren genügt meist.
+
+### Von der Widerstandsquelle zur Massnahme (eigene Zuordnung)
+
+| Quelle (Krapf, 2026b) | Mögliche Hintergründe | Antwort |
+|---|---|---|
+| Nicht-Wissen | Unkenntnis über die Veränderung und ihre Ziele | informieren: Ziel und Nutzen erklären (Zielbild, Werteversprechen) |
+| Nicht-Können | zu wenig Skills, Zeit oder Geld | befähigen: Schulung, Begleitung, Arbeitszeit freigeben |
+| Nicht-Wollen | Verschlechterung der eigenen Position, Wertekonflikt, andere Vorstellungen | beteiligen: Bedenken ernst nehmen, mitgestalten lassen, Preis und Zusicherung offenlegen |
+| Nicht-Dürfen | fehlende Unterstützung, Vorgaben, Weisungen | Spielraum klären: Regeln anpassen, Handlungsspielraum schriftlich festhalten (Kapitel 7) |
+| Nicht-Müssen | keine Notwendigkeit zum Wandel erkennbar | Dringlichkeit zeigen: das Problem sichtbar machen, erste Erfolge in Zahlen |
+
+<DecisionAid entscheidung={e6} />
+
+### Change-Plan (Vorlage)
+
+Zeilen sind die fünf Gestaltungsfelder, Spalten die drei Etappen entlang der Projektphasen (Krapf, 2026b, Folien 16 und 18).
+
+| Gestaltungsfeld | Change initiieren (Initialisierung) | Change gestalten (Konzept bis Einführung) | Change verankern (Abschluss und danach) |
+|---|---|---|---|
+| Strategic Alignment | z. B. Change Impact Analyse | Wirkung der Massnahmen messen | Nachkontrolle nach der Einführung |
+| Kommunikation | Kernbotschaft | Kommunikationsplan, Erfolgsgeschichten | … |
+| Stakeholder engagieren | Stakeholder-Matrix (Kapitel 7) | Botschafter-Netzwerk | … |
+| Mitarbeitende und Organisation befähigen | … | Schulungen, Team-Workshops | Übergabe in den Alltag |
+| Führen von Veränderung | Leadership Briefing | Change-Netzwerk begleiten | Culture Check (Kapitel 10) |
+
+Pro Massnahme: Meilenstein aus Kapitel 8 und verantwortliche Rolle. Die Massnahmen erscheinen auch in der Ebene «Change und Beteiligung» des [Zeitplans](../phasen-meilensteinplanung/).
 
 ## Beispiel aus dem Anwendungsfall
 
 :::note[Beispiel: Wiederverwendbare Umfrage-Ressourcen]
-…
+**Impact und Readiness**
+
+| Stakeholder | Impact | Readiness | Wichtigste Quelle | Strategie |
+|---|---|---|---|---|
+| Hilfsassistenzen | hoch (Ablauf, Verhalten) | hoch | Nicht-Können: Skills, kein gemeinsamer Ort | als Treiber gewinnen, befähigen |
+| Doktorierende, wiss. Mitarbeitende | mittel | eher hoch | Nicht-Können: Zeit | Pflegezeit sichern |
+| Professuren | mittel | tief | Nicht-Müssen, Nicht-Wollen (fremde Standards) | Nutzen in Zahlen zeigen, Angebot statt Vorschrift |
+| Institutsleitung | tief | tief bis mittel | Nicht-Müssen | Pilotzahlen vor dem Go/No-Go |
+
+- **Erkenntnis:** Die Bereiten sind betroffen, die Entscheidenden nicht.
+- **Change-Ansatz (E6):** iterativ nach Lean Change. Die Nutzung ist freiwillig, also muss der Nutzen überzeugen. Den Rahmen geben die Meilensteine aus Kapitel 8.
+- **Change-Netzwerk:** Kernteam → Ressourcen-Verantwortliche je Professur als Community of Practice → ganzes Institut als Community of Interest.
+
+**Change-Plan**
+
+| Gestaltungsfeld | Massnahme | Meilenstein | Verantwortlich |
+|---|---|---|---|
+| Führen von Veränderung | Kernteam bilden; Auftrag «Erst prüfen, dann abweichen» | M1 | Projektleitung |
+| Mitarbeitende befähigen | Zugangsformen mit zwei bis drei Hilfsassistenzen an echten Aufgaben testen | M2 | fachliche Vertretung |
+| Strategic Alignment | Nachcodier-Zeit im Pilot messen | M3 | fachliche Vertretung |
+| Kommunikation | persönliche Mail an die Institutsleitung, dann Pilotzahlen an der Institutssitzung | M3 → M4 | Projektleitung |
+| Mitarbeitende befähigen | gemeinsamer Ort, Demo je Professur, Kurzanleitung | nach M4 | fachliche Vertretung |
+| Führen von Veränderung | Pflegezeit im Pensum der Ressourcen-Verantwortlichen | M4 | Auftraggeberin |
+| Stakeholder engagieren | Botschafter:innen, Feedback einholen | nach M4 bis M5 | fachliche Vertretung |
+
+- **Entscheid:** Erste Erfolge in Zahlen schaffen den Handlungsdruck, der heute fehlt.
 :::
 
 ## Typische Fehler
 
-- …
+- Widerstand als Charakterzug behandeln statt nach seiner Quelle zu fragen.
+- Nur informieren, obwohl Nicht-Können oder Nicht-Wollen der Grund ist.
+- Change Management erst bei der Einführung beginnen statt in der Initialisierung.
+- Alles auf einmal verändern und die Betroffenen überfordern.
+- Nur Strukturen und Abläufe planen und die Ebene des Verhaltens übersehen (Stolzenberg & Heberle, 2021).
+- Nach dem Projektende nicht mehr hinschauen: Die Veränderung ist erst verankert, wenn sie ohne Projekt hält.
 
 ## Prüfen und weiter
 
 <Milestones
 	id="change-management"
 	items={[
-		'Change Impact und Readiness sind pro Stakeholder-Gruppe eingeschätzt',
-		'Change-Ansatz ist gewählt und begründet',
-		'Change-Massnahmen sind mit Phasen und Meilensteinen verzahnt',
+		{
+			label: 'Impact und Readiness eingeschätzt',
+			details: ['Abgeschlossen, wenn für die drei bis fünf wichtigsten Stakeholder Impact, Readiness und die wichtigste Quelle von Widerstand begründet und mit einer Vertretung geprüft sind.'],
+		},
+		{
+			label: 'Change-Ansatz gewählt',
+			details: ['Abgeschlossen, wenn die Wahl mit den Kriterien aus E6 begründet ist.'],
+		},
+		{
+			label: 'Change-Plan verzahnt',
+			details: ['Abgeschlossen, wenn jede Massnahme einem Gestaltungsfeld, einem Meilenstein und einer verantwortlichen Rolle zugeordnet ist.'],
+		},
 	]}
 />
 
 ## Quellen
 
-- …
+- Kotter, J. P. (2012). *Leading change*. Harvard Business Review Press.
+- Krapf, J. (2026b). *Einführung Change Management* [Folien, On-Campus-Session 2, 15.10.2026]. Grundlagen Transformation, MSc Digital Government, BFH.
+- Lean Change Inc. (o. J.). *Lean Change Operating System*. [https://leanchange.org/approach](https://leanchange.org/approach)
+- Stolzenberg, K., & Heberle, K. (2021). *Change Management: Veränderungsprozesse erfolgreich gestalten – Mitarbeiter mobilisieren* (4. Aufl.). Springer. [https://doi.org/10.1007/978-3-662-61895-0](https://doi.org/10.1007/978-3-662-61895-0)
+- Tokarski, K. O., Endrissat, N., & Kissling-Näf, I. (2024). Wandel, Change und Transformation: Modelle, Konzepte und Theorien von organisationalen Veränderungsprozessen. In K. O. Tokarski, I. Kissling-Näf & N. Endrissat (Hrsg.), *Transformationen gestalten* (S. 1–16). Springer Gabler. [https://doi.org/10.1007/978-3-658-42775-7_1](https://doi.org/10.1007/978-3-658-42775-7_1)
+- Weick, K. E., & Quinn, R. E. (1999). Organizational change and development. *Annual Review of Psychology, 50*, 361–386. [https://doi.org/10.1146/annurev.psych.50.1.361](https://doi.org/10.1146/annurev.psych.50.1.361)

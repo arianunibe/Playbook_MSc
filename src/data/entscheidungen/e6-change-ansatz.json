@@ -1,0 +1,49 @@
+{
+	"id": "e6",
+	"kapitel": "change-management",
+	"titel": "E6 – Welcher Change-Ansatz?",
+	"typ": "kriterien",
+	"pole": ["geplant", "iterativ"],
+	"optionen": {
+		"geplant": { "titel": "geplant (episodisch)" },
+		"iterativ": { "titel": "iterativ (kontinuierlich)" },
+		"kombiniert": { "titel": "kombiniert" }
+	},
+	"kriterien": [
+		{
+			"name": "Art des Wandels",
+			"geplant": "grosse Neuausrichtung mit klarem Endzustand",
+			"iterativ": "Anpassung oder schrittweise Weiterentwicklung"
+		},
+		{
+			"name": "Vorgehensmodell (Kapitel 6)",
+			"geplant": "klassisch",
+			"iterativ": "agil oder hybrid"
+		},
+		{
+			"name": "Dringlichkeit",
+			"geplant": "fester Termin, Druck von aussen",
+			"iterativ": "Zeit zum Ausprobieren und Lernen"
+		},
+		{
+			"name": "Lösung",
+			"geplant": "bekannt und festgelegt",
+			"iterativ": "entsteht in der Nutzung"
+		},
+		{
+			"name": "Verbindlichkeit",
+			"geplant": "die Veränderung kann angeordnet werden",
+			"iterativ": "die Nutzung ist freiwillig, der Nutzen muss überzeugen"
+		},
+		{
+			"name": "Readiness",
+			"geplant": "tief bei vielen zugleich; Dringlichkeit muss erst erzeugt werden",
+			"iterativ": "Bereitschaft da; Hürden liegen im Alltag"
+		}
+	],
+	"lesart": "Zeigen die Kriterien in verschiedene Richtungen, ist ein **kombinierter** Ansatz die Regel: ein geplanter Rahmen auf den Meilensteinen, die Begleitung selbst iterativ.",
+	"beispiel": {
+		"wahl": ["iterativ"],
+		"begruendung": "Iterativ nach Lean Change: Die Nutzung ist freiwillig, also muss der Nutzen überzeugen. Den Rahmen geben die Meilensteine aus Kapitel 8."
+	}
+}
