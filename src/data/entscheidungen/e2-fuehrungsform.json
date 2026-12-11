@@ -1,0 +1,45 @@
+{
+	"id": "e2",
+	"kapitel": "projektorganisation-vorgehen",
+	"titel": "E2 – Wie wird das Vorhaben geführt?",
+	"typ": "fragenfolge",
+	"optionen": {
+		"linie": {
+			"titel": "Linienaufgabe",
+			"folge": "Kein Projekt: Die Aufgabe wird mit klarer Zuständigkeit der Linie übergeben."
+		},
+		"programm": {
+			"titel": "Programm",
+			"folge": "Zusätzliche Steuerungsebene mit Programmleitung; Abhängigkeiten werden zentral gesteuert. Mehr Abstimmung, mehr Aufwand."
+		},
+		"projekt": {
+			"titel": "Projekt",
+			"folge": "Eine Projektorganisation, ein Auftrag, ein Abschluss."
+		},
+		"portfolio": {
+			"titel": "Portfolio-Entscheid",
+			"folge": "Priorität und Mittel werden von der Leitung festgelegt, bevor das Vorhaben startet."
+		}
+	},
+	"fragen": [
+		{
+			"frage": "Ist es eine Daueraufgabe ohne Ende statt ein befristetes Vorhaben?",
+			"wennJa": "linie"
+		},
+		{
+			"frage": "Braucht das Zielbild mehrere Vorhaben mit eigenem Ergebnis, die nur zusammen den Nutzen bringen, und hängen sie stark voneinander ab (Termine, Personen, Technik)?",
+			"wennJa": "programm"
+		}
+	],
+	"sonst": "projekt",
+	"zusatzfragen": [
+		{
+			"frage": "Konkurriert das Vorhaben mit anderen um dieselben Mittel?",
+			"wennJa": "portfolio"
+		}
+	],
+	"beispiel": {
+		"wahl": ["projekt"],
+		"begruendung": "Projekt, kein Programm: ein Institut, ein Ziel, keine Teilvorhaben mit eigenem Nutzen. Geführt in zwei Stufen: Pilot in einer Professur → Go/No-Go-Entscheid der Institutsleitung → Ausweitung auf alle Professuren."
+	}
+}

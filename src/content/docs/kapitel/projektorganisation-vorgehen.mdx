@@ -7,15 +7,14 @@ sidebar:
 
 import Milestones from '../../../components/Milestones.astro';
 import ChapterHead from '../../../components/ChapterHead.astro';
-
-:::caution[Entwurf]
-Dieses Kapitel wird gerade neu aufgebaut.
-:::
+import DecisionAid from '../../../components/DecisionAid.astro';
+import e2 from '../../../data/entscheidungen/e2-fuehrungsform.json';
+import e3 from '../../../data/entscheidungen/e3-vorgehensmodell.json';
 
 <ChapterHead
-	leitfrage="…"
-	ergebnis="…"
-	aufwand="…"
+	leitfrage="Wie führen wir das Vorhaben, und nach welchem Vorgehen?"
+	ergebnis="Begründeter Entscheid über die Führungsform (Projekt, Programm, Portfolio-Entscheid) und das Vorgehensmodell (klassisch, agil, hybrid), mit den Folgen für Governance und Planung."
+	format="Arbeitssitzung mit Auftraggeber:in und Projektleitung; Zielbild und Anforderungen liegen vor."
 	bautAuf={[
 		{ label: '3. Zielbild', href: '../zielbild/' },
 		{ label: '5. Anforderungen', href: '../anforderungen/' },
@@ -28,38 +27,66 @@ Dieses Kapitel wird gerade neu aufgebaut.
 
 ## Kurz erklärt
 
-…
+Bevor geplant wird, wird entschieden, *in welcher Form* das Vorhaben geführt wird und *nach welchem Modell* es vorgeht. Beide Entscheide prägen alles Weitere: wer steuert (Kapitel 7), wie die Phasen aussehen (Kapitel 8) und wie die Betroffenen begleitet werden (Kapitel 9).
+
+**Projekt, Programm, Portfolio.** Ein Projekt ist ein einmaliges, zeitlich begrenztes Vorhaben mit einem definierten Ergebnis. Ein Programm koordiniert mehrere zusammenhängende Projekte für einen übergeordneten Nutzen, den die einzelnen Projekte allein nicht erreichen. Das Portfolio umfasst alle Vorhaben einer Organisation und entscheidet, welche mit welchen Mitteln umgesetzt werden (Krapf, 2026a). Die Ebenen schliessen sich nicht aus: Auch ein Einzelprojekt braucht einen Portfolio-Entscheid, wenn es mit anderen Vorhaben um dieselben Mittel konkurriert.
+
+**Klassisch, agil, hybrid.** Klassisch ist das Ergebnis fix, Termin und Kosten sind variabel (plangetrieben). Agil sind Termin und Kosten fix, das Ergebnis entsteht schrittweise (visionsgetrieben) (Krapf, 2026a). In der Praxis wird oft hybrid gearbeitet. HERMES, der Projektmanagement-Standard der Bundesverwaltung, bindet agile Umsetzung als eigene Phase in einen klassischen Rahmen mit Freigaben und Reporting ein (Schweizerische Bundeskanzlei, 2023, S. 7, 10).
+
+Im öffentlichen Sektor setzt der Rahmen Grenzen: Budgetzyklen, Beschaffungsrecht und Freigaben durch zuständige Stellen bleiben bestehen. Agil gearbeitet wird dort, wo eine Lösung lösungsoffen entwickelt werden kann. Routineaufgaben mit hoher Anforderung an Rechtssicherheit bleiben bewusst planbasiert (Kirklies & Neumann, 2026, S. 54). Die Wahl muss fachlich begründet sein und «soll nicht bloss aktuellen Trends folgen» (Schweizerische Bundeskanzlei, 2023, S. 18).
 
 ## So gehst du vor
 
-1. …
+1. Zielbild und Anforderungen bereitlegen: Was soll bis wann für wen erreicht sein?
+2. Führungsform mit der Entscheidungshilfe E2 bestimmen und begründen.
+3. Prüfen, ob das Vorhaben mit anderen um Mittel konkurriert; falls ja, den Portfolio-Entscheid einholen, bevor geplant wird.
+4. Vorgehensmodell mit der Entscheidungshilfe E3 bestimmen und begründen. Bei hybrid festhalten, welche Teile klassisch und welche agil laufen.
+5. Folgen festhalten: Was bedeutet die Wahl für Rollen (Kapitel 7) und Phasen (Kapitel 8)?
 
 ## Werkzeug / Entscheidungshilfe
 
-- Entscheidungshilfe: Projekt, Programm oder Portfolio
-- Entscheidungshilfe: klassisch, agil oder hybrid
+<DecisionAid entscheidung={e2} />
+
+<DecisionAid entscheidung={e3} />
 
 ## Beispiel aus dem Anwendungsfall
 
 :::note[Beispiel: Wiederverwendbare Umfrage-Ressourcen]
-…
+- **E2:** Projekt, kein Programm: ein Institut, ein Ziel, keine Teilvorhaben mit eigenem Nutzen. Geführt in zwei Stufen: Pilot in einer Professur → Go/No-Go-Entscheid der Institutsleitung → Ausweitung auf alle Professuren.
+- **E3:** hybrid. HERMES-Phasen mit wenigen klaren Freigaben für eine ausgelastete Leitung und für die formale Prüfung der harten Leitplanken (Datenschutz). Iterativ in der Umsetzung, weil sich der Bedarf erst in der Nutzung zeigt.
+- **Entscheid:** Klein starten, mit Ergebnissen ausweiten.
 :::
 
 ## Typische Fehler
 
-- …
+- Das Vorgehen aus Gewohnheit oder Trend wählen statt mit Kriterien.
+- «Agil» als Begründung für fehlende Planung oder fehlende Entscheide verwenden.
+- Ein Programm aufbauen, obwohl die Teilvorhaben kaum voneinander abhängen.
+- Den Portfolio-Entscheid überspringen: Beim SAP-Logistiksystem der Armee fehlte ein Portfoliomanagement (Krapf, 2026a).
+- Alles auf einmal einführen (Big Bang) statt gestaffelt: Der Chatbot «Luzi» des Kantons Luzern wurde nach drei Tagen abgeschaltet (Krapf, 2026a).
 
 ## Prüfen und weiter
 
 <Milestones
 	id="projektorganisation-vorgehen"
 	items={[
-		'Einordnung als Einzelprojekt, Programm oder Portfolio ist entschieden und begründet',
-		'Vorgehensmodell (klassisch, agil oder hybrid) ist gewählt und begründet',
-		'Konsequenzen für Planung und Governance sind festgehalten',
+		{
+			label: 'Führungsform entschieden',
+			details: ['Abgeschlossen, wenn die Wahl mit den Fragen aus E2 begründet und ein allfälliger Portfolio-Entscheid eingeholt ist.'],
+		},
+		{
+			label: 'Vorgehensmodell gewählt',
+			details: ['Abgeschlossen, wenn die Wahl mit den Kriterien aus E3 begründet ist und bei hybrid feststeht, was klassisch und was agil läuft.'],
+		},
+		{
+			label: 'Folgen festgehalten',
+			details: ['Abgeschlossen, wenn die Konsequenzen für Rollen (Kapitel 7) und Phasen (Kapitel 8) notiert sind.'],
+		},
 	]}
 />
 
 ## Quellen
 
-- …
+- Kirklies, P.-C., & Neumann, O. (2026). Die Übersetzung von Agilität in die öffentliche Verwaltung: Kultur, Governance oder Methode? In Y. Hegele & A. Stoll (Hrsg.), *Agiles Arbeiten im öffentlichen Sektor* (S. 41–66). Springer VS. [https://doi.org/10.1007/978-3-658-48296-1_3](https://doi.org/10.1007/978-3-658-48296-1_3)
+- Krapf, J. (2026a). *Einführung Projekt-, Programm- und Portfoliomanagement* [Folien, On-Campus-Session 2, 15.10.2026]. Grundlagen Transformation, MSc Digital Government, BFH.
+- Schweizerische Bundeskanzlei. (2023). *HERMES Referenzhandbuch – Projektmanagement* (Ausgabe 2022, 1. Aufl.). Bundeskanzlei BK.

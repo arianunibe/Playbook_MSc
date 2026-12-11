@@ -1,0 +1,124 @@
+---
+/**
+ * Reading view of a decision point. Content lives in src/data/entscheidungen/*.json, so the reading view,
+ * the play view and the printable roadmap all use the same source.
+ *
+ * Usage in an .mdx chapter:
+ *   import e2 from '../../../data/entscheidungen/e2-fuehrungsform.json';
+ *   <DecisionAid entscheidung={e2} />
+ *
+ * Two types:
+ *   "fragenfolge" – questions in order, the first "yes" decides; "sonst" applies if none does,
+ *                   "zusatzfragen" apply on top of the result.
+ *   "kriterien"   – criteria with a statement for each of the two poles; mixed answers lead to the third option.
+ */
+interface Option {
+	titel: string;
+	folge?: string;
+}
+interface Frage {
+	frage: string;
+	wennJa: string;
+}
+interface Kriterium {
+	name: string;
+	[pol: string]: string;
+}
+interface Entscheidung {
+	id: string;
+	titel: string;
+	typ: 'fragenfolge' | 'kriterien';
+	optionen: Record<string, Option>;
+	fragen?: Frage[];
+	sonst?: string;
+	zusatzfragen?: Frage[];
+	pole?: string[];
+	kriterien?: Kriterium[];
+	lesart?: string;
+}
+
+interface Props {
+	entscheidung: Entscheidung;
+}
+
+const { entscheidung: e } = Astro.props;
+const option = (key: string) => e.optionen[key];
+const escape = (text: string) =>
+	text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+// Only **bold** is supported in data texts.
+const inline = (text: string) => escape(text).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+const pole = e.pole ?? [];
+---
+
+<section class="decision-aid" id={`entscheidung-${e.id}`}>
+	<h3>{e.titel}</h3>
+	{
+		e.typ === 'fragenfolge' && (
+			<table>
+				<thead>
+					<tr>
+						<th>Frage</th>
+						<th>Wenn ja</th>
+						<th>Folge</th>
+					</tr>
+				</thead>
+				<tbody>
+					{e.fragen!.map((f, i) => (
+						<tr>
+							<td>
+								{i + 1}. {f.frage}
+							</td>
+							<td>
+								<strong>{option(f.wennJa).titel}</strong>
+							</td>
+							<td>{option(f.wennJa).folge}</td>
+						</tr>
+					))}
+					{e.sonst && (
+						<tr>
+							<td>{e.fragen!.length + 1}. Sonst</td>
+							<td>
+								<strong>{option(e.sonst).titel}</strong>
+							</td>
+							<td>{option(e.sonst).folge}</td>
+						</tr>
+					)}
+					{(e.zusatzfragen ?? []).map((f) => (
+						<tr>
+							<td>Zusatzfrage: {f.frage}</td>
+							<td>
+								<strong>{option(f.wennJa).titel}</strong>
+							</td>
+							<td>{option(f.wennJa).folge}</td>
+						</tr>
+					))}
+				</tbody>
+			</table>
+		)
+	}
+	{
+		e.typ === 'kriterien' && (
+			<table>
+				<thead>
+					<tr>
+						<th>Kriterium</th>
+						{pole.map((p) => (
+							<th>Spricht für {option(p).titel}</th>
+						))}
+					</tr>
+				</thead>
+				<tbody>
+					{e.kriterien!.map((k) => (
+						<tr>
+							<td>{k.name}</td>
+							{pole.map((p) => (
+								<td>{k[p]}</td>
+							))}
+						</tr>
+					))}
+				</tbody>
+			</table>
+		)
+	}
+	{e.lesart && <p set:html={`<strong>Lesart:</strong> ${inline(e.lesart)}`} />}
+</section>

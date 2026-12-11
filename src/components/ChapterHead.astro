@@ -6,7 +6,7 @@
  *   <ChapterHead
  *     leitfrage="Wohin wollen wir?"
  *     ergebnis="Zielbild in höchstens drei Sätzen"
- *     aufwand="Workshop, 2 × 90 Min., Kernteam und Auftraggeberin"
+ *     format="Workshop mit Kernteam und Auftraggeberin"
  *     bautAuf={[{ label: '2. Anspruchsgruppen', href: '../anspruchsgruppen-stakeholder/' }]}
  *     liefertAn={[{ label: '4. Werteversprechen', href: '../werteversprechen/' }]}
  *   />
@@ -19,12 +19,12 @@ interface Link {
 interface Props {
 	leitfrage: string;
 	ergebnis: string;
-	aufwand: string;
+	format: string;
 	bautAuf?: Link[];
 	liefertAn?: Link[];
 }
 
-const { leitfrage, ergebnis, aufwand, bautAuf = [], liefertAn = [] } = Astro.props;
+const { leitfrage, ergebnis, format, bautAuf = [], liefertAn = [] } = Astro.props;
 ---
 
 <section class="chapter-head not-content">
@@ -35,8 +35,8 @@ const { leitfrage, ergebnis, aufwand, bautAuf = [], liefertAn = [] } = Astro.pro
 			<dd>{ergebnis}</dd>
 		</div>
 		<div>
-			<dt>Aufwand</dt>
-			<dd>{aufwand}</dd>
+			<dt>Format und Beteiligte</dt>
+			<dd>{format}</dd>
 		</div>
 		{
 			bautAuf.length > 0 && (

@@ -1,0 +1,49 @@
+{
+	"id": "e3",
+	"kapitel": "projektorganisation-vorgehen",
+	"titel": "E3 – Nach welchem Vorgehen?",
+	"typ": "kriterien",
+	"pole": ["klassisch", "agil"],
+	"optionen": {
+		"klassisch": { "titel": "klassisch" },
+		"agil": { "titel": "agil" },
+		"hybrid": { "titel": "hybrid" }
+	},
+	"kriterien": [
+		{
+			"name": "Anforderungen",
+			"klassisch": "zu Beginn klar und stabil, z. B. rechtlich vorgegeben",
+			"agil": "unklar, entstehen erst in der Nutzung"
+		},
+		{
+			"name": "Lieferung",
+			"klassisch": "nur als Ganzes sinnvoll",
+			"agil": "in nutzbaren Teilen möglich (Pilot, erste Version)"
+		},
+		{
+			"name": "Nutzende",
+			"klassisch": "nur punktuell verfügbar",
+			"agil": "laufend für Rückmeldungen verfügbar"
+		},
+		{
+			"name": "Fehlerfolgen",
+			"klassisch": "hoch: Rechte, Rechtssicherheit, Geld",
+			"agil": "früh erkennbar und behebbar"
+		},
+		{
+			"name": "Fachliche Entscheidung",
+			"klassisch": "keine Person mit Entscheidungsbefugnis verfügbar",
+			"agil": "fachliche Vertretung kann laufend priorisieren und entscheiden (Product Owner)"
+		},
+		{
+			"name": "Organisatorischer Rahmen",
+			"klassisch": "feste Freigaben, Pflichtenheft, Budgetzyklen",
+			"agil": "Spielraum für Iterationen"
+		}
+	],
+	"lesart": "Zeigen die Kriterien in verschiedene Richtungen, ist **hybrid** die Regel: klassischer Rahmen mit Freigaben, agile Umsetzung dort, wo die Lösung in der Nutzung entsteht.",
+	"beispiel": {
+		"wahl": ["hybrid"],
+		"begruendung": "HERMES-Phasen mit wenigen klaren Freigaben für eine ausgelastete Leitung und für die formale Prüfung der harten Leitplanken (Datenschutz). Iterativ in der Umsetzung, weil sich der Bedarf erst in der Nutzung zeigt."
+	}
+}
