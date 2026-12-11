@@ -43,7 +43,7 @@
 	],
 	"lesart": "Zeigen die Kriterien in verschiedene Richtungen, ist ein **kombinierter** Ansatz die Regel: ein geplanter Rahmen auf den Meilensteinen, die Begleitung selbst iterativ.",
 	"beispiel": {
-		"wahl": ["iterativ"],
-		"begruendung": "Iterativ nach Lean Change: Die Nutzung ist freiwillig, also muss der Nutzen überzeugen. Den Rahmen geben die Meilensteine aus Kapitel 8."
+		"wahl": ["kombiniert"],
+		"begruendung": "Kombiniert: Den geplanten Rahmen geben die Meilensteine aus Kapitel 8 mit dem Go/No-Go. Die Begleitung selbst ist iterativ nach Lean Change: Die Nutzung ist freiwillig, also muss der Nutzen überzeugen."
 	}
 }
