@@ -1,0 +1,35 @@
+{
+	"id": "e1",
+	"kapitel": "transformationsnotwendigkeit",
+	"titel": "E1 – Wie tief geht die Veränderung?",
+	"typ": "fragenfolge",
+	"optionen": {
+		"fortfuehren": {
+			"titel": "Fortführen",
+			"folge": "Kein Vorhaben starten: Problem und Begründung dokumentieren und einen Termin festlegen, an dem neu geprüft wird."
+		},
+		"optimieren": {
+			"titel": "Optimieren",
+			"folge": "Bestehende Abläufe verbessern oder digital unterstützen; die Logik der Arbeit bleibt. Ein schlankes Projekt genügt; Kultur und Leadership (Kapitel 10) stehen weniger im Zentrum."
+		},
+		"transformieren": {
+			"titel": "Transformieren",
+			"folge": "Die Logik der Arbeit ändert sich: Rollen, Zusammenarbeit und Werte sind betroffen. Alle Kapitel des Playbooks sind nötig, besonders Change Management, Leadership und Kultur."
+		}
+	},
+	"fragen": [
+		{
+			"frage": "Ist das Problem klein genug, oder kostet ein Eingriff mehr, als er nützt?",
+			"wennJa": "fortfuehren"
+		},
+		{
+			"frage": "Bleibt die Logik der Arbeit gleich, und werden Abläufe nur schneller, einfacher oder digital unterstützt?",
+			"wennJa": "optimieren"
+		}
+	],
+	"sonst": "transformieren",
+	"beispiel": {
+		"wahl": ["transformieren"],
+		"begruendung": "Die Logik der Arbeit ändert sich: von «jede Professur baut für sich» zu «was jemand aufbaut, nützt allen». Dazu braucht es neue Rollen (Ressourcen-Verantwortliche), neue Regeln und eine andere Kultur."
+	}
+}

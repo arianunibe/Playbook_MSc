@@ -1,57 +1,155 @@
 ---
 title: '1. Transformationsnotwendigkeit und Kontext'
-description: 'Begründen, warum es eine Transformation braucht, und den institutionellen Rahmen klären, in dem sie stattfindet.'
+description: 'Begründen, warum es eine Transformation braucht, sie in Strategie, Politikfeld und Umfeld einordnen und den institutionellen Rahmen klären.'
 sidebar:
   order: 1
 ---
 
 import Milestones from '../../../components/Milestones.astro';
 import ChapterHead from '../../../components/ChapterHead.astro';
+import DecisionAid from '../../../components/DecisionAid.astro';
+import e1 from '../../../data/entscheidungen/e1-tiefe-der-veraenderung.json';
 
 :::caution[Entwurf]
-Dieses Kapitel wird gerade neu aufgebaut.
+Dieses Kapitel ist ein Entwurf und wird noch geprüft.
 :::
 
 <ChapterHead
-	leitfrage="…"
-	ergebnis="…"
-	format="…"
-	liefertAn={[{ label: '2. Anspruchsgruppen und Bedürfnisse', href: '../anspruchsgruppen-stakeholder/' }]}
+	leitfrage="Warum braucht es die Veränderung, und in welchem Rahmen findet sie statt?"
+	ergebnis="Begründeter Problemsatz, Einordnung in Strategie und Politikfeld, Trends, Szenarien und Exnovationsliste, Entscheid über die Tiefe der Veränderung (E1) und ein Rahmenblatt mit Leitplanken und Zielkonflikten."
+	format="Arbeitssitzung mit Auftraggeber:in und Projektleitung, vorbereitet durch Gespräche mit Betroffenen; vorhandene Strategien und Rechtsgrundlagen liegen vor."
+	liefertAn={[
+		{ label: '2. Anspruchsgruppen und Bedürfnisse', href: '../anspruchsgruppen-stakeholder/' },
+		{ label: '3. Zielbild', href: '../zielbild/' },
+	]}
 />
 
 ## Kurz erklärt
 
-…
+**Warum der öffentliche Sektor anders ist.** Unternehmen schaffen Wert im Wettbewerb und messen ihn an Umsatz und Marge. Öffentliche Organisationen handeln aus einem gesetzlichen und demokratischen Auftrag; sie müssen Gleichbehandlung, Legitimation und Transparenz wahren. Erfolg ist deshalb mehrdimensional: Neben Output und Effizienz zählen Servicequalität, Wirkung, Public Value, Legitimität und Resilienz (Krapf & Geiger, 2026, Folien 23–24). Digitale Transformation ist dabei vor allem ein organisatorischer Veränderungsprozess, nicht in erster Linie ein Technikprojekt (Mergel et al., 2019).
+
+**Innovation oder Transformation?** Eine Innovation ist eine neue oder deutlich veränderte Lösung, die angewendet wird; eine Transformation ist eine tiefgreifende Veränderung eines Systems oder seiner Logik (Krapf & Geiger, 2026, Folie 42). Tokarski et al. (2024, S. 2–4) unterscheiden vier Formen des Wandels: Anpassung und Reorganisation verändern Strukturen und Abläufe, lassen das Grundverständnis der Organisation aber bestehen; nur Weiterentwicklung (Evolution) und Umwälzung (Revolution) verändern es und gelten als Transformation. Nicht jedes Problem braucht deshalb eine Transformation.
+
+**Lernen im Rechtsstaat.** Innovation braucht Erprobung und Anpassung. Staatliches Handeln braucht eine gesetzliche Grundlage, ein öffentliches Interesse, Verhältnismässigkeit, Rechtsgleichheit und Treu und Glauben (Art. 5 BV; Krapf & Geiger, 2026, Folien 33–34). Die zentrale Gestaltungsfrage lautet deshalb: Wie lässt sich lernen, ohne rechtsstaatliche Schutzfunktionen auszusetzen? Ein Vorhaben ist nur tragfähig, wenn es einen echten öffentlichen Wert stiftet, politisch und organisatorisch gestützt wird und die Organisation es umsetzen kann – das strategische Dreieck nach Moore (Krapf & Geiger, 2026, Folie 32).
+
+**Rahmen und Ebenen.** Digitale Vorhaben gehören zum Politikfeld Digitalpolitik, in dem Bund, Kantone, Gemeinden, Parlamente, Verwaltung, Wirtschaft, Wissenschaft und Bevölkerung mitreden (Krapf & Geiger, 2026, Folien 40–41). Übergeordnete Strategien setzen Leitplanken, an denen sich ein Zielbild messen lassen muss: die Strategie Digitale Verwaltung Schweiz (Digitale Verwaltung Schweiz, 2024), die Tallinn-Erklärung, die auch die Schweiz als EFTA-Staat unterzeichnet hat (Tallinn Declaration, 2017), und die Berliner Erklärung (Berlin Declaration, 2020).
+
+**Zielkonflikte und Unschärfe.** Öffentliche Transformation bewegt sich zwischen Polen wie Stabilität und Veränderung, Effizienz und Verfahrensgerechtigkeit, Innovation und Rechtssicherheit, Offenheit und Datenschutz, Geschwindigkeit und Beteiligung oder Standardisierung und föderaler Autonomie (Krapf & Geiger, 2026, Folie 30). Ziele bleiben deshalb oft bewusst etwas offen formuliert, damit verschiedene Gruppen sie mittragen können – strategische Ambiguität (Eisenberg, 1984). Unschärfe ist nützlich, solange klar ist, wo sie gewollt ist und bis wann sie aufgelöst wird.
 
 ## So gehst du vor
 
-1. …
+1. **Problem beschreiben, ohne die Lösung vorwegzunehmen:** Was funktioniert heute für wen nicht? Beobachtungen und Annahmen getrennt festhalten.
+2. **Begründen, warum jetzt:** Was macht die Veränderung dringlich, und was geschieht, wenn nichts geschieht?
+3. **An Strategie und Politikfeld anbinden:** Wo kommt das Problem in bestehenden Strategien vor, und wer entscheidet und finanziert?
+4. **Umfeld einordnen:** Trends sammeln und nach Nähe ordnen, zwei mögliche Zukünfte durchspielen und festhalten, was bewusst beendet werden soll (Exnovation).
+5. **Tiefe der Veränderung entscheiden** mit der Entscheidungshilfe E1.
+6. **Rahmen klären:** Rechtsgrundlagen, Zuständigkeiten und Ebenen, übergeordnete Referenzrahmen, Moore-Check.
+7. **Zielkonflikte benennen** und für jeden einen Umgang festlegen.
 
 ## Werkzeug / Entscheidungshilfe
 
-…
+### Problemsatz (Vorlage)
+
+> Wir wollen **[was]** für **[wen]** verändern, weil **[Beleg]**. Jetzt, weil **[Anlass]**. Wenn nichts geschieht, **[Folge]**.
+
+Beobachtungen und Annahmen werden getrennt gekennzeichnet.
+
+### Strategiebezug
+
+In Anlehnung an das Analyse-Raster für Strategien (Krapf & Geiger, 2026, Folie 47), aber umgekehrt gefragt: Nicht was eine Strategie enthält, sondern wo das eigene Problem in bestehenden Strategien vorkommt.
+
+- Welche Strategie benennt das Problem oder ein verwandtes Ziel?
+- Auf welche Vision, welche Werte und welches Handlungsfeld zahlt das Vorhaben ein?
+- Wer entscheidet und finanziert?
+- Welche Themen des Politikfelds Digitalpolitik sind berührt (z. B. Daten, Sicherheit, Interoperabilität)?
+
+### Trends, Szenarien und Exnovation (eigene Zusammenstellung)
+
+Vorgehen nach Krapf und Geiger (2026, Folie 45): Signale beobachten, Trends strukturieren, Auswirkungen analysieren, Szenarien entwickeln, Handlungsoptionen ableiten, Annahmen laufend überprüfen.
+
+| Werkzeug | Leitfrage | Ergebnis |
+|---|---|---|
+| Trendradar | Welche Entwicklungen aus Technik, Gesellschaft, Recht und Politik wirken auf das Problem? Wie nah sind sie: handeln, vorbereiten oder beobachten? | Liste der Trends mit Nähe und Quelle |
+| Szenario-Denken | Was geschieht, wenn eine wichtige, aber unsichere Entwicklung eintritt – und was, wenn nicht? | zwei kurze Zukunftsbilder; Prüffrage: Trägt das Vorhaben in beiden? |
+| Exnovation | Was soll bewusst beendet werden: ein Ablauf, ein Werkzeug, eine Gewohnheit? | Liste mit: was endet, wer verliert was, bis wann, was ersetzt es |
+
+<DecisionAid entscheidung={e1} />
+
+Grundlage: Tokarski et al. (2024, S. 2–4), Krapf und Geiger (2026, Folie 42).
+
+### Rahmenblatt
+
+| Thema | Frage | Festhalten |
+|---|---|---|
+| Recht und Auftrag | Auf welcher Grundlage beruht das Vorhaben? Was ist nicht verhandelbar? | Rechtsgrundlagen, Auftrag, Schutzinteressen (z. B. Datenschutz) |
+| Zuständigkeiten und Ebenen | Wer entscheidet, wer setzt um? Was regelt eine übergeordnete Ebene, was die eigene Einheit? | zuständige Stellen, gemeinsamer Kern und Spielraum |
+| Referenzrahmen | Welche Prinzipien aus DVS, Tallinn und Berlin prägen das Zielbild? | übernommene Prinzipien, verbindlich oder als Orientierung |
+| Moore-Check | Welcher öffentliche Wert entsteht? Wer gibt Rückendeckung? Haben wir die Mittel? | Wert, Legitimität, Kapazität – je stark, schwach oder offen |
+
+**Referenzrahmen auf einen Blick**
+
+- **Strategie Digitale Verwaltung Schweiz 2024–2027** – Prinzipien: Nutzerzentrierung und Inklusion · Digital first und digital only · Interoperabilität und Mehrfachnutzung · Sicherheit, Vertrauen und Transparenz · Ganzheitlichkeit und Nachhaltigkeit (Digitale Verwaltung Schweiz, 2024).
+- **Tallinn-Erklärung (2017)** – Digital by default, Inklusion und Barrierefreiheit · Once only · Vertrauenswürdigkeit und Sicherheit · Offenheit und Transparenz · Interoperabilität by default; dazu Prinzipien der Nutzerzentrierung im Anhang (Tallinn Declaration, 2017).
+- **Berliner Erklärung (2020)** – Grundrechte und demokratische Werte · Teilhabe und digitale Inklusion · Befähigung und digitale Kompetenzen · Vertrauen und Sicherheit · digitale Souveränität und Interoperabilität · menschenzentrierte Systeme und innovative Technologien · resiliente und nachhaltige digitale Gesellschaft (Berlin Declaration, 2020).
+
+### Zielkonflikte und Unschärfe (eigene Zusammenstellung)
+
+Pro Zielkonflikt festhalten: zwischen welchen Polen, wo im Vorhaben, und welcher Umgang gilt:
+
+- **Vorrang festlegen**, wenn Recht oder Schutzinteressen es verlangen.
+- **Gemeinsamer Kern und Spielraum:** festlegen, was für alle gilt, und benennen, was Einheiten selbst lösen.
+- **Zeitlich staffeln:** ein Ziel zuerst, das andere in einer späteren Etappe.
+- **Entscheiden lassen:** Konflikte, die das Vorhaben nicht selbst lösen darf, über den Eskalationsweg ([Kapitel 7](../governance-rollen/)) entscheiden lassen.
+- **Bewusst offen lassen:** als Annahme kennzeichnen und einen Termin festlegen, an dem entschieden wird.
 
 ## Beispiel aus dem Anwendungsfall
 
 :::note[Beispiel: Wiederverwendbare Umfrage-Ressourcen]
-…
+- **Problemsatz:** Wir wollen die Arbeit mit Umfrage-Ressourcen am Institut verändern, weil Tools, Code und Lookup-Tabellen lokal oder in kleinen Einheiten liegen, das Wissen an einzelnen Personen hängt und Lookup-Tabellen (Beruf, Studienfach …) für jede Umfrage neu entstehen. Ohne Lookup-Tabellen entstehen Freitextantworten, die aufwändig nachcodiert werden müssen. Jetzt, weil eine grosse nationale Umfrage aufgegleist wird. Wenn nichts geschieht, wiederholt jede neue Umfrage denselben Aufwand.
+- **Strategiebezug:** [offen]
+- **Trends, Szenarien, Exnovation:** [offen]
+- **E1:** Transformieren. Die Logik der Arbeit ändert sich: von «jede Professur baut für sich» zu «was jemand aufbaut, nützt allen». Dazu braucht es neue Rollen (Ressourcen-Verantwortliche), neue Regeln und eine andere Kultur.
+- **Rahmen:** kantonales Datenschutzrecht; Wissenschaftsfreiheit – die Professuren sind in ihrer Methodenwahl autonom, deshalb Angebot statt Vorschrift; qualitative Belastbarkeit: Ressourcen werden geprüft, dokumentiert und versioniert, wo möglich auf anerkannten Klassifikationen. **Abgrenzung:** Geteilt werden Werkzeuge, keine Umfragedaten.
+- **Moore-Check:** Wert stark (Zeit und Datenqualität für die Forschung) · Legitimität offen (die Institutsleitung sieht noch keine Notwendigkeit) · Kapazität knapp (Pflegezeit).
+- **Zielkonflikt:** Die Hilfsassistenzen wünschen einen klaren Auftrag, die Professuren keine Vorschriften. Umgang: gemeinsamer Kern und Spielraum – «Erst prüfen, dann abweichen».
 :::
 
 ## Typische Fehler
 
-- …
+- Das Problem als fehlende Lösung formulieren («uns fehlt System X»).
+- Annahmen wie Belege behandeln.
+- Trends als Prognosen behandeln statt als mögliche Entwicklungen.
+- Nur Neues einführen und nichts beenden – dann laufen Alt und Neu parallel.
+- Jede Digitalisierung zur Transformation erklären, obwohl eine Optimierung genügt.
+- Zielkonflikte verschweigen, statt sie zu benennen und zu entscheiden.
 
 ## Prüfen und weiter
 
 <Milestones
 	id="transformationsnotwendigkeit"
 	items={[
-		'Auslöser und Problem sind in wenigen Sätzen beschrieben',
-		'Dringlichkeit (Warum jetzt?) ist begründet',
-		'Rechtlicher, organisatorischer und politischer Kontext ist beschrieben',
+		{
+			label: 'Problem begründet',
+			details: ['Abgeschlossen, wenn der Problemsatz steht, Beobachtungen und Annahmen getrennt sind und die Dringlichkeit begründet ist.'],
+		},
+		{
+			label: 'Umfeld eingeordnet',
+			details: ['Abgeschlossen, wenn Strategiebezug, Trends, zwei Szenarien und die Exnovationsliste vorliegen und die Tiefe der Veränderung (E1) entschieden ist.'],
+		},
+		{
+			label: 'Rahmen geklärt',
+			details: ['Abgeschlossen, wenn das Rahmenblatt ausgefüllt ist und jeder Zielkonflikt einen Umgang hat.'],
+		},
 	]}
 />
 
 ## Quellen
 
-- …
+- Berlin Declaration on Digital Society and Value-Based Digital Government. (2020, 8. Dezember). Europäische Kommission. [https://digital-strategy.ec.europa.eu/de/node/479](https://digital-strategy.ec.europa.eu/de/node/479)
+- Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999 (BV), SR 101, Art. 5.
+- Digitale Verwaltung Schweiz. (2024). *Strategie Digitale Verwaltung Schweiz 2024–2027*. [https://www.digitale-verwaltung-schweiz.ch/strategie](https://www.digitale-verwaltung-schweiz.ch/strategie)
+- Eisenberg, E. M. (1984). Ambiguity as strategy in organizational communication. *Communication Monographs, 51*(3), 227–242.
+- Krapf, J., & Geiger, C. (2026). *Transformation, Innovation und Public Sector* [Folien, On-Campus-Session 1, 24.09.2026]. Grundlagen Transformation, MSc Digital Government, BFH.
+- Mergel, I., Edelmann, N., & Haug, N. (2019). Defining digital transformation: Results from expert interviews. *Government Information Quarterly, 36*(4), 101385. [https://doi.org/10.1016/j.giq.2019.06.002](https://doi.org/10.1016/j.giq.2019.06.002)
+- Tallinn Declaration on eGovernment. (2017, 6. Oktober). Ministertreffen unter estnischer EU-Ratspräsidentschaft. [https://www.newsd.admin.ch/newsd/message/attachments/49838.pdf](https://www.newsd.admin.ch/newsd/message/attachments/49838.pdf)
+- Tokarski, K. O., Endrissat, N., & Kissling-Näf, I. (2024). Wandel, Change und Transformation: Modelle, Konzepte und Theorien von organisationalen Veränderungsprozessen. In K. O. Tokarski, I. Kissling-Näf & N. Endrissat (Hrsg.), *Transformationen gestalten* (S. 1–16). Springer Gabler. [https://doi.org/10.1007/978-3-658-42775-7_1](https://doi.org/10.1007/978-3-658-42775-7_1)
