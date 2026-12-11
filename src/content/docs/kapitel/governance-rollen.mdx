@@ -1,148 +1,145 @@
 ---
 title: '7. Governance und Stakeholder-Management'
-description: 'Die Projekt-Governance ist gestaltet: Gremien, Rollen mit AKV und Eskalationswege sind definiert.'
+description: 'Gremien und Rollen mit Aufgaben, Kompetenzen und Verantwortung festlegen, den Eskalationsweg klären und die Beteiligung der Stakeholder planen.'
 sidebar:
   order: 7
 ---
 
 import Milestones from '../../../components/Milestones.astro';
+import ChapterHead from '../../../components/ChapterHead.astro';
 
-## Ziel der Phase
+<ChapterHead
+	leitfrage="Wer entscheidet, wer arbeitet mit, und wie werden die Stakeholder beteiligt?"
+	ergebnis="Gremien und Rollen mit AKV, Eskalationsweg und Stakeholder-Matrix mit Beteiligungsform pro Stakeholder."
+	format="Arbeitssitzung mit Auftraggeber:in und Projektleitung; die Stakeholder-Map aus Kapitel 2 und der Entscheid über das Vorgehen aus Kapitel 6 liegen vor."
+	bautAuf={[
+		{ label: '2. Anspruchsgruppen und Bedürfnisse', href: '../anspruchsgruppen-stakeholder/' },
+		{ label: '6. Vorhaben einordnen und Vorgehen wählen', href: '../projektorganisation-vorgehen/' },
+	]}
+	liefertAn={[
+		{ label: '8. Phasen und Meilensteine', href: '../phasen-meilensteinplanung/' },
+		{ label: '9. Change Management', href: '../change-management/' },
+	]}
+/>
 
-Die Projekt-Governance des Transformationsvorhabens ist gestaltet: Die Gremien sind definiert, die Rollen sind mit Aufgaben, Kompetenzen und Verantwortung (AKV) beschrieben und besetzt, und die Eskalationswege sind festgelegt und kommuniziert.
+## Kurz erklärt
 
-Dieses Kapitel baut auf der Stakeholder-Map (Kapitel [«Anspruchsgruppen & Stakeholder»](../anspruchsgruppen-stakeholder/)) und der Wahl des Vorgehensmodells (Kapitel [«Projektorganisation & Vorgehen»](../projektorganisation-vorgehen/)) auf. Das Ergebnis fliesst in den Projektauftrag ein und wird in der [Phasen- und Meilensteinplanung](../phasen-meilensteinplanung/) weiterverwendet.
+**Governance** legt fest, wer die Richtung des Vorhabens vorgibt, wer entscheidet, was ausserhalb des Mandats des Projektteams liegt, und wer beaufsichtigt, ob das Vorhaben liefert (The Project Management Guide, 2020). Sie ist Teil der Governance der ganzen Organisation und wird von der Leitung der Organisation getragen (Schweizerische Bundeskanzlei, 2023, S. 165).
 
-## Konzept
+Im öffentlichen Sektor scheitern Vorhaben häufig an trägen Entscheiden, verwischter Verantwortung und unklarem Handlungsspielraum (Singler & Guenduez, 2025). Gute Governance heisst deshalb nicht mehr Gremien, sondern **wenige, klar benannte Rollen und Gremien, die entscheiden**, und einen **ausdrücklich zugesicherten Handlungsspielraum** für das Projektteam. Rollen werden nach dem AKV-Prinzip beschrieben: Wer eine Aufgabe hat, braucht die Kompetenz, darüber zu entscheiden, und trägt die Verantwortung für das Ergebnis (Schweizerische Bundeskanzlei, 2023, S. 147–148). Rollenklarheit ist in den Fallstudien aus der Schweizer Verwaltung der wichtigste Erfolgsfaktor (Wiesmann, 2026, S. 246).
 
-### Was ist Projekt-Governance?
-
-Projekt-Governance ist der Rahmen, der sicherstellt, dass das Vorhaben die vereinbarte Wirkung liefert und an den Zielen der Organisation ausgerichtet bleibt. Sie steht zwischen der Leitung der Organisation und dem Projekt und erfüllt drei Funktionen: Sie gibt die Richtung vor, sie trifft die Entscheidungen, die ausserhalb des Mandats des Projektteams liegen (etwa Änderungen an Umfang oder Budget), und sie übt die Aufsicht darüber aus, ob das Vorhaben gegenüber den vereinbarten Zielen liefert (The Project Management Guide, 2020). Projekt-Governance ist dabei kein eigenes Bauwerk, sondern Teil der Governance der Gesamtorganisation und muss vor allem durch deren Leitung getragen werden (Schweizerische Bundeskanzlei, 2023, S. 165).
-
-Warum das zählt, zeigt die Empirie zum öffentlichen Sektor der Schweiz: Zu den grössten Hindernissen für Veränderungsvorhaben gehören träges, ausweichendes Entscheidungsverhalten, über viele Stellen verwischte Verantwortung und ein unklarer Handlungsspielraum der Beteiligten (Singler & Guenduez, 2025). Gute Governance heisst deshalb nicht mehr Gremien, sondern wenige, klar benannte Entscheidungsstellen und ein ausdrücklich zugesicherter Spielraum für das Team.
+**Stakeholder-Management** baut auf der Stakeholder-Map aus Kapitel 2 auf. Die Map zeigt, wie viel Einfluss und Interesse ein Stakeholder hat ([Mendelow, 1981](https://aisel.aisnet.org/icis1981/20)). Hier wird daraus ein Plan: welcher Stakeholder mit welcher Einflussmöglichkeit beteiligt wird. Maximale Beteiligung ist kein Ziel an sich: Sie macht Wissen sichtbar und erhöht die Akzeptanz, kann aber Entscheide verzögern und Erwartungen wecken, die nicht erfüllt werden. Beteiligungsform und Entscheidungsspielraum müssen deshalb transparent sein (Krapf & Geiger, 2026, Folie 36).
 
 :::caution
-Mehrfache Genehmigungen durch Vorgesetzte und Gremien schaffen keine Sicherheit, sondern verteilen Verantwortung, bis sie niemand mehr trägt – nach dem Muster «die anderen haben es ja auch genehmigt» (Singler & Guenduez, 2025, S. 397). Pro Entscheidung gibt es genau eine zuständige Stelle; alle anderen werden konsultiert, genehmigen aber nicht.
+Mehrfache Genehmigungen durch Vorgesetzte und Gremien verteilen Verantwortung, bis sie niemand mehr trägt (Singler & Guenduez, 2025, S. 397). Für jeden Entscheid ist genau eine Rolle oder ein Gremium zuständig; alle anderen werden konsultiert.
 :::
 
-### Gremien: wer steuert?
+## So gehst du vor
 
-Für jedes Vorhaben braucht es mindestens drei Funktionen, die besetzt sein müssen – als eigene Gremien oder in schlanker Form:
+1. **Gremien festlegen:** Auftraggeber:in (genau eine Person, nicht zugleich Projektleitung), Lenkungsausschuss und Projektteam. Bei kleinen Vorhaben übernimmt die Auftraggeberin die Aufgaben des Lenkungsausschusses allein, mit einem festen, protokollierten Steuerungstermin; sonst besteht der Lenkungsausschuss aus vier bis sechs Personen. Festhalten, ob der Lenkungsausschuss entscheidet oder nur empfiehlt. Stakeholder ohne Sitz im Lenkungsausschuss können in einem informellen Sounding Board ihr Wissen einbringen.
+2. **Rollen mit AKV beschreiben:** mindestens die drei Pflichtrollen Auftraggeber:in, Projektleitung und fachliche Vertretung; Doppelrollen ausschliessen.
+3. **Handlungsspielraum schriftlich festhalten:** Was darf das Projektteam ohne Rückfrage entscheiden? Was bleibt zwingend bei der Linie (z. B. Personalrecht, Unterschriften)?
+4. **Eskalationsweg festlegen:** Projektteam → Projektleitung → Auftraggeber:in → Leitung der Organisation, mit Auslösern und vereinbarten Fristen.
+5. **Stakeholder-Matrix erstellen:** Für jeden Stakeholder aus der Map Beteiligungsform, Massnahme und verantwortliche Rolle festlegen. Wann die Massnahmen stattfinden, legt der Change-Plan in [Kapitel 9](../change-management/) fest.
+6. **An jedem Meilenstein überprüfen:** Haben sich Einfluss oder Interesse eines Stakeholders verändert? Sind neue Stakeholder dazugekommen?
 
-1. **Auftraggeber:in (Sponsor):** genau eine natürliche Person aus der Organisation, hierarchisch hoch genug angesiedelt, mit der Gesamtverantwortung für das Vorhaben. Sie ist im Rahmen des Projekts die oberste Entscheidungsinstanz, stellt die Ressourcen bereit und vertritt das Vorhaben gegenüber der Leitung (Schweizerische Bundeskanzlei, 2023, S. 146, 166).
-2. **Steuerungsgremium (Lenkungsausschuss):** vier bis sechs Personen – Sponsor, Vertretungen der Bereiche, die die Lösung nutzen, bei Bedarf eine Vertretung der erstellenden Seite (z. B. interne IT). Es tagt in festem Rhythmus (monatlich bis quartalsweise), setzt die Richtung, genehmigt Änderungen und öffnet in den eigenen Bereichen Türen (The Project Management Guide, 2020). Die Projektleitung bereitet die Sitzungen vor und leitet sie meist, entscheidet dort aber nicht mit.
-3. **Projektteam:** setzt um und entscheidet über das «Wie» innerhalb seines Mandats.
+## Werkzeug / Entscheidungshilfe
 
-Ob das Steuerungsgremium selbst entscheidet oder nur empfiehlt, ist eine Gestaltungsentscheidung: HERMES legt die Entscheidung allein bei der Auftraggeberin und gibt dem Projektausschuss Empfehlungskompetenz (Schweizerische Bundeskanzlei, 2023, S. 150); in der Praxis gibt es ebenso Programm-Boards aus Geschäftsleitungsmitgliedern, die als Gremium über das «Was» entscheiden (Andres & Meyer, 2026). Beides funktioniert – entscheidend ist, dass das Stimmrecht schriftlich festgelegt ist.
-
-Ergänzend hat sich ein informelles **Sounding Board** bewährt: wichtige Stakeholder, die kein formales Gremium bilden, aber Wissen einbringen, auf Abhängigkeiten hinweisen und Erkenntnisse in ihre Bereiche zurücktragen (Andres & Meyer, 2026). Die Besetzung ergibt sich direkt aus der Stakeholder-Map: Gruppen, die zufriedengestellt oder informiert werden sollen, finden hier einen Ort, ohne die Steuerung zu verlangsamen.
-
-:::note[Beispiel]
-Bei der Neuorganisation der Ablage ist die Abteilungsleiterin Auftraggeberin. Ein eigener Lenkungsausschuss lohnt sich bei dieser Grösse nicht – sie übernimmt dessen Funktion allein, aber mit einem festen, protokollierten Steuerungstermin pro Monat, damit Entscheidungen nachvollziehbar bleiben. Die Leitungsrunde der Abteilung dient als Sounding Board.
-:::
-
-### Rollen und AKV
-
-Jede Rolle wird nach demselben Muster beschrieben: **Aufgaben** (was sie tut), **Kompetenzen** (was sie entscheiden darf) und **Verantwortung** (wofür sie geradesteht). Dieses AKV-Schema entspricht dem Rollenmodell von HERMES, dem Projektmanagement-Standard der Schweizer Bundesverwaltung, der jede Rolle mit Verantwortung, Kompetenzen und Fähigkeiten beschreibt (Schweizerische Bundeskanzlei, 2023, S. 147–148).
-
-Drei Rollen sind in jedem Vorhaben zu besetzen, alle auf Seiten der Organisation, die die Lösung nutzt – nicht beim Dienstleister (Schweizerische Bundeskanzlei, 2023, S. 145, 167):
+### AKV-Tabelle der Pflichtrollen
 
 | Rolle | Aufgaben | Kompetenzen | Verantwortung |
 |---|---|---|---|
-| **Auftraggeber:in** | Vorhaben initiieren und steuern; Rahmen und Rollenbesetzung festlegen; Ressourcen bereitstellen; rechtzeitig entscheiden | Entscheidungen im Rahmen der Kompetenzordnung der Organisation; legt den Entscheidungsrahmen der Projektleitung fest; Eskalation an die Leitung | Gesamtverantwortung für Vorhaben und Zielerreichung |
-| **Projektleitung** | Projekt zur Zielerreichung führen; Berichtswesen; Stakeholder einbinden; Entscheide der Steuerung vorbereiten | Entscheidungen im mit der Auftraggeberin definierten Rahmen; Anordnungskompetenz im Projekt (ohne Eingriff in die Selbstorganisation eines agilen Teams) | Umsetzung in Zeit, Kosten und Qualität |
-| **Fachliche Vertretung** (bei agilem Vorgehen: Product Owner) | Anforderungen definieren; Varianten im Interesse der Organisation bewerten; Kommunikation mit dem Team | entscheidet über die Eigenschaften der Lösung im Rahmen des Budgets; definiert Akzeptanzkriterien | fachlicher Erfolg der Lösung |
+| **Auftraggeber:in** | Vorhaben initiieren und steuern; Rahmen und Rollenbesetzung festlegen; Ressourcen bereitstellen | entscheidet im Rahmen der Kompetenzordnung; legt den Entscheidungsrahmen der Projektleitung fest; eskaliert an die Leitung der Organisation | Gesamtverantwortung für Vorhaben und Zielerreichung |
+| **Projektleitung** | Projekt führen; berichten; Stakeholder einbinden; Entscheide vorbereiten | entscheidet im mit der Auftraggeberin definierten Rahmen | Umsetzung in Zeit, Kosten und Qualität |
+| **Fachliche Vertretung** (agil: Product Owner) | Anforderungen definieren; Varianten bewerten; mit dem Projektteam abstimmen | entscheidet über die Eigenschaften der Lösung im Rahmen des Budgets | fachlicher Erfolg der Lösung |
 
-Dazu kommen je nach Vorhaben weitere Rollen, etwa Teilprojektleitungen, Fachspezialist:innen oder eine unabhängige Qualitäts- und Risikorolle. Für die Verteilung der Entscheidungsrechte hat sich eine einfache Formel bewährt: Die Steuerung entscheidet über das «Was» des Vorhabens, die fachliche Vertretung über das «Was» im einzelnen Ergebnis, das Team über das «Wie» (Andres & Meyer, 2026).
+Quelle: Schweizerische Bundeskanzlei (2023, S. 145–157). Faustregel für die Entscheidungsrechte: Die Auftraggeberin entscheidet, beraten durch den Lenkungsausschuss, über das «Was» des Vorhabens; die fachliche Vertretung über das «Was» im einzelnen Ergebnis; das Projektteam über das «Wie» (Andres & Meyer, 2026).
 
-Die Fallstudien aus dem öffentlichen Sektor sind in einem Punkt eindeutig: Rollenklarheit ist der wichtigste Erfolgsfaktor. Im Staatssekretariat für Migration war die Klärung der Befugnisse des Teams gegenüber der Stammorganisation rückblickend «der entscheidende Faktor» (Wiesmann, 2026, S. 246); wo AKV fehlten, fühlte sich am Ende niemand für die Einführung zuständig (Hegele, 2026). Daraus folgen drei Regeln:
+### Eskalationstreppe
 
-1. **Keine Personalunion bei Schlüsselrollen.** Auftraggeber:in und Projektleitung dürfen nicht dieselbe Person sein (Schweizerische Bundeskanzlei, 2023, S. 146); auch Projektleitung und Product Owner in einer Person führten in der Praxis zu Überlastung und vernachlässigten Verantwortlichkeiten (Hegele, 2026; Keiser & Heimrich, 2026).
-2. **Schlüsselrollen sorgfältig einführen:** mit Anforderungsprofil, Onboarding und anfangs Begleitung durch eine erfahrene Person – die Akzeptanz der Rolle, nicht ihre Definition auf dem Papier, entscheidet über den Erfolg (Herrmann, 2026).
-3. **Mit mehr Schriftlichkeit rechnen, nicht mit weniger.** Auch und gerade agiles Arbeiten erfordert klare Rollenbeschreibungen; die Formalisierung nimmt eher zu (Kühler et al., 2026).
+| Stufe | Wer entscheidet | Auslöser |
+|---|---|---|
+| 1 | Projektleitung | Das Projektteam kann ein Problem nicht selbst lösen. |
+| 2 | Auftraggeber:in, beraten durch den Lenkungsausschuss | Die Frage liegt ausserhalb des Mandats der Projektleitung (Umfang, Budget, Konflikte zwischen Bereichen). |
+| 3 | Leitung der Organisation | Die Frage liegt ausserhalb der Kompetenzordnung der Auftraggeberin. |
 
-:::note[Beispiel]
-Im Ablage-Projekt ist die Abteilungsleiterin Auftraggeberin, eine Mitarbeiterin mit Projekterfahrung übernimmt die Projektleitung, und eine der künftigen Wissensverantwortlichen vertritt als fachliche Rolle die Nutzersicht: Sie entscheidet, wie die Ablagestruktur aussieht – die Projektleiterin entscheidet das nicht, auch wenn sie anderer Meinung ist.
+Jede Stufe entscheidet innert einer vereinbarten Frist oder reicht weiter (Schweizerische Bundeskanzlei, 2023, S. 117, 122, 148).
+
+### Stakeholder-Matrix
+
+**Schritt 1 – Zuordnung (eigene Zuordnung):** Das Feld in der Stakeholder-Map gibt die Grundhaltung vor; die Beteiligungsform macht sie konkret.
+
+| Feld in der Map | Grundhaltung | Typische Beteiligungsform |
+|---|---|---|
+| hoher Einfluss, hohes Interesse | eng einbinden | mitentscheiden oder mitwirken |
+| hoher Einfluss, tiefes Interesse | zufriedenstellen | konsultieren vor Entscheiden, die sie betreffen |
+| tiefer Einfluss, hohes Interesse | informieren | mitwirken in Tests, laufend informieren |
+| tiefer Einfluss, tiefes Interesse | beobachten | bei Bedarf informieren, Einordnung an Meilensteinen prüfen |
+
+Stark Betroffene mit wenig Einfluss dürfen nicht übergangen werden. Wer die Hauptlast der Veränderung trägt, kann bewusst höher eingestuft werden, als es die Map nahelegt.
+
+**Schritt 2 – Matrix ausfüllen:** eine Zeile pro Stakeholder mit den Spalten Stakeholder · Feld · Beteiligungsform · Massnahme · verantwortliche Rolle. Ein ausgefülltes Beispiel folgt unten.
+
+## Beispiel aus dem Anwendungsfall
+
+:::note[Beispiel: Wiederverwendbare Umfrage-Ressourcen]
+- **Gremien und Rollen:** Die Professur der nationalen Umfrage ist Auftraggeberin des Pilots, die Institutsleitung ab der Ausweitung und für den Go/No-Go-Entscheid. Projektleitung: eine Doktorandin der Pilot-Professur. Fachliche Vertretung: ein wissenschaftlicher Mitarbeiter. Projektteam: Hilfsassistenzen im Pilot, später Ressourcen-Verantwortliche je Professur. Beratend: Datenschutz und Informatik.
+- **Entscheid Handlungsspielraum:** Der Spielraum steht schriftlich im Auftrag: Die fachliche Vertretung entscheidet über Struktur und Inhalt der Lookup-Tabellen ohne Rückfrage. Das gleicht aus, dass ihre Entscheidungsbefugnis in der Linie wenig gefestigt ist.
+- **Entscheid Einstufung:** Die Hilfsassistenzen sind bewusst hochgestuft. Sie haben wenig Einfluss, tragen aber die Last der heutigen Nachcodierung.
+
+| Stakeholder | Feld | Beteiligungsform | Massnahme | Verantwortliche Rolle |
+|---|---|---|---|---|
+| Pilot-Professur | eng einbinden | mitentscheiden | Auftraggeberin des Pilots; gibt Arbeitszeit der Hilfsassistenzen frei | Projektleitung |
+| Hilfsassistenzen (hochgestuft) | eng einbinden | mitwirken | testen Zugangsformen mit echten Aufgaben, melden Rückmeldungen | fachliche Vertretung |
+| Doktorierende, wiss. Mitarbeitende | eng einbinden | mitwirken | nutzen und prüfen die Lookup-Tabellen, teilen eigene Ressourcen dokumentiert | fachliche Vertretung |
+| Institutsleitung | zufriedenstellen | konsultieren; mitentscheiden am Go/No-Go | persönliche Mail, Pilotzahlen an der Institutssitzung | Projektleitung |
+| übrige Professuren | zufriedenstellen | konsultieren | Demo je Professur; Angebot statt Vorschrift | fachliche Vertretung |
+| Datenschutz | zufriedenstellen | konsultieren | Datenschutz-Check des Konzepts | Projektleitung |
+| Informatik | beobachten | bei Bedarf informieren | Einordnung an Meilensteinen prüfen | Projektleitung |
+| Neueintretende | informieren | informieren | Kurzanleitung und gemeinsamer Ort | fachliche Vertretung |
 :::
 
-### Handlungsspielraum: was das Team ohne Rückfrage darf
+## Typische Fehler
 
-AKV regeln nicht nur, wer nach oben entscheidet, sondern auch den Freiraum nach unten. Unklarheit über den eigenen Spielraum hemmt Veränderung genauso wie fehlender Spielraum: Mitarbeitende brauchen die ausdrückliche – subjektive und objektive – Erlaubnis, Dinge anders zu machen (Singler & Guenduez, 2025, S. 395–396). Deshalb hält der Projektauftrag ausdrücklich fest, was das Team ohne Rückfrage darf, zum Beispiel Pilotgruppen auswählen, die Ablagestruktur ausprobieren und anpassen oder Arbeitsinstrumente wählen.
+- Mehrere Rollen oder Gremien genehmigen denselben Entscheid; am Ende trägt niemand die Verantwortung.
+- Schlüsselrollen in Personalunion besetzen, etwa Auftraggeber:in und Projektleitung oder Projektleitung und Product Owner (Hegele, 2026).
+- Rollen nur auf dem Papier beschreiben: Ohne Einführung und Akzeptanz der Rolle wirkt sie nicht (Herrmann, 2026).
+- Den Handlungsspielraum offen lassen: Schon die Unsicherheit, was erlaubt ist, hemmt (Singler & Guenduez, 2025, S. 395–396).
+- «Informieren» mit Beteiligung verwechseln oder stark Betroffene mit wenig Einfluss übergehen.
+- Die Matrix einmal erstellen und nie mehr anschauen.
 
-Als Faustregel gilt: Entscheidungen werden dort getroffen, wo das Wissen liegt. Zentral bleiben nur Entscheide, die strategisch und übergreifend sind (Scaled Agile, Inc., 2023). Zwei Grenzen sind dabei offen zu benennen: Rechtlich nicht delegierbare Führungsaufgaben wie Personalrecht, Unterschriften oder Beurteilungen bleiben bei der Linie (Wiesmann, 2026), und Routineaufgaben mit hoher Anforderung an Rechtssicherheit gehören bewusst nicht ins Experimentierfeld (Kirklies & Neumann, 2026).
-
-### Eskalationswege
-
-Eskalation ist kein Versagen, sondern ein Führungsinstrument: Ein Problem, das auf einer Stufe nicht oder nicht rechtzeitig gelöst werden kann, wird umgehend an die nächste Stufe gegeben (Schweizerische Bundeskanzlei, 2023, S. 117). Der Weg hat drei Stufen und wird im Projektauftrag festgehalten:
-
-1. **Team → Projektleitung:** Das Team löst Probleme zuerst selbst; was es nicht lösen kann, geht an die Projektleitung.
-2. **Projektleitung → Auftraggeber:in:** Was ausserhalb des Mandats der Projektleitung liegt – Umfang, Budget, Konflikte zwischen Bereichen –, entscheidet die Auftraggeberin, beraten durch das Steuerungsgremium.
-3. **Auftraggeber:in → Leitung der Organisation:** Was ausserhalb ihrer Kompetenzordnung liegt, eskaliert sie an die Leitung (Schweizerische Bundeskanzlei, 2023, S. 122, 148).
-
-Da HERMES weder Fristen noch Auslöser vorgibt, ergänzen wir beides: Jede Stufe entscheidet innert einer vereinbarten Frist (z. B. fünf Arbeitstage) oder reicht weiter – liegen lassen ist keine Option.
-
-Zwei Ergänzungen aus der Praxis machen Eskalation verträglicher. Erstens lassen sich viele Eskalationen vermeiden, wenn Prioritäten und Abhängigkeiten in regelmässigen, gemeinsamen Planungsformaten verhandelt werden statt in Einzel-Eskalationen, die stets Gewinner und Verlierer erzeugen (Keiser & Heimrich, 2026; Scaled Agile, Inc., 2026). Zweitens braucht es ein eigenes Format für Konflikte zwischen Projekt und Linie, wenn die Zuständigkeiten über Rollen statt über eine Umstrukturierung geregelt werden – genau dort entstehen die Spannungen (Andres & Meyer, 2026).
-
-:::note[Beispiel]
-Wie tief die Ablagestruktur gegliedert wird, entscheidet das Team selbst. Dass eine Gruppe ihre Ablagepflicht ablehnt, bespricht die Projektleiterin mit der betroffenen Gruppenleitung; kommt keine Einigung zustande, entscheidet die Abteilungsleiterin innert zwei Wochen – und das Team weiss von Anfang an, dass dieser Weg so vorgesehen ist.
-:::
-
-### Projekt und Linie
-
-Governance im Projekt ersetzt die Linie nicht: Linienvorgesetzte bleiben trotz aller Delegation gegenüber der Organisation für das Resultat verantwortlich, und korrektive Massnahmen laufen über die Linie (Keiser & Heimrich, 2026; Huber & Stoll, 2026). Die Führungsrolle wandelt sich dabei vom Zuteilen von Aufgaben zum Ermöglichen – was das für Leadership konkret heisst, vertieft das Kapitel [«Leadership & Kultur»](../leadership-kultur/).
-
-Für eine Transformation im Wissensmanagement lohnt sich ein zweiter Blick auf Formate, die Steuerung und Wissensfluss verbinden: Communities of Practice für den informellen Austausch über Abteilungsgrenzen, Kompetenzzentren als gebündelte Anlaufstelle für Expertise und verbindliche Fachzirkel (Gilden) mit Standardagenda und Ergebnissicherung (Huber & Stoll, 2026; Keiser & Heimrich, 2026). Sie sind zugleich Governance-Baustein und Wissensmanagement-Instrument – und damit ein Stück der Lösung, die das Vorhaben anstrebt.
-
-## Meilensteine und Anwendung
-
-Diese Meilensteine dienen als Hilfe zur Selbsteinschätzung, ob die Governance trägt. Der Test ist einfach: Wenn für die nächste anstehende Entscheidung sofort klar ist, wer sie trifft und bis wann – und niemand zweiter sie genehmigen muss –, ist die Governance brauchbar.
+## Prüfen und weiter
 
 <Milestones
 	id="governance-rollen"
 	items={[
 		{
 			label: 'Gremien definiert',
-			details: [
-				'Auftraggeber:in ist benannt (eine Person, nicht zugleich Projektleitung); Steuerungsgremium mit Mitgliedern, Takt und Stimmrecht ist festgelegt – oder bei kleinen Vorhaben ein fester, protokollierter Steuerungstermin mit der Auftraggeberin',
-				'Abgeschlossen, wenn jede der drei Governance-Funktionen (Richtung, Entscheidung, Aufsicht) genau einer Stelle zugeordnet ist',
-			],
+			details: ['Abgeschlossen, wenn jede der drei Governance-Funktionen (Richtung, Entscheidung, Aufsicht) genau einer Rolle oder einem Gremium zugeordnet ist und feststeht, ob der Lenkungsausschuss entscheidet oder empfiehlt.'],
 		},
 		{
 			label: 'Rollen mit AKV beschrieben und besetzt',
-			details: [
-				'Für jede Rolle sind Aufgaben, Kompetenzen und Verantwortung schriftlich festgehalten, einschliesslich des Handlungsspielraums des Teams; unvereinbare Doppelrollen sind ausgeschlossen',
-				'Abgeschlossen, wenn jede wichtige Entscheidung genau einer Rolle zugeordnet ist (keine Lücken, keine Doppelungen) und die Schlüsselrollen besetzt sind',
-			],
+			details: ['Abgeschlossen, wenn jeder wichtige Entscheid genau einer Rolle zugeordnet ist, der Handlungsspielraum des Projektteams schriftlich festgehalten ist und keine unvereinbaren Doppelrollen bestehen.'],
 		},
 		{
-			label: 'Eskalationswege festgelegt und kommuniziert',
-			details: [
-				'Die drei Stufen mit Auslösern («nicht rechtzeitig lösbar», «ausserhalb des Mandats») und Fristen stehen im Projektauftrag; ein Format für Konflikte zwischen Projekt und Linie ist vorgesehen',
-				'Abgeschlossen, wenn Team und betroffene Linienstellen den Weg kennen und die erste Eskalation nicht improvisiert werden muss',
-			],
+			label: 'Eskalationsweg festgelegt',
+			details: ['Abgeschlossen, wenn Stufen, Auslöser und Fristen im Projektauftrag stehen und den Beteiligten bekannt sind.'],
+		},
+		{
+			label: 'Stakeholder-Matrix erstellt',
+			details: ['Abgeschlossen, wenn für jeden Stakeholder Beteiligungsform, Massnahme und verantwortliche Rolle feststehen.'],
 		},
 	]}
 />
-
-## Werkzeuge & Vorlagen
-
-- AKV-Tabelle: eine Zeile pro Rolle, Spalten Rolle/Besetzung, Aufgaben, Kompetenzen, Verantwortung – inkl. einer Zeile «Handlungsspielraum des Teams»
-- Gremienübersicht: Gremium, Zusammensetzung, Aufgabe, Entscheidungs- oder Empfehlungskompetenz, Takt
-- Eskalationstreppe: drei Stufen mit Auslöser und Frist, als Teil des Projektauftrags
-- Stakeholder-Map (Einfluss × Interesse), aus dem Kapitel [«Anspruchsgruppen & Stakeholder»](../anspruchsgruppen-stakeholder/), für die Besetzung von Gremien und Sounding Board
 
 ## Quellen
 
 - Andres, S., & Meyer, B. (2026). Agile Transformation bei einem Energieversorger – mit agilen Methoden zu mehr Kundenzentrierung und Zusammenarbeit. In Y. Hegele & A. Stoll (Hrsg.), *Agiles Arbeiten im öffentlichen Sektor* (S. 309–322). Springer VS. [https://doi.org/10.1007/978-3-658-48296-1_17](https://doi.org/10.1007/978-3-658-48296-1_17)
 - Hegele, Y. (2026). Agile Teamstrukturen: Die Einführung von Kompetenzpools in einer kantonalen Geoinformationsstelle. In Y. Hegele & A. Stoll (Hrsg.), *Agiles Arbeiten im öffentlichen Sektor* (S. 283–291). Springer VS. [https://doi.org/10.1007/978-3-658-48296-1_15](https://doi.org/10.1007/978-3-658-48296-1_15)
 - Herrmann, S. (2026). Einsatz des Scaled Agile Frameworks für die Entwicklung digitaler Verwaltungsleistungen – Rollen und Erfolgsfaktoren. In Y. Hegele & A. Stoll (Hrsg.), *Agiles Arbeiten im öffentlichen Sektor* (S. 271–282). Springer VS. [https://doi.org/10.1007/978-3-658-48296-1_14](https://doi.org/10.1007/978-3-658-48296-1_14)
-- Huber, A., & Stoll, A. (2026). «Our Agile Way» – Agile Transformation in der Hochschulverwaltung. In Y. Hegele & A. Stoll (Hrsg.), *Agiles Arbeiten im öffentlichen Sektor* (S. 293–307). Springer VS. [https://doi.org/10.1007/978-3-658-48296-1_16](https://doi.org/10.1007/978-3-658-48296-1_16)
-- Keiser, M., & Heimrich, S. (2026). Agile Transformation im IT-Service Center des Eidgenössischen Justiz- und Polizeidepartements (ISC-EJPD). In Y. Hegele & A. Stoll (Hrsg.), *Agiles Arbeiten im öffentlichen Sektor* (S. 255–270). Springer VS. [https://doi.org/10.1007/978-3-658-48296-1_13](https://doi.org/10.1007/978-3-658-48296-1_13)
-- Kirklies, P.-C., & Neumann, O. (2026). Die Übersetzung von Agilität in die öffentliche Verwaltung: Kultur, Governance oder Methode? In Y. Hegele & A. Stoll (Hrsg.), *Agiles Arbeiten im öffentlichen Sektor* (S. 41–66). Springer VS. [https://doi.org/10.1007/978-3-658-48296-1_3](https://doi.org/10.1007/978-3-658-48296-1_3)
-- Kühler, J., Drathschmidt, N., & Großmann, D. (2026). Ich tue, also bin ich? Facetten und Auswirkungen von Agilität auf öffentliche Organisationen. In Y. Hegele & A. Stoll (Hrsg.), *Agiles Arbeiten im öffentlichen Sektor* (S. 67–87). Springer VS. [https://doi.org/10.1007/978-3-658-48296-1_4](https://doi.org/10.1007/978-3-658-48296-1_4)
-- Scaled Agile, Inc. (2023, 4. Mai). *SAFe Lean-Agile principles*. SAFe 6.0. [https://framework.scaledagile.com/safe-lean-agile-principles](https://framework.scaledagile.com/safe-lean-agile-principles)
-- Scaled Agile, Inc. (2026, 20. März). *ART sync*. SAFe 6.0. [https://framework.scaledagile.com/art-sync](https://framework.scaledagile.com/art-sync)
-- Schweizerische Bundeskanzlei. (2023). *HERMES Referenzhandbuch – Projektmanagement* (Ausgabe 2022, 1. Aufl.). Bundeskanzlei BK, Digitale Transformation und IKT-Lenkung. [https://www.hermes.admin.ch](https://www.hermes.admin.ch)
+- Krapf, J., & Geiger, C. (2026). *Transformation, Innovation und Public Sector* [Folien, On-Campus-Session 1, 24.09.2026]. Grundlagen Transformation, MSc Digital Government, BFH.
+- Mendelow, A. L. (1981). Environmental scanning: The impact of the stakeholder concept. *ICIS 1981 Proceedings*, 20. [https://aisel.aisnet.org/icis1981/20](https://aisel.aisnet.org/icis1981/20)
+- Schweizerische Bundeskanzlei. (2023). *HERMES Referenzhandbuch – Projektmanagement* (Ausgabe 2022, 1. Aufl.). Bundeskanzlei BK.
 - Singler, S., & Guenduez, A. A. (2025). Barriers to public sector innovation in Switzerland: A phase-based investigation. *Australian Journal of Public Administration, 84*(2), 381–402. [https://doi.org/10.1111/1467-8500.12639](https://doi.org/10.1111/1467-8500.12639)
 - The Project Management Guide. (2020, 4. September). *What is project governance?* [Video]. YouTube. [https://www.youtube.com/watch?v=OlS7cqdPljw](https://www.youtube.com/watch?v=OlS7cqdPljw)
 - Wiesmann, A. (2026). Konzepte und Prinzipien der autonomen Organisation und Selbstverwaltung im Staatssekretariat für Migration. In Y. Hegele & A. Stoll (Hrsg.), *Agiles Arbeiten im öffentlichen Sektor* (S. 241–254). Springer VS. [https://doi.org/10.1007/978-3-658-48296-1_12](https://doi.org/10.1007/978-3-658-48296-1_12)
