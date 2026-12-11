@@ -12,7 +12,7 @@ import zeitplan from '../../../assets/images/zeitplan-fallbeispiel.svg';
 
 <ChapterHead
 	leitfrage="In welchen Schritten erreichen wir das Zielbild, und wo wird jeweils entschieden, ob es weitergeht?"
-	ergebnis="Phasenplan mit Meilensteinen (je Entscheidungskriterium und entscheidende Rolle), Abhängigkeitsliste mit kritischem Pfad."
+	ergebnis="Zeitplan mit Phasen und Meilensteinen, Meilenstein-Tabelle (je Entscheidungskriterium und entscheidende Rolle), Abhängigkeitsliste mit den kritischen Abhängigkeiten."
 	format="Arbeitssitzung mit Projektleitung und fachlicher Vertretung; Freigabe durch die Auftraggeberin. Zielbild, Vorgehensmodell (Kapitel 6) und Gremien (Kapitel 7) liegen vor."
 	bautAuf={[
 		{ label: '6. Vorhaben einordnen und Vorgehen wählen', href: '../projektorganisation-vorgehen/' },
@@ -37,20 +37,32 @@ Im öffentlichen Sektor zählen zwei Lehren besonders. Erstens das **Kritischste
 2. **Phasen festlegen** nach dem Vorgehensmodell aus Kapitel 6; bei hybrid festhalten, wo innerhalb der Umsetzung in Releases gearbeitet wird.
 3. **Meilensteine setzen:** pro Meilenstein das Ergebnis, das vorliegen muss, das Entscheidungskriterium und die Rolle oder das Gremium, das entscheidet (aus Kapitel 7).
 4. **Das Kritischste nach vorne ziehen:** die riskanteste Anforderung oder Annahme so früh wie möglich prüfen, zum Beispiel in einem Pilot.
-5. **Abhängigkeiten erfassen und den kritischen Pfad markieren;** Termine anderer Gremien (Budget, Freigaben, Stellungnahmen) von Anfang an eintragen.
+5. **Abhängigkeiten erfassen und die kritischen markieren;** Termine anderer Gremien (Budget, Freigaben, Stellungnahmen) von Anfang an in den Zeitplan eintragen.
 6. **Meilensteine an den Change-Plan übergeben:** [Kapitel 9](../change-management/) legt die Begleitmassnahmen auf dieselben Meilensteine.
 
 ## Werkzeug / Entscheidungshilfe
 
-### Phasen- und Meilensteinplan (Vorlage)
+### Zeitplan-Raster (Vorlage)
 
-| Phase | Ergebnis am Ende | Meilenstein | Entscheidungskriterium | Entscheidet |
+| Ebene | Monat 1 | Monat 2 | Monat 3 | … |
 |---|---|---|---|---|
-| Initialisierung | Auftrag, Vorgehen, Rollen | M1 Projektauftrag | … | Auftraggeber:in |
-| … | … | M2 … | … | … |
-| Abschluss | Übergabe an die Linie, Erfahrungen | Mn Projektabschluss | Betrieb und Verantwortung nach dem Projekt geregelt | Auftraggeber:in |
+| Phasen | … | … | … | … |
+| Arbeitsergebnisse | … | … | … | … |
+| Externe Termine und Abhängigkeiten | … | … | … | … |
+| Change und Beteiligung (aus Kapitel 9) | … | … | … | … |
+| Meilensteine | | M1 | | … |
 
-Als Darstellung eignet sich ein Zeitplan mit vier Ebenen: **Phasen**, **Arbeitsergebnisse**, **externe Termine und Abhängigkeiten** (was das Vorhaben nicht selbst steuert, etwa Budgetzyklen oder Sitzungen anderer Gremien) und **Change und Beteiligung** (aus Kapitel 9), darunter die Meilensteine. Ein Beispiel folgt unten.
+Externe Termine sind Fixpunkte, die das Vorhaben nicht selbst steuert, etwa Budgetzyklen, Sitzungen anderer Gremien oder Stellungnahmen. Ein ausgefüllter Zeitplan folgt im Beispiel unten.
+
+### Meilenstein-Tabelle (Vorlage)
+
+| Meilenstein | Ergebnis, das vorliegen muss | Entscheidungskriterium | Entscheidet |
+|---|---|---|---|
+| M1 Projektauftrag | Auftrag, Vorgehen, Rollen | … | Auftraggeber:in |
+| M2 … | … | … | … |
+| Mn Projektabschluss | Übergabe an die Linie, Erfahrungen | Betrieb und Verantwortung nach dem Projekt geregelt | Auftraggeber:in |
+
+Die Meilensteine tragen in Zeitplan und Tabelle dieselben Nummern.
 
 ### Meilenstein-Check
 
@@ -64,9 +76,20 @@ Mögliche Entscheide: **weiter** · **anpassen** (Plan oder Zielbild überarbeit
 
 ### Abhängigkeitsliste (eigene Zusammenstellung)
 
-| Abhängigkeit | Art | Wenn sie fehlt | Massnahme | Kritischer Pfad? |
-|---|---|---|---|---|
-| … braucht … | fachlich · technisch · rechtlich-organisatorisch · personell | … | … | ja / nein |
+Die Liste beantwortet drei Fragen: Was muss zuerst fertig sein? Was davon steuert das Vorhaben nicht selbst? Was verschiebt das Ende oder gefährdet das Zielbild, wenn es fehlt?
+
+Abhängigkeiten finden – Leitfragen pro Art:
+
+- **fachlich:** Welches Ergebnis setzt ein anderes voraus?
+- **technisch:** Welche Systeme, Zugänge oder Daten braucht es?
+- **rechtlich-organisatorisch:** Welche Freigabe, Stellungnahme oder Gremiensitzung muss vorher stattfinden?
+- **personell:** Wer wird gleichzeitig an mehreren Stellen gebraucht, und wer muss Arbeitszeit freigeben?
+
+| Abhängigkeit | Art | Wer steuert sie? | Wenn sie fehlt | Massnahme | Kritisch? |
+|---|---|---|---|---|---|
+| … braucht … | fachlich · technisch · rechtlich-organisatorisch · personell | Vorhaben / extern | … | … | ja / nein |
+
+**Lesart:** Externe Abhängigkeiten kommen in die Zeile «Externe Termine und Abhängigkeiten» des Zeitplans. Kritisch ist eine Abhängigkeit, wenn ihr Fehlen das Ende verschiebt (kritischer Pfad) oder das Zielbild gefährdet. Kritische Abhängigkeiten werden im Zeitplan markiert, erhalten früh eine Massnahme und werden wenn nötig zum Entscheidungskriterium am nächsten Meilenstein.
 
 ## Beispiel aus dem Anwendungsfall
 
@@ -76,11 +99,20 @@ Mögliche Entscheide: **weiter** · **anpassen** (Plan oder Zielbild überarbeit
 - **Entscheidungskriterium M4:** mindestens 30 % weniger Zeit für das Nachcodieren als bei der letzten vergleichbaren Umfrage, Qualität stichprobengeprüft.
 - **Kritischer Pfad:** Die Lookup-Tabellen müssen beim Feldstart der nationalen Umfrage stehen – sonst wartet der Pilot ein Jahr.
 - **Entscheid:** Das Kritischste zuerst – der Pilot prüft in der laufenden Umfrage, ob die Methode wirkt, bevor das ganze Institut einbezogen wird.
+
+**Abhängigkeitsliste**
+
+| Abhängigkeit | Art | Wer steuert sie? | Wenn sie fehlt | Massnahme | Kritisch? |
+|---|---|---|---|---|---|
+| Lookup-Tabellen brauchen den Feldstart der nationalen Umfrage | fachlich | extern | der Pilot wartet ein Jahr | Lookup-Tabellen vor dem Feldstart fertigstellen | ja |
+| Konzept (M2) braucht die Stellungnahme des Datenschutzes | rechtlich-organisatorisch | extern | das Konzept kann nicht freigegeben werden | Datenschutz früh im Konzept anfragen | nein |
+| Go/No-Go (M4) braucht die Nachcodier-Zeit der letzten Umfrage als Ausgangswert | fachlich | Vorhaben | das Kriterium «30 % weniger» ist nicht prüfbar | Ausgangswert in der Initialisierung erheben | ja |
+| Ausweitung braucht Pflegezeit der Ressourcen-Verantwortlichen | personell | extern (Professuren) | die geteilten Ressourcen veralten, das Projekt verliert seinen Sinn | Pflegezeit im Pensum vor M4 vereinbaren | ja |
 :::
 
 <Figure
 	src={zeitplan}
-	alt="Zeitplan von Dezember 2026 bis Dezember 2027 mit vier Ebenen. Phasen: Initialisierung, Konzept, Realisierung Pilot, Gate im Juli, Einführung und Ausweitung, Review im Dezember. Arbeitsergebnisse: Lookup-Tabellen bauen (kritischer Pfad), Zugangsform testen, Wirkung messen, Code teilen, gemeinsamer Ort für alle Professuren. Externe Termine: Feldphase der Umfrage ab Januar und Datenaufbereitung ab April; ein Pfeil zeigt, dass die Lookup-Tabellen beim Feldstart stehen müssen. Change und Beteiligung: Kernteam bilden, mit Assistenzen testen, Mail an die Leitung und Institutssitzung, Demo je Professur, Botschafter und Feedback. Darunter die Meilensteine M1 Pilotauftrag Ende Januar, M2 Konzept und Datenschutz-Check Ende März, M3 Pilot ausgewertet Ende Juni, M4 Go/No-Go Ende Juli, M5 Review im Dezember."
+	alt="Zeitplan von Dezember 2026 bis Dezember 2027 mit vier Ebenen. Phasen: Initialisierung, Konzept, Realisierung Pilot, Gate im Juli, Einführung und Ausweitung, Review im Dezember. Arbeitsergebnisse: Ausgangswert erheben und Lookup-Tabellen bauen (beide kritisch), Zugangsform testen, Wirkung messen, Code teilen, gemeinsamer Ort für alle Professuren. Externe Termine: Feldphase der Umfrage ab Januar und Datenaufbereitung ab April; ein Pfeil zeigt, dass die Lookup-Tabellen beim Feldstart stehen müssen; die Pflegezeit muss bis zum Go/No-Go von den Professuren freigegeben sein (kritisch). Change und Beteiligung: Kernteam bilden, mit Assistenzen testen, Mail an die Leitung und Institutssitzung, Demo je Professur, Botschafter und Feedback. Darunter die Meilensteine M1 Pilotauftrag Ende Januar, M2 Konzept und Datenschutz-Check Ende März, M3 Pilot ausgewertet Ende Juni, M4 Go/No-Go Ende Juli, M5 Review im Dezember."
 	caption="Zeitplan des Fallbeispiels mit Phasen, Arbeitsergebnissen, externen Abhängigkeiten, Change-Massnahmen und Meilensteinen"
 />
 
@@ -108,7 +140,7 @@ Mögliche Entscheide: **weiter** · **anpassen** (Plan oder Zielbild überarbeit
 		},
 		{
 			label: 'Abhängigkeiten erfasst',
-			details: ['Abgeschlossen, wenn die Abhängigkeitsliste vorliegt, der kritische Pfad markiert ist und die riskanteste Annahme früh geprüft wird.'],
+			details: ['Abgeschlossen, wenn die Abhängigkeitsliste vorliegt, die kritischen Abhängigkeiten im Zeitplan markiert sind und eine Massnahme haben.'],
 		},
 	]}
 />
