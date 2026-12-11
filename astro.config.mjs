@@ -43,7 +43,11 @@ export default defineConfig({
 				},
 				{
 					label: 'Abschluss',
-					items: ['kapitel/gestaltungsprinzipien-grenzen', 'kapitel/quellen-ki-deklaration'],
+					items: [
+						'kapitel/indikatoren-lernen',
+						'kapitel/gestaltungsprinzipien-grenzen',
+						'kapitel/quellen-ki-deklaration',
+					],
 				},
 				{ label: 'Theorie', collapsed: true, items: [{ autogenerate: { directory: 'theorie' } }] },
 			],
