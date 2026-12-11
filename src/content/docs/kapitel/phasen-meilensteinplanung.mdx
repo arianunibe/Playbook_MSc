@@ -1,21 +1,19 @@
 ---
 title: '8. Phasen und Meilensteine'
-description: 'Den Weg zum Zielbild in Phasen gliedern, Meilensteine mit Entscheidungskriterien setzen und Abhängigkeiten sichtbar machen.'
+description: 'Den Weg zum Zielbild in Phasen gliedern, Meilensteine als Entscheidungspunkte setzen und Abhängigkeiten sichtbar machen.'
 sidebar:
   order: 8
 ---
 
 import Milestones from '../../../components/Milestones.astro';
 import ChapterHead from '../../../components/ChapterHead.astro';
-
-:::caution[Entwurf]
-Dieses Kapitel wird gerade neu aufgebaut.
-:::
+import Figure from '../../../components/Figure.astro';
+import zeitplan from '../../../assets/images/zeitplan-fallbeispiel.svg';
 
 <ChapterHead
-	leitfrage="…"
-	ergebnis="…"
-	format="…"
+	leitfrage="In welchen Schritten erreichen wir das Zielbild, und wo wird jeweils entschieden, ob es weitergeht?"
+	ergebnis="Phasenplan mit Meilensteinen (je Entscheidungskriterium und entscheidende Rolle), Abhängigkeitsliste mit kritischem Pfad."
+	format="Arbeitssitzung mit Projektleitung und fachlicher Vertretung; Freigabe durch die Auftraggeberin. Zielbild, Vorgehensmodell (Kapitel 6) und Gremien (Kapitel 7) liegen vor."
 	bautAuf={[
 		{ label: '6. Vorhaben einordnen und Vorgehen wählen', href: '../projektorganisation-vorgehen/' },
 		{ label: '7. Governance und Stakeholder-Management', href: '../governance-rollen/' },
@@ -25,37 +23,99 @@ Dieses Kapitel wird gerade neu aufgebaut.
 
 ## Kurz erklärt
 
-…
+Ein Phasenplan zerlegt den Weg zum Zielbild in Abschnitte. Jede Phase endet mit einem **Meilenstein**. Ein Meilenstein ist kein Datum, sondern ein **Entscheid**: Liegen die geforderten Ergebnisse vor, entscheidet die zuständige Rolle, ob es weitergeht, und gibt die Mittel für den nächsten Abschnitt frei (Schweizerische Bundeskanzlei, 2023, S. 14, 19). Werden die Kriterien nicht erfüllt, kann das Vorhaben angehalten, angepasst oder abgebrochen werden (The Project Management Guide, 2020).
+
+Das Vorgehensmodell aus Kapitel 6 bestimmt die Phasen. HERMES gliedert ein klassisches Projekt in fünf Phasen (Initialisierung, Konzept, Realisierung, Einführung, Abschluss), ein agiles in drei (Initialisierung, Umsetzung, Abschluss). Bei hybridem Vorgehen bleibt der klassische Rahmen mit Freigaben bestehen; innerhalb der Umsetzung entsteht die Lösung schrittweise in Releases, von einer ersten nutzbaren Version bis zum Betrieb (Schweizerische Bundeskanzlei, 2023, S. 12, 19; Krapf, 2026a).
+
+**Abhängigkeiten** bestimmen die Reihenfolge stärker als Wünsche: Ein Ergebnis braucht ein anderes, eine Freigabe braucht eine Stellungnahme, dieselben Personen werden mehrfach gebraucht. Die Kette der Arbeiten, bei der jede Verzögerung das Ende verschiebt, ist der **kritische Pfad**.
+
+Im öffentlichen Sektor zählen zwei Lehren besonders. Erstens das **Kritischste zuerst**: Beim SAP-Logistiksystem der Armee kam die kritischste Anforderung zuletzt und ist heute erst «nach 2035» vorgesehen (Krapf, 2026a). Zweitens **Termine sachlich begründen**: Beim Flughafen BER wurden Termine politisch festgelegt (Krapf, 2026a). Und ein Abbruch am Meilenstein ist kein Versagen, sondern ein zulässiges Ergebnis; die Unfähigkeit, Scheitern zu akzeptieren, ist in der Schweizer Verwaltung eine zentrale Barriere (Singler & Guenduez, 2025, S. 398).
 
 ## So gehst du vor
 
-1. …
+1. **Vom Zielbild rückwärts planen:** Was muss zum Zieltermin gelten? Welche Zwischenzustände führen dorthin?
+2. **Phasen festlegen** nach dem Vorgehensmodell aus Kapitel 6; bei hybrid festhalten, wo innerhalb der Umsetzung in Releases gearbeitet wird.
+3. **Meilensteine setzen:** pro Meilenstein das Ergebnis, das vorliegen muss, das Entscheidungskriterium und die Rolle oder das Gremium, das entscheidet (aus Kapitel 7).
+4. **Das Kritischste nach vorne ziehen:** die riskanteste Anforderung oder Annahme so früh wie möglich prüfen, zum Beispiel in einem Pilot.
+5. **Abhängigkeiten erfassen und den kritischen Pfad markieren;** Termine anderer Gremien (Budget, Freigaben, Stellungnahmen) von Anfang an eintragen.
+6. **Meilensteine an den Change-Plan übergeben:** [Kapitel 9](../change-management/) legt die Begleitmassnahmen auf dieselben Meilensteine.
 
 ## Werkzeug / Entscheidungshilfe
 
-…
+### Phasen- und Meilensteinplan (Vorlage)
+
+| Phase | Ergebnis am Ende | Meilenstein | Entscheidungskriterium | Entscheidet |
+|---|---|---|---|---|
+| Initialisierung | Auftrag, Vorgehen, Rollen | M1 Projektauftrag | … | Auftraggeber:in |
+| … | … | M2 … | … | … |
+| Abschluss | Übergabe an die Linie, Erfahrungen | Mn Projektabschluss | Betrieb und Verantwortung nach dem Projekt geregelt | Auftraggeber:in |
+
+Als Darstellung eignet sich ein Zeitplan mit vier Ebenen: **Phasen**, **Arbeitsergebnisse**, **externe Termine und Abhängigkeiten** (was das Vorhaben nicht selbst steuert, etwa Budgetzyklen oder Sitzungen anderer Gremien) und **Change und Beteiligung** (aus Kapitel 9), darunter die Meilensteine. Ein Beispiel folgt unten.
+
+### Meilenstein-Check
+
+An jedem Meilenstein drei Fragen:
+
+1. Liegen die geforderten Ergebnisse vor, und ist das Entscheidungskriterium erfüllt?
+2. Bringt der nächste Abschnitt das Zielbild noch näher, und bleiben die nicht verhandelbaren Anforderungen gewahrt?
+3. Sind die Mittel für den nächsten Abschnitt freigegeben und die Betroffenen vorbereitet (Kapitel 9)?
+
+Mögliche Entscheide: **weiter** · **anpassen** (Plan oder Zielbild überarbeiten) · **abbrechen** (Schweizerische Bundeskanzlei, 2023, S. 121, 171; Singler & Guenduez, 2025).
+
+### Abhängigkeitsliste (eigene Zusammenstellung)
+
+| Abhängigkeit | Art | Wenn sie fehlt | Massnahme | Kritischer Pfad? |
+|---|---|---|---|---|
+| … braucht … | fachlich · technisch · rechtlich-organisatorisch · personell | … | … | ja / nein |
 
 ## Beispiel aus dem Anwendungsfall
 
 :::note[Beispiel: Wiederverwendbare Umfrage-Ressourcen]
-…
+- **Phasen (hybrid, HERMES):** Initialisierung → Konzept → Realisierung Pilot → Gate → Einführung und Ausweitung → Review. Innerhalb des Pilots wird iterativ gearbeitet: Lookup-Tabellen bauen, Zugangsform testen, Wirkung messen, Code teilen.
+- **Meilensteine:** M1 Pilotauftrag · M2 Konzept inkl. Datenschutz-Check · M3 Pilot ausgewertet · M4 Go/No-Go der Institutsleitung · M5 Review.
+- **Entscheidungskriterium M4:** mindestens 30 % weniger Zeit für das Nachcodieren als bei der letzten vergleichbaren Umfrage, Qualität stichprobengeprüft.
+- **Kritischer Pfad:** Die Lookup-Tabellen müssen beim Feldstart der nationalen Umfrage stehen – sonst wartet der Pilot ein Jahr.
+- **Entscheid:** Das Kritischste zuerst – der Pilot prüft in der laufenden Umfrage, ob die Methode wirkt, bevor das ganze Institut einbezogen wird.
 :::
+
+<Figure
+	src={zeitplan}
+	alt="Zeitplan von Dezember 2026 bis Dezember 2027 mit vier Ebenen. Phasen: Initialisierung, Konzept, Realisierung Pilot, Gate im Juli, Einführung und Ausweitung, Review im Dezember. Arbeitsergebnisse: Lookup-Tabellen bauen (kritischer Pfad), Zugangsform testen, Wirkung messen, Code teilen, gemeinsamer Ort für alle Professuren. Externe Termine: Feldphase der Umfrage ab Januar und Datenaufbereitung ab April; ein Pfeil zeigt, dass die Lookup-Tabellen beim Feldstart stehen müssen. Change und Beteiligung: Kernteam bilden, mit Assistenzen testen, Mail an die Leitung und Institutssitzung, Demo je Professur, Botschafter und Feedback. Darunter die Meilensteine M1 Pilotauftrag Ende Januar, M2 Konzept und Datenschutz-Check Ende März, M3 Pilot ausgewertet Ende Juni, M4 Go/No-Go Ende Juli, M5 Review im Dezember."
+	caption="Zeitplan des Fallbeispiels mit Phasen, Arbeitsergebnissen, externen Abhängigkeiten, Change-Massnahmen und Meilensteinen"
+/>
 
 ## Typische Fehler
 
-- …
+- Meilensteine als Termine statt als Entscheide behandeln.
+- Die kritischste Anforderung oder Annahme zuletzt prüfen (Armee-SAP, Krapf, 2026a).
+- Termine politisch statt sachlich festlegen (BER, Krapf, 2026a).
+- Freigaben als Formalität behandeln: Wer einen Abbruch nie erwägt, entscheidet nicht wirklich.
+- Termine anderer Gremien (Budget, Stellungnahmen) zu spät einplanen.
+- Nur die Technik planen, nicht die Organisation: Schulung und Begleitung gehören in denselben Plan (Kapitel 9).
 
 ## Prüfen und weiter
 
 <Milestones
 	id="phasen-meilensteinplanung"
 	items={[
-		'Phasen sind definiert und auf das Zielbild ausgerichtet',
-		'Meilensteine mit Abschlusskriterien sind festgelegt',
-		'Abhängigkeiten zwischen Phasen und Arbeitspaketen sind dokumentiert',
+		{
+			label: 'Phasen festgelegt',
+			details: ['Abgeschlossen, wenn die Phasen zum Vorgehensmodell aus Kapitel 6 passen und vom Zielbild her begründet sind.'],
+		},
+		{
+			label: 'Meilensteine definiert',
+			details: ['Abgeschlossen, wenn jeder Meilenstein ein Ergebnis, ein Entscheidungskriterium und eine entscheidende Rolle oder ein Gremium hat.'],
+		},
+		{
+			label: 'Abhängigkeiten erfasst',
+			details: ['Abgeschlossen, wenn die Abhängigkeitsliste vorliegt, der kritische Pfad markiert ist und die riskanteste Annahme früh geprüft wird.'],
+		},
 	]}
 />
 
 ## Quellen
 
-- …
+- Krapf, J. (2026a). *Einführung Projekt-, Programm- und Portfoliomanagement* [Folien, On-Campus-Session 2, 15.10.2026]. Grundlagen Transformation, MSc Digital Government, BFH.
+- Schweizerische Bundeskanzlei. (2023). *HERMES Referenzhandbuch – Projektmanagement* (Ausgabe 2022, 1. Aufl.). Bundeskanzlei BK.
+- Singler, S., & Guenduez, A. A. (2025). Barriers to public sector innovation in Switzerland: A phase-based investigation. *Australian Journal of Public Administration, 84*(2), 381–402. [https://doi.org/10.1111/1467-8500.12639](https://doi.org/10.1111/1467-8500.12639)
+- The Project Management Guide. (2020, 4. September). *What is project governance?* [Video]. YouTube. [https://www.youtube.com/watch?v=OlS7cqdPljw](https://www.youtube.com/watch?v=OlS7cqdPljw)
