@@ -16,3 +16,9 @@ examples/
 
 # Poster material (publication not decided by the user)
 Poster/
+
+# Working files that are not part of the website (concepts, decision log, notes for Claude)
+konzept/
+CLAUDE.md
+ROADMAP.md
+Project_description.md
