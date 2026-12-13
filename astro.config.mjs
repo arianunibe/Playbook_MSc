@@ -1,6 +1,7 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
+import rehypeSections from './src/plugins/rehype-sections.mjs';
 
 // On GitHub Actions, derive the GitHub Pages URL and base path from the repository
 // (e.g. https://<user>.github.io/Playbook_MSc/). Locally the site is served from "/".
@@ -9,9 +10,12 @@ const [owner, repo] = (process.env.GITHUB_REPOSITORY ?? '').split('/');
 export default defineConfig({
 	site: owner ? `https://${owner}.github.io` : undefined,
 	base: repo ? `/${repo}` : '/',
+	// Wraps chapter sections so each kind of section gets its own coloured stripe (see custom.css).
+	markdown: { rehypePlugins: [rehypeSections] },
 	integrations: [
 		starlight({
-			title: 'Playbook Digitale Transformation im Wissensmanagement',
+			title: 'Playbook Wissensmanagement',
+			logo: { src: './src/assets/logo.svg' },
 			description:
 				'Wiederverwendbarer Leitfaden für Transformationsprojekte im Wissensmanagement – MSc Digital Government, BFH',
 			defaultLocale: 'root',

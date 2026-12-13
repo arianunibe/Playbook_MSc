@@ -1,115 +1,42 @@
 ---
-title: Übersicht
+title: Playbook Digitale Transformation im Wissensmanagement
 description: Schritt-für-Schritt-Leitfaden für Vorhaben der digitalen Transformation im Wissensmanagement öffentlicher Organisationen.
-template: splash
-hero:
-  title: Playbook Digitale Transformation im Wissensmanagement
-  tagline: Ein Arbeitsinstrument für Vorhaben in öffentlichen Organisationen – mit Werkzeugen, Entscheidungshilfen, einem durchgängigen Anwendungsfall und Meilensteinen pro Kapitel.
-  actions:
-    - text: Mit Kapitel 1 beginnen
-      link: kapitel/transformationsnotwendigkeit/
-      icon: right-arrow
-    - text: Gestaltungsprinzipien
-      link: kapitel/gestaltungsprinzipien-grenzen/
-      icon: right-arrow
-      variant: secondary
 ---
 
-import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+import { LinkButton } from '@astrojs/starlight/components';
+import ChapterOverview from '../../components/ChapterOverview.astro';
 
-:::note[Stand: 13. Dezember 2026]
-Entstanden im Kurs *Grundlagen Transformation* des MSc Digital Government (BFH). Viele Inhalte, Modelle und Beispiele stammen aus den Kursunterlagen; übernommene Modelle und Listen sind an der jeweiligen Stelle zitiert. Alle Quellen stehen unter [Quellen und KI-Deklaration](kapitel/quellen-ki-deklaration/). Das Playbook wird durch die Anwendung weiterentwickelt.
-:::
+Ein Arbeitsinstrument für Personen, die in einer öffentlichen Organisation eine Veränderung im Wissensmanagement anstossen oder verantworten, zum Beispiel Projekt- oder Teamleitungen. Gemeint sind Verwaltungen ebenso wie Hochschulen und andere öffentlich finanzierte Organisationen. Das Playbook führt von der Frage, warum es eine Veränderung braucht, bis zur Frage, wie sie in der Organisation verankert wird.
 
-## Für wen ist dieses Playbook?
-
-Für Personen, die in einer öffentlichen Organisation eine Veränderung im Wissensmanagement anstossen oder verantworten, zum Beispiel Projekt- oder Teamleitungen. Gemeint sind Verwaltungen ebenso wie Hochschulen und andere öffentlich finanzierte Organisationen. Das Playbook führt von der Frage, warum es eine Veränderung braucht, bis zur Frage, wie sie in der Organisation verankert wird.
+<LinkButton href="kapitel/transformationsnotwendigkeit/" icon="right-arrow">Mit Kapitel 1 beginnen</LinkButton>
+<LinkButton href="vorlagen/playbook-vorlagen-alle.xlsx" variant="secondary" icon="download">Alle Vorlagen (Excel)</LinkButton>
 
 ## So ist jedes Kapitel aufgebaut
 
-<CardGrid>
-	<Card title="Leitfrage und Ergebnis" icon="information">
-		Oben steht, welche Frage das Kapitel beantwortet, was am Ende vorliegt, wer mitarbeitet und auf welchen Kapiteln es aufbaut.
-	</Card>
-	<Card title="Kurz erklärt" icon="open-book">
-		Das Nötigste an Theorie, mit den Besonderheiten des öffentlichen Sektors.
-	</Card>
-	<Card title="So gehen wir vor" icon="list-format">
-		Die Arbeitsschritte, dazu Werkzeuge, Vorlagen und Entscheidungshilfen.
-	</Card>
-	<Card title="Beispiel, Fehler, Prüfpunkte" icon="approve-check">
-		Ein Beispiel aus dem Anwendungsfall, typische Fehler und abhakbare Prüfpunkte. Der Fortschritt ist eine persönliche Merkhilfe und wird nur im eigenen Browser gespeichert.
-	</Card>
-</CardGrid>
+Jedes Kapitel beginnt mit einem Kopf: Leitfrage, Ergebnis, Format und Beteiligte, und auf welchen Kapiteln es aufbaut. Danach folgen immer dieselben Abschnitte; ein farbiger Streifen am Rand zeigt, wo man sich befindet:
 
-## Aufbau
+<ul class="pb-legende not-content">
+	<li style="--pb-c: var(--pb-theorie)"><strong>Kurz erklärt</strong> – das Nötigste an Theorie, mit den Besonderheiten des öffentlichen Sektors</li>
+	<li style="--pb-c: var(--pb-schritte)"><strong>So gehen wir vor</strong> – die Arbeitsschritte</li>
+	<li style="--pb-c: var(--pb-werkzeug)"><strong>Werkzeug / Entscheidungshilfe</strong> – Vorlagen und Entscheidungshilfen, jeweils mit Excel-Download</li>
+	<li style="--pb-c: var(--pb-beispiel)"><strong>Beispiel aus dem Anwendungsfall</strong> – das Werkzeug am Fall angewendet</li>
+	<li style="--pb-c: var(--pb-fehler)"><strong>Typische Fehler</strong></li>
+	<li style="--pb-c: var(--pb-pruefen)"><strong>Prüfen und weiter</strong> – abhakbare Prüfpunkte; der Stand ist eine persönliche Merkhilfe und wird nur im eigenen Browser gespeichert</li>
+	<li style="--pb-c: var(--pb-quellen)"><strong>Quellen</strong></li>
+</ul>
 
-Die Kapitel bauen aufeinander auf: Jedes erzeugt ein Ergebnis, das spätere Kapitel weiterverwenden. In der Praxis verläuft eine Transformation selten linear; zu früheren Kapiteln zurückzukehren ist vorgesehen.
+## Der Weg durch das Playbook
 
-**Teil 1 · Warum und wohin?**
+Die Kapitel bauen aufeinander auf und folgen den Phasen eines Projekts nach HERMES. Die Arbeit vor dem Projektauftrag läuft mit einem kleinen Auftrag der Linie für die Initialisierung (in HERMES: Projektinitialisierungsauftrag). In der Praxis verläuft eine Transformation selten linear; zu früheren Kapiteln zurückzukehren ist vorgesehen. An vier Stellen helfen Entscheidungshilfen (E1, E2, E3, E6); die Nummern E4, E5 und E7 sind für weitere Entscheidungspunkte reserviert.
 
-| Kapitel | Worum es geht |
-|---|---|
-| [1. Transformationsnotwendigkeit und Kontext](kapitel/transformationsnotwendigkeit/) | Begründen, warum es eine Transformation braucht, und den Rahmen klären. |
-| [2. Anspruchsgruppen und Bedürfnisse](kapitel/anspruchsgruppen-stakeholder/) | Stakeholder identifizieren, nach Einfluss und Interesse einordnen und ihre Bedürfnisse erheben. |
-| [3. Zielbild](kapitel/zielbild/) | Den angestrebten Zustand mit Wirkung, Qualitätsmerkmalen und Leitplanken festlegen. |
-| [4. Werteversprechen und Public Value](kapitel/werteversprechen/) | Klären, weshalb sich die Transformation für die einzelnen Anspruchsgruppen lohnt und welchen Preis sie bezahlen. |
-| [5. Anforderungen](kapitel/anforderungen/) | Aus Bedürfnissen, öffentlichen Werten und formalen Vorgaben prüfbare Anforderungen ableiten und priorisieren. |
-
-**Teil 2 · Wie?**
-
-| Kapitel | Worum es geht |
-|---|---|
-| [6. Vorhaben einordnen und Vorgehen wählen](kapitel/projektorganisation-vorgehen/) | Projekt, Programm oder Portfolio-Entscheid; klassisch, agil oder hybrid. |
-| [7. Governance und Stakeholder-Management](kapitel/governance-rollen/) | Gremien, Rollen mit AKV, Eskalationsweg und Beteiligung der Stakeholder. |
-| [8. Phasen und Meilensteine](kapitel/phasen-meilensteinplanung/) | Den Weg in Phasen gliedern, Meilensteine als Entscheidungspunkte setzen, Abhängigkeiten sichtbar machen. |
-| [9. Change Management](kapitel/change-management/) | Impact und Readiness einschätzen, einen Change-Ansatz wählen und die Massnahmen mit den Meilensteinen verzahnen. |
-| [10. Leadership und Kultur](kapitel/leadership-kultur/) | Konkrete Führungshandlungen festlegen und die gewünschte Kultur mit Entwicklungswegen beschreiben. |
-
-**Abschluss:** [11. Wirkung messen](kapitel/indikatoren-lernen/) · [Gestaltungsprinzipien und Grenzen](kapitel/gestaltungsprinzipien-grenzen/) · [Glossar](kapitel/glossar/) · [Quellen und KI-Deklaration](kapitel/quellen-ki-deklaration/)
-
-## Wann welches Kapitel?
-
-Die Kapitel folgen den Phasen eines Projekts nach HERMES. Die Arbeit vor dem Projektauftrag läuft mit einem kleinen Auftrag der Linie für die Initialisierung (in HERMES: Projektinitialisierungsauftrag); ihr Ergebnis ist der Projektauftrag.
-
-| Phase | Kapitel | Endet mit |
-|---|---|---|
-| Initialisierung | 1 bis 7, dazu ein Grobplan aus 8 und die Führungshandlungen für den Start aus 10 | Projektauftrag (erster Meilenstein) |
-| Konzept | 8 im Detail, Change-Plan aus 9, Kulturzielbild aus 10, Ausgangswerte aus 11 | Konzept freigegeben |
-| Realisierung oder Umsetzung | an jedem Meilenstein: Meilenstein-Check (8), Lern-Check (11), Stakeholder-Matrix überprüfen (7) | weitere Meilensteine, etwa ein Go/No-Go |
-| Einführung und Abschluss | Betrieb nach dem Projekt (7), Change verankern (9), Culture Check (10), Wirkung messen (11) | Projektabschluss und Review |
-
-## Entscheidungshilfen
-
-An vier Stellen muss eine Grundsatzfrage entschieden werden, bevor es weitergeht. Dafür gibt es Entscheidungshilfen mit Leitfragen oder Kriterien. Die Nummern E4, E5 und E7 sind für weitere Entscheidungspunkte reserviert (siehe Ausblick unter [Gestaltungsprinzipien und Grenzen](kapitel/gestaltungsprinzipien-grenzen/)).
-
-
-<CardGrid>
-	<LinkCard title="E1 · Wie tief geht die Veränderung?" href="kapitel/transformationsnotwendigkeit/" description="Fortführen, optimieren oder transformieren (Kapitel 1)" />
-	<LinkCard title="E2 · Wie wird das Vorhaben geführt?" href="kapitel/projektorganisation-vorgehen/" description="Linienaufgabe, Projekt, Programm oder Portfolio-Entscheid (Kapitel 6)" />
-	<LinkCard title="E3 · Nach welchem Vorgehen?" href="kapitel/projektorganisation-vorgehen/" description="Klassisch, agil oder hybrid (Kapitel 6)" />
-	<LinkCard title="E6 · Welcher Change-Ansatz?" href="kapitel/change-management/" description="Geplant, iterativ oder kombiniert (Kapitel 9)" />
-</CardGrid>
-
-## Vorlagen zum Herunterladen
-
-Alle Vorlagen gibt es als leere Excel-Tabellen zum Ausfüllen, mit Auswahllisten und Druckeinstellung für A4. Anleitung und ausgefülltes Beispiel stehen im jeweiligen Kapitel.
-
-- **[Gesamtmappe mit allen Vorlagen (Excel)](vorlagen/playbook-vorlagen-alle.xlsx)**
-- [1. Transformationsnotwendigkeit und Kontext](vorlagen/kapitel-01-transformationsnotwendigkeit.xlsx)
-- [2. Anspruchsgruppen und Bedürfnisse](vorlagen/kapitel-02-anspruchsgruppen.xlsx)
-- [3. Zielbild](vorlagen/kapitel-03-zielbild.xlsx)
-- [4. Werteversprechen und Public Value](vorlagen/kapitel-04-werteversprechen.xlsx)
-- [5. Anforderungen](vorlagen/kapitel-05-anforderungen.xlsx)
-- [6. Vorhaben einordnen und Vorgehen wählen](vorlagen/kapitel-06-vorgehen.xlsx)
-- [7. Governance und Stakeholder-Management](vorlagen/kapitel-07-governance.xlsx)
-- [8. Phasen und Meilensteine](vorlagen/kapitel-08-phasen-meilensteine.xlsx)
-- [9. Change Management](vorlagen/kapitel-09-change-management.xlsx)
-- [10. Leadership und Kultur](vorlagen/kapitel-10-leadership-kultur.xlsx)
-- [11. Wirkung messen](vorlagen/kapitel-11-wirkung-messen.xlsx)
+<ChapterOverview />
 
 ## Der Anwendungsfall
 
 An einem Institut einer Schweizer Universität mit vier Professuren und rund 50 Mitarbeitenden liegen Tools, Code und Lookup-Tabellen für Umfragen lokal bei einzelnen Personen. Das Wissen hängt an Personen, und gleiche Arbeiten werden für jede Umfrage neu erledigt. Ein Beispiel ist das Nachcodieren von Freitextantworten zu Beruf oder Studienfach. Das Vorhaben will diese Ressourcen an einem gemeinsamen Ort wiederverwendbar machen, beginnend mit einem Pilot in einer grossen nationalen Umfrage.
 
 Der Fall ist real und steht am Anfang. Er begleitet die Kapitel als Beispiel und zeigt, wie die Werkzeuge angewendet werden; was noch nicht belegt ist, ist als Annahme gekennzeichnet. Das Playbook selbst bleibt allgemein und ist für andere Vorhaben gedacht, etwa ein Portal für offene Verwaltungsdaten.
+
+## Entstehung
+
+Stand: 13. Dezember 2026. Entstanden im Kurs *Grundlagen Transformation* des MSc Digital Government (BFH). Viele Inhalte, Modelle und Beispiele stammen aus den Kursunterlagen; übernommene Modelle und Listen sind an der jeweiligen Stelle zitiert. Alle Quellen und die Deklaration der Hilfsmittel stehen unter [Quellen und KI-Deklaration](kapitel/quellen-ki-deklaration/). Das Playbook wird durch die Anwendung weiterentwickelt.

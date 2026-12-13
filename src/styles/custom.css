@@ -28,3 +28,132 @@
 		break-after: avoid;
 	}
 }
+
+/* ---------- Colours: accent matches the blue of the diagrams ---------- */
+:root {
+	--sl-color-accent-low: hsl(214, 45%, 20%);
+	--sl-color-accent: hsl(214, 58%, 60%);
+	--sl-color-accent-high: hsl(214, 75%, 86%);
+	/* Pastel stripe per section type (one colour per kind of content, same in every chapter). */
+	--pb-theorie: #a9c4e8;
+	--pb-schritte: #8fd0c7;
+	--pb-werkzeug: #f5c27a;
+	--pb-beispiel: #a8d89a;
+	--pb-fehler: #efa99c;
+	--pb-pruefen: #e6d27a;
+	--pb-quellen: #b8bec7;
+}
+:root[data-theme='light'] {
+	--sl-color-accent-high: hsl(214, 52%, 28%);
+	--sl-color-accent: hsl(214, 51%, 47%);
+	--sl-color-accent-low: hsl(214, 60%, 91%);
+}
+
+/* ---------- Readable line length: text narrow, tables and figures may use the full width ---------- */
+.sl-markdown-content :is(p, ul, ol, blockquote):not(:where(.not-content *, aside *, td *, li *)) {
+	max-width: 44rem;
+}
+
+/* ---------- Section stripes ---------- */
+.pb-section {
+	--pb-c: var(--pb-quellen);
+	position: relative;
+	margin-top: 2.5rem;
+	padding-left: 1.1rem;
+	border-left: 4px solid var(--pb-c);
+}
+.pb-section--theorie { --pb-c: var(--pb-theorie); }
+.pb-section--schritte { --pb-c: var(--pb-schritte); }
+.pb-section--werkzeug { --pb-c: var(--pb-werkzeug); }
+.pb-section--beispiel { --pb-c: var(--pb-beispiel); }
+.pb-section--fehler { --pb-c: var(--pb-fehler); }
+.pb-section--pruefen { --pb-c: var(--pb-pruefen); }
+.pb-section--quellen { --pb-c: var(--pb-quellen); }
+.pb-section > :first-child h2,
+.pb-section > h2 {
+	margin-top: 0;
+}
+/* Tool sub-headings get a short stripe of the tool colour. */
+.pb-section--werkzeug h3 {
+	padding-top: 0.75rem;
+	border-top: 1px dashed color-mix(in srgb, var(--pb-werkzeug) 60%, transparent);
+}
+
+/* ---------- "So gehen wir vor" as step cards ---------- */
+.pb-section--schritte > ol {
+	list-style: none;
+	counter-reset: pb-step;
+	padding-left: 0;
+}
+.pb-section--schritte > ol > li {
+	counter-increment: pb-step;
+	position: relative;
+	padding: 0.7rem 0.9rem 0.7rem 3.1rem;
+	border: 1px solid var(--sl-color-gray-5);
+	border-radius: 0.5rem;
+	background: var(--sl-color-gray-7, var(--sl-color-gray-6));
+}
+.pb-section--schritte > ol > li + li {
+	margin-top: 0.6rem;
+}
+.pb-section--schritte > ol > li::before {
+	content: counter(pb-step);
+	position: absolute;
+	left: 0.8rem;
+	top: 0.65rem;
+	width: 1.7rem;
+	height: 1.7rem;
+	border-radius: 999px;
+	display: grid;
+	place-items: center;
+	font-weight: 700;
+	font-size: var(--sl-text-sm);
+	color: #1a1a1a;
+	background: var(--pb-schritte);
+}
+
+/* ---------- Case example: calm box instead of the bright blue note ---------- */
+.starlight-aside--note {
+	background: color-mix(in srgb, var(--pb-beispiel) 12%, transparent);
+	border-inline-start-color: var(--pb-beispiel);
+}
+.starlight-aside--note .starlight-aside__title {
+	color: var(--sl-color-white);
+}
+
+/* ---------- Prominent previous / next links at the end of a page ---------- */
+.pagination-links a {
+	border: 1px solid var(--sl-color-gray-5);
+	border-radius: 0.5rem;
+	padding: 0.9rem 1rem;
+}
+.pagination-links a[rel='next'] {
+	border-color: var(--sl-color-accent);
+	background: color-mix(in srgb, var(--sl-color-accent) 12%, transparent);
+}
+.pagination-links a:hover {
+	border-color: var(--sl-color-accent);
+}
+
+@media print {
+	.pb-section {
+		border-left-width: 3px;
+	}
+}
+
+/* ---------- Start page: legend of the section stripes ---------- */
+.pb-legende {
+	list-style: none;
+	padding: 0;
+	margin-top: 1rem;
+	display: grid;
+	gap: 0.35rem;
+	max-width: 44rem;
+}
+.pb-legende li {
+	padding: 0.35rem 0.75rem;
+	border-left: 4px solid var(--pb-c);
+	background: color-mix(in srgb, var(--pb-c) 10%, transparent);
+	border-radius: 0 0.35rem 0.35rem 0;
+	font-size: var(--sl-text-sm);
+}

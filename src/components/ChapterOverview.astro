@@ -1,0 +1,223 @@
+---
+/**
+ * Start page overview: the path through the playbook (phases) and one card per chapter,
+ * grouped by part, with phase, decision aid and Excel download.
+ */
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const url = (p: string) => `${base}/${p}`;
+
+interface Kapitel {
+	nr: string;
+	titel: string;
+	slug: string;
+	satz: string;
+	phase: string;
+	excel: string;
+	e?: string;
+}
+
+const teile: { titel: string; kapitel: Kapitel[] }[] = [
+	{
+		titel: 'Teil 1 · Warum und wohin?',
+		kapitel: [
+			{ nr: '1', titel: 'Transformationsnotwendigkeit und Kontext', slug: 'transformationsnotwendigkeit', satz: 'Begründen, warum es eine Transformation braucht, und den Rahmen klären.', phase: 'Initialisierung', excel: '01-transformationsnotwendigkeit', e: 'E1' },
+			{ nr: '2', titel: 'Anspruchsgruppen und Bedürfnisse', slug: 'anspruchsgruppen-stakeholder', satz: 'Stakeholder finden, einordnen und ihre Bedürfnisse erheben.', phase: 'Initialisierung', excel: '02-anspruchsgruppen' },
+			{ nr: '3', titel: 'Zielbild', slug: 'zielbild', satz: 'Den angestrebten Zustand mit Wirkung, Qualitätsmerkmalen und Leitplanken festlegen.', phase: 'Initialisierung', excel: '03-zielbild' },
+			{ nr: '4', titel: 'Werteversprechen und Public Value', slug: 'werteversprechen', satz: 'Klären, weshalb sich die Veränderung für jede Gruppe lohnt und was sie kostet.', phase: 'Initialisierung', excel: '04-werteversprechen' },
+			{ nr: '5', titel: 'Anforderungen', slug: 'anforderungen', satz: 'Aus Bedürfnissen, Werten und Vorgaben prüfbare Anforderungen ableiten.', phase: 'Initialisierung', excel: '05-anforderungen' },
+		],
+	},
+	{
+		titel: 'Teil 2 · Wie?',
+		kapitel: [
+			{ nr: '6', titel: 'Vorhaben einordnen und Vorgehen wählen', slug: 'projektorganisation-vorgehen', satz: 'Projekt, Programm oder Portfolio; klassisch, agil oder hybrid.', phase: 'Initialisierung', excel: '06-vorgehen', e: 'E2 · E3' },
+			{ nr: '7', titel: 'Governance und Stakeholder-Management', slug: 'governance-rollen', satz: 'Gremien, Rollen mit AKV, Eskalation, Beteiligung und Betrieb nach dem Projekt.', phase: 'Initialisierung', excel: '07-governance' },
+			{ nr: '8', titel: 'Phasen und Meilensteine', slug: 'phasen-meilensteinplanung', satz: 'Den Weg in Phasen gliedern, Meilensteine als Entscheide setzen, Risiken führen.', phase: 'Initialisierung (Grobplan) · Konzept', excel: '08-phasen-meilensteine' },
+			{ nr: '9', titel: 'Change Management', slug: 'change-management', satz: 'Impact und Readiness einschätzen, Change-Ansatz wählen, Massnahmen planen.', phase: 'Konzept bis Abschluss', excel: '09-change-management', e: 'E6' },
+			{ nr: '10', titel: 'Leadership und Kultur', slug: 'leadership-kultur', satz: 'Konkrete Führungshandlungen festlegen und die gewünschte Kultur beschreiben.', phase: 'beginnt vor dem Projektauftrag', excel: '10-leadership-kultur' },
+		],
+	},
+	{
+		titel: 'Abschluss',
+		kapitel: [
+			{ nr: '11', titel: 'Wirkung messen', slug: 'indikatoren-lernen', satz: 'Wirkungskette, Indikatoren und Lernen an den Meilensteinen.', phase: 'Konzept bis Review', excel: '11-wirkung-messen' },
+		],
+	},
+];
+
+const phasen = [
+	{ name: 'Initialisierung', kapitel: 'Kapitel 1–7, Grobplan 8', ende: 'Projektauftrag' },
+	{ name: 'Konzept', kapitel: 'Kapitel 8–11 im Detail', ende: 'Konzept freigegeben' },
+	{ name: 'Realisierung', kapitel: 'Meilenstein- und Lern-Check', ende: 'z. B. Go/No-Go' },
+	{ name: 'Einführung und Abschluss', kapitel: 'Betrieb, Verankern, Wirkung', ende: 'Review' },
+];
+---
+
+<div class="overview not-content">
+	<ol class="phasen" aria-label="Phasen eines Vorhabens">
+		{
+			phasen.map((p) => (
+				<li>
+					<strong>{p.name}</strong>
+					<span>{p.kapitel}</span>
+					<span class="ende">endet mit: {p.ende}</span>
+				</li>
+			))
+		}
+	</ol>
+
+	{
+		teile.map((t) => (
+			<section class="teil">
+				<h3>{t.titel}</h3>
+				<div class="karten">
+					{t.kapitel.map((k) => (
+						<article class="karte">
+							<a class="titel" href={url(`kapitel/${k.slug}/`)}>
+								<span class="nr">{k.nr}</span>
+								<span>{k.titel}</span>
+							</a>
+							<p>{k.satz}</p>
+							<div class="meta">
+								<span class="tag">{k.phase}</span>
+								{k.e && <span class="tag tag-e">Entscheidungshilfe {k.e}</span>}
+								<a class="excel" href={url(`vorlagen/kapitel-${k.excel}.xlsx`)} download>
+									Excel
+								</a>
+							</div>
+						</article>
+					))}
+				</div>
+			</section>
+		))
+	}
+	<p class="weitere">
+		Weiter im Abschluss: <a href={url('kapitel/gestaltungsprinzipien-grenzen/')}>Gestaltungsprinzipien und Grenzen</a>{' · '}<a href={url('kapitel/glossar/')}>Glossar</a>{' · '}<a href={url('kapitel/quellen-ki-deklaration/')}>Quellen und KI-Deklaration</a>
+	</p>
+</div>
+
+<style>
+	.overview {
+		margin-top: 1.5rem;
+	}
+	.phasen {
+		list-style: none;
+		padding: 0;
+		margin: 0 0 2rem;
+		display: grid;
+		grid-template-columns: repeat(4, 1fr);
+		gap: 0.4rem;
+	}
+	.phasen li {
+		position: relative;
+		display: grid;
+		gap: 0.15rem;
+		padding: 0.7rem 1.4rem 0.7rem 0.9rem;
+		background: color-mix(in srgb, var(--sl-color-accent) 14%, transparent);
+		clip-path: polygon(0 0, calc(100% - 0.9rem) 0, 100% 50%, calc(100% - 0.9rem) 100%, 0 100%, 0.9rem 50%);
+		font-size: var(--sl-text-sm);
+	}
+	.phasen li:first-child {
+		clip-path: polygon(0 0, calc(100% - 0.9rem) 0, 100% 50%, calc(100% - 0.9rem) 100%, 0 100%);
+	}
+	.phasen li:not(:first-child) {
+		padding-left: 1.6rem;
+	}
+	.phasen strong {
+		color: var(--sl-color-white);
+	}
+	.phasen .ende {
+		color: var(--sl-color-gray-3);
+		font-size: var(--sl-text-xs);
+	}
+	.teil + .teil {
+		margin-top: 1.75rem;
+	}
+	.teil h3 {
+		margin: 0 0 0.6rem;
+		font-size: var(--sl-text-lg);
+		color: var(--sl-color-white);
+	}
+	.karten {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+		gap: 0.75rem;
+	}
+	.karte {
+		display: flex;
+		flex-direction: column;
+		gap: 0.4rem;
+		padding: 0.9rem 1rem;
+		border: 1px solid var(--sl-color-gray-5);
+		border-radius: 0.6rem;
+		background: var(--sl-color-gray-7, var(--sl-color-gray-6));
+	}
+	.karte:hover {
+		border-color: var(--sl-color-accent);
+	}
+	.titel {
+		display: flex;
+		gap: 0.6rem;
+		align-items: baseline;
+		font-weight: 600;
+		color: var(--sl-color-white);
+		text-decoration: none;
+	}
+	.nr {
+		flex-shrink: 0;
+		display: inline-grid;
+		place-items: center;
+		width: 1.8rem;
+		height: 1.8rem;
+		border-radius: 999px;
+		background: var(--sl-color-accent);
+		color: var(--sl-color-text-invert);
+		font-size: var(--sl-text-sm);
+	}
+	.karte p {
+		margin: 0;
+		font-size: var(--sl-text-sm);
+		color: var(--sl-color-gray-2);
+	}
+	.meta {
+		margin-top: auto;
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.35rem;
+		align-items: center;
+	}
+	.tag {
+		padding: 0.05rem 0.5rem;
+		border-radius: 999px;
+		font-size: var(--sl-text-xs);
+		background: var(--sl-color-gray-6);
+		color: var(--sl-color-gray-2);
+	}
+	.tag-e {
+		background: color-mix(in srgb, var(--pb-werkzeug) 30%, transparent);
+		color: var(--sl-color-white);
+	}
+	.excel {
+		margin-left: auto;
+		padding: 0.05rem 0.55rem;
+		border: 1px solid var(--sl-color-accent);
+		border-radius: 999px;
+		font-size: var(--sl-text-xs);
+		font-weight: 600;
+		color: var(--sl-color-accent-high);
+		text-decoration: none;
+	}
+	.excel:hover {
+		background: var(--sl-color-accent);
+		color: var(--sl-color-text-invert);
+	}
+	.weitere {
+		margin-top: 1.5rem;
+		font-size: var(--sl-text-sm);
+	}
+	@media (max-width: 50rem) {
+		.phasen {
+			grid-template-columns: 1fr 1fr;
+		}
+	}
+</style>

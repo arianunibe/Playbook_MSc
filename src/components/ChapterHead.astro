@@ -45,8 +45,7 @@ const { leitfrage, ergebnis, format, bautAuf = [], liefertAn = [] } = Astro.prop
 					<dd>
 						{bautAuf.map((l, i) => (
 							<>
-								{i > 0 && ' · '}
-								<a href={l.href}>{l.label}</a>
+								<a class="chip" href={l.href}>{l.label}</a>
 							</>
 						))}
 					</dd>
@@ -60,8 +59,7 @@ const { leitfrage, ergebnis, format, bautAuf = [], liefertAn = [] } = Astro.prop
 					<dd>
 						{liefertAn.map((l, i) => (
 							<>
-								{i > 0 && ' · '}
-								<a href={l.href}>{l.label}</a>
+								<a class="chip" href={l.href}>{l.label}</a>
 							</>
 						))}
 					</dd>
@@ -103,6 +101,20 @@ const { leitfrage, ergebnis, format, bautAuf = [], liefertAn = [] } = Astro.prop
 	}
 	dd {
 		margin: 0;
+	}
+	.chip {
+		display: inline-block;
+		margin: 0 0.35rem 0.35rem 0;
+		padding: 0.1rem 0.6rem;
+		border: 1px solid var(--sl-color-gray-5);
+		border-radius: 999px;
+		font-size: var(--sl-text-sm);
+		text-decoration: none;
+		color: var(--sl-color-white);
+	}
+	.chip:hover {
+		border-color: var(--sl-color-accent);
+		color: var(--sl-color-accent-high);
 	}
 	@media (max-width: 40rem) {
 		dl > div {
