@@ -9,53 +9,134 @@ import Milestones from '../../../components/Milestones.astro';
 import ChapterHead from '../../../components/ChapterHead.astro';
 
 :::caution[Entwurf]
-Dieses Kapitel wird gerade neu aufgebaut.
+Dieses Kapitel ist ein Entwurf und wird noch überprüft.
 :::
 
 <ChapterHead
-	leitfrage="…"
-	ergebnis="…"
-	format="…"
+	leitfrage="Was muss die Lösung erfüllen, woher kommt jede Anforderung, und wie prüfen wir, ob sie erfüllt ist?"
+	ergebnis="Anforderungsliste: jede Anforderung mit Herkunft, Art, Priorität (Muss, Soll, Kann) und Prüfung; Widersprüche sind markiert, die kritischste Anforderung ist bestimmt."
+	format="Arbeitssitzung von Projektleitung und fachlicher Vertretung, für die formalen Anforderungen ergänzt durch Datenschutz, Informatik oder Rechtsdienst; Stakeholder-Analyse, Zielbild und Werteversprechen liegen vor."
 	bautAuf={[
+		{ label: '2. Anspruchsgruppen und Bedürfnisse', href: '../anspruchsgruppen-stakeholder/' },
 		{ label: '3. Zielbild', href: '../zielbild/' },
 		{ label: '4. Werteversprechen und Public Value', href: '../werteversprechen/' },
 	]}
-	liefertAn={[{ label: '6. Vorhaben einordnen und Vorgehen wählen', href: '../projektorganisation-vorgehen/' }]}
+	liefertAn={[
+		{ label: '6. Vorhaben einordnen und Vorgehen wählen', href: '../projektorganisation-vorgehen/' },
+		{ label: '8. Phasen und Meilensteine', href: '../phasen-meilensteinplanung/' },
+	]}
 />
 
 ## Kurz erklärt
 
-…
+**Was ist eine Anforderung?** Eine Anforderung beschreibt eine Fähigkeit oder Eigenschaft, die eine Lösung haben muss, weil Stakeholder sie brauchen. Requirements Engineering ist das systematische Erheben, Dokumentieren, Prüfen und Verwalten von Anforderungen. Das Ziel: Die Bedürfnisse der Stakeholder verstehen und das Risiko senken, eine Lösung zu bauen, die an ihnen vorbeigeht (IREB, o. J.). Anforderungen beschreiben, *was* die Lösung leisten muss, nicht *wie* sie gebaut wird. Wer «Wir brauchen SharePoint» notiert, hat eine Lösung vorweggenommen.
+
+**Drei Quellen auseinanderhalten.** Anforderungen entstehen aus drei Quellen, die sich nicht ersetzen (Krapf & Geiger, 2026b, Folien 39–42):
+
+- **Nutzerbedürfnisse:** Was müssen Menschen tatsächlich tun können? Sie stammen aus Kapitel 2.
+- **Öffentliche Werte:** Was soll für Gesellschaft und Gemeinwesen entstehen, zum Beispiel Fairness, Schutz individueller Rechte oder wirksame Aufgabenerfüllung? Sie stammen aus Kapitel 4.
+- **Formale Anforderungen:** Was gilt unabhängig von Präferenzen? Dazu gehören gesetzliche Grundlagen, Zuständigkeiten und Verfahren, Datenschutz, Informationssicherheit, Barrierefreiheit, Archivierung, Beschaffungsrecht, Standards und Interoperabilität sowie Rechenschaftspflichten.
+
+Eine formale Anforderung kann einen Wert schützen, ist aber nicht dasselbe wie der Wert. Beispiel: Der Wert *Gleichbehandlung* wird durch die formale Anforderung *identische Prüfkriterien* geschützt; das Nutzerbedürfnis dazu ist, *verstehen zu können, welche Kriterien gelten* (Krapf & Geiger, 2026b, Folie 42).
+
+**Vom Zielbild zur prüfbaren Anforderung.** Die Kette lautet Zielbild → Qualitätsmerkmal → überprüfbare Anforderung → Indikator (siehe [Kapitel 3](../zielbild/)). Die Prüffrage für jede Anforderung: Kann sie durch Test, Daten oder dokumentierte Prüfung beurteilt werden? (Krapf & Geiger, 2026b, Folie 18). «Benutzerfreundlich» besteht diese Prüfung nicht; «Zwei von drei Testpersonen erledigen die Aufgabe ohne Hilfe» besteht sie.
+
+**Was im öffentlichen Sektor anders ist.** Formale Anforderungen haben hier mehr Gewicht als in Unternehmen; sie sind nicht verhandelbar und begrenzen den Lösungsraum. Prüfbare Anforderungen gibt es zudem nicht nur für die Technik, sondern auch für Nutzung und Zugang, Recht, Organisation, Sicherheit und Wirkung (Krapf & Geiger, 2026b, Folie 19). Organisationale Anforderungen werden am häufigsten vergessen, zum Beispiel wer die Lösung pflegt und mit welcher Arbeitszeit. Gerade bei Vorhaben im Wissensmanagement entscheiden sie darüber, ob das Ergebnis nach dem Projekt veraltet.
+
+**Wie fest ist die Liste?** Wird klassisch vorgegangen, steht die Anforderungsliste vor der Umsetzung weitgehend fest. Wird agil vorgegangen, werden die Kann- und Soll-Anforderungen während der Arbeit verfeinert; die Muss-Anforderungen bleiben fest (Entscheidungshilfe E3 in [Kapitel 6](../projektorganisation-vorgehen/)).
 
 ## So gehst du vor
 
-1. …
+1. **Aus drei Quellen sammeln:** Nutzerbedürfnisse aus Kapitel 2, Werte, Preis und Zusicherungen aus dem Werteversprechen (Kapitel 4) und formale Anforderungen. Die formalen Anforderungen mit Datenschutz, Informatik oder Rechtsdienst anhand der Liste oben durchgehen.
+2. **Qualitätsmerkmale übersetzen:** Jedes Qualitätsmerkmal und jede harte Rahmenbedingung aus dem Zielbild (Kapitel 3) in mindestens eine Anforderung übersetzen.
+3. **Prüfbar formulieren:** eine Anforderung pro Satz, als «Die Lösung muss / soll / kann …». Für jede Anforderung festhalten, wie sie geprüft wird: Test, Daten oder dokumentierte Prüfung.
+4. **Arten-Check:** die sieben Arten (Werkzeug unten) durchgehen. Bleibt eine Art leer, kurz begründen, warum.
+5. **Priorisieren:** Muss, Soll oder Kann. Muss sind die nicht verhandelbaren Anforderungen aus dem Zielbild und alles, ohne das der Kernnutzen entfällt. Die Muss-Liste kurz halten.
+6. **Widersprüche markieren:** Anforderungen, die sich widersprechen, kennzeichnen und mit den Umgangsweisen aus [Kapitel 4](../werteversprechen/) klären oder als offen markieren.
+7. **Die kritischste Anforderung bestimmen:** Welche Anforderung ist am unsichersten oder am folgenreichsten, wenn sie scheitert? Sie wird in [Kapitel 8](../phasen-meilensteinplanung/) möglichst früh geprüft.
+8. **Weitergeben und pflegen:** Die Liste geht an Kapitel 6 (Vorgehen) und Kapitel 8 (Meilensteine). Änderungen laufen über die fachliche Vertretung, die laut AKV die Anforderungen definiert ([Kapitel 7](../governance-rollen/)).
 
 ## Werkzeug / Entscheidungshilfe
 
-…
+### Sortieren nach Herkunft
+
+Vor der Liste lohnt sich ein Sortierschritt, zum Beispiel auf einem Whiteboard mit vier Farben (Krapf & Geiger, 2026b, Folie 43): **blau** Nutzerbedürfnisse, **grün** öffentliche Werte, **rot** formale Anforderungen, **orange** ungeklärte Zielkonflikte. Was sich keiner Farbe zuordnen lässt, ist oft ein Lösungswunsch.
+
+### Anforderungsliste (Vorlage)
+
+| Nr. | Anforderung («Die Lösung muss / soll / kann …») | Herkunft | Art | Priorität | Prüfung |
+|---|---|---|---|---|---|
+| A1 | … | Bedürfnis / Wert / formal / Zielbild | siehe unten | Muss / Soll / Kann | Test / Daten / dokumentierte Prüfung: … |
+
+**Arten** (Krapf & Geiger, 2026b, Folie 19): funktional · Nutzung und Zugang · rechtlich · organisational · technisch · sicherheitsbezogen · wirkungsbezogen.
+
+### Qualitäts-Check pro Anforderung
+
+Eigene Zusammenstellung, in Anlehnung an die Qualitätskriterien für Anforderungen im CPRE-Glossar (IREB, o. J.):
+
+| Kriterium | Prüffrage |
+|---|---|
+| begründet | Ist die Herkunft (Bedürfnis, Wert, formale Vorgabe, Zielbild) angegeben? |
+| prüfbar | Lässt sie sich durch Test, Daten oder dokumentierte Prüfung beurteilen? |
+| eindeutig | Würden zwei Personen sie gleich verstehen? |
+| lösungsoffen | Beschreibt sie das *Was* und nicht eine bestimmte Technologie? |
+| machbar | Ist sie unter den bekannten Rahmenbedingungen umsetzbar? |
+| widerspruchsfrei | Widerspricht sie keiner anderen Anforderung, oder ist der Widerspruch markiert? |
 
 ## Beispiel aus dem Anwendungsfall
 
 :::note[Beispiel: Wiederverwendbare Umfrage-Ressourcen]
-…
+**Anforderungsliste (Auszug)**
+
+| Nr. | Anforderung | Herkunft | Art | Priorität | Prüfung |
+|---|---|---|---|---|---|
+| A1 | Berufsangaben werden bei der Eingabe über eine Autocomplete-Liste einer Kategorie zugeordnet; Freitext bleibt die Ausnahme. | Bedürfnis Hilfsassistenzen | funktional | Muss | Daten: Anteil Freitextantworten zum Beruf in der nationalen Umfrage |
+| A2 | Lookup-Tabellen beruhen wo möglich auf anerkannten Klassifikationen (z. B. ISCO-08 für Berufe); Abweichungen sind begründet. | Zielbild: qualitative Belastbarkeit | funktional | Muss | dokumentierte Prüfung durch die fachliche Vertretung |
+| A3 | Am gemeinsamen Ort liegen nur Werkzeuge (Lookup-Tabellen, Code, Vorlagen), keine Umfragedaten. | formal: Datenschutz | rechtlich, sicherheitsbezogen | Muss | dokumentierte Prüfung: Datenschutz-Check bis M2 |
+| A4 | Jede Ressource ist am gemeinsamen Ort mit Beschreibung, verantwortlicher Person und Version auffindbar. | Bedürfnis Doktorierende | Nutzung und Zugang | Muss | Test: Neueintretende finden drei vorgegebene Ressourcen ohne Hilfe |
+| A5 | Die Nachcodier-Zeit im Pilot liegt mindestens 30 % unter jener der letzten vergleichbaren Umfrage. | Zielbild: Wirkung | wirkungsbezogen | Muss | Daten: erfasste Stunden (Gate-Kriterium M4) |
+| A6 | Die Pflegezeit der Ressourcen-Verantwortlichen ist im Pensum festgehalten. | Werteversprechen: Zusicherung | organisational | Muss | dokumentierte Prüfung: schriftliche Freigabe |
+| A7 | Neue Codierungen lassen sich ohne zusätzliches System zurückmelden. | Bedürfnis und Preis Hilfsassistenzen | Nutzung und Zugang | Soll | Test mit zwei bis drei Hilfsassistenzen (M2) |
+| A8 | Die Nutzung bleibt freiwillig; wer abweicht, begründet es kurz. | Bedürfnis Professuren | organisational | Soll | dokumentierte Prüfung: Auftrag |
+| A9 | Lookup-Tabellen lassen sich in die am Institut genutzte Umfragesoftware einlesen. | Zielbild: Wiederverwendung | technisch | Soll | Test beim Aufbau der nationalen Umfrage |
+| A10 | Auch Items und Skalen werden als Ressourcen geteilt. | Bedürfnis Doktorierende | funktional | Kann | spätere Erweiterung |
+
+- **Widerspruch (orange):** A8 widerspricht dem Wunsch der Hilfsassistenzen nach einem klaren Auftrag. Geklärt mit dem Grundsatz «Erst prüfen, dann abweichen» aus dem Werteversprechen.
+- **Kritischste Anforderung:** A1. Die Lookup-Tabellen müssen beim Feldstart der nationalen Umfrage stehen, sonst wartet der Pilot ein Jahr. Deshalb liegt «Lookup-Tabellen bauen» in Kapitel 8 auf dem kritischen Weg.
+- **Erkenntnis:** Die Anforderungen, an denen das Vorhaben am ehesten scheitert, sind nicht technisch, sondern organisational: A6 Pflegezeit und A8 Freiwilligkeit.
 :::
 
 ## Typische Fehler
 
-- …
+- Lösungen statt Anforderungen notieren («Wir brauchen ein Wiki»).
+- Unprüfbare Anforderungen («benutzerfreundlich», «modern»).
+- Alles zur Muss-Anforderung erklären; dann lässt sich nichts mehr abwägen.
+- Formale und organisationale Anforderungen vergessen, vor allem Pflege und Zuständigkeit nach dem Projekt.
+- Werte mit Anforderungen verwechseln: «Datenschutz» ist ein Wert; «Am gemeinsamen Ort liegen keine Umfragedaten» ist eine Anforderung.
+- Die Herkunft nicht festhalten; dann weiss später niemand, ob eine Anforderung noch gilt.
+- Die Liste nach dem Start nicht mehr pflegen.
 
 ## Prüfen und weiter
 
 <Milestones
 	id="anforderungen"
 	items={[
-		'Anforderungen sind aus Bedürfnissen, öffentlichen Werten und formalen Vorgaben erhoben',
-		'Jede Anforderung ist prüfbar formuliert',
-		'Muss und Kann sind getrennt, Widersprüche sind geklärt oder als offen markiert',
+		{
+			label: 'Anforderungen aus drei Quellen erhoben',
+			details: ['Abgeschlossen, wenn Nutzerbedürfnisse, öffentliche Werte und formale Anforderungen berücksichtigt sind und jedes Qualitätsmerkmal des Zielbilds mindestens eine Anforderung hat.'],
+		},
+		{
+			label: 'Jede Anforderung prüfbar formuliert',
+			details: ['Abgeschlossen, wenn jede Anforderung Herkunft, Art, Priorität und Prüfung (Test, Daten oder dokumentierte Prüfung) hat und den Qualitäts-Check besteht.'],
+		},
+		{
+			label: 'Priorisiert und Widersprüche geklärt',
+			details: ['Abgeschlossen, wenn Muss, Soll und Kann getrennt sind, Widersprüche geklärt oder als offen markiert sind und die kritischste Anforderung an Kapitel 8 übergeben ist.'],
+		},
 	]}
 />
 
 ## Quellen
 
-- …
+- IREB – International Requirements Engineering Board. (o. J.). *CPRE online glossary*. Abgerufen am 13. Dezember 2026, von [https://cpre.ireb.org/en/downloads-and-resources/glossary](https://cpre.ireb.org/en/downloads-and-resources/glossary)
+- Krapf, J., & Geiger, C. (2026b). *Auf dem Weg zum Playbook* [Folien, On-Campus-Session 1, 24.09.2026]. Grundlagen Transformation, MSc Digital Government, BFH.
