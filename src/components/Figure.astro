@@ -20,9 +20,14 @@ const { src, alt, caption } = Astro.props;
 </figure>
 
 <style>
+	/* Diagrams stay readable but do not fill wide columns: capped in width and in screen height, aspect ratio kept. */
 	.figure img {
-		width: 100%;
+		display: block;
+		width: auto;
 		height: auto;
+		max-width: min(100%, 50rem);
+		max-height: 75vh;
+		margin-inline: auto;
 		/* The SVGs use dark text on a transparent background, so they need a light backdrop in dark mode. */
 		background: #ffffff;
 		padding: 0.75rem;
