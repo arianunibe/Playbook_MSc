@@ -4,3 +4,27 @@
 :root {
 	--sl-content-width: 56rem;
 }
+
+/* Print: tables keep their full width on A4 instead of being cut off (they scroll on screen). */
+@media print {
+	.sl-markdown-content table {
+		display: table;
+		width: 100%;
+		overflow: visible;
+		font-size: 8.5pt;
+	}
+	.sl-markdown-content th,
+	.sl-markdown-content td {
+		overflow-wrap: anywhere;
+		padding: 0.25rem 0.4rem;
+	}
+	.sl-markdown-content tr,
+	.sl-markdown-content figure,
+	.milestones {
+		break-inside: avoid;
+	}
+	.sl-markdown-content h2,
+	.sl-markdown-content h3 {
+		break-after: avoid;
+	}
+}

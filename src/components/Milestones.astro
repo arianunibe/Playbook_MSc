@@ -18,7 +18,7 @@ interface Props {
 	title?: string;
 }
 
-const { id, items: rawItems, title = 'Meilensteine' } = Astro.props;
+const { id, items: rawItems, title = 'Prüfpunkte' } = Astro.props;
 const items = rawItems.map((item) =>
 	typeof item === 'string' ? { label: item, details: [] } : { details: [], ...item },
 );
@@ -47,6 +47,7 @@ const items = rawItems.map((item) =>
 			))
 		}
 	</ul>
+	<p class="note">Persönliche Merkhilfe: Der Stand wird nur in diesem Browser gespeichert.</p>
 	<button type="button" class="reset">Zurücksetzen</button>
 </section>
 
@@ -148,6 +149,11 @@ const items = rawItems.map((item) =>
 	input:checked + span {
 		color: var(--sl-color-gray-3);
 		text-decoration: line-through;
+	}
+	.note {
+		margin: 0.75rem 0 0;
+		font-size: var(--sl-text-xs);
+		color: var(--sl-color-gray-3);
 	}
 	.details {
 		list-style: disc;

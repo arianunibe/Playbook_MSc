@@ -3,7 +3,6 @@ title: Value Wheel nach Schwartz
 description: Zehn Grundwerte in einem Kreis – benachbarte Werte ergänzen sich, gegenüberliegende stehen in Spannung.
 ---
 
-<!-- ▼ CLAUDE NEU: erste Theorieseite, bitte prüfen -->
 
 ## Kernaussage
 
@@ -23,4 +22,3 @@ Eine Veränderung spricht immer bestimmte Werte an – und kann damit die gegen�
 
 - [4. Werteversprechen und Public Value](../../kapitel/werteversprechen/)
 
-<!-- ▲ CLAUDE -->

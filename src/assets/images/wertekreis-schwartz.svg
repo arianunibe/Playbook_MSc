@@ -39,8 +39,8 @@
   <text x="418.8" y="291.5" dy="6" font-size="18" fill="#1a1a1a" text-anchor="middle" transform="rotate(-81 418.8 291.5)">Selbststeuerung</text>
   <path d="M484,245.2 A185,185 0 0 1 564.8,326 L446.3,386.4 A52,52 0 0 0 423.6,363.7 Z" fill="#ddf0ee" stroke="#ffffff" stroke-width="2"/>
   <text x="484.9" y="325.1" dy="6" font-size="18" fill="#1a1a1a" text-anchor="middle" transform="rotate(-45 484.9 325.1)">Stimulation</text>
-  <path d="M564.8,326 A185,185 0 0 1 582.7,438.9 L451.4,418.1 A52,52 0 0 0 446.3,386.4 Z" fill="url(#hedonismus)" stroke="#ffffff" stroke-width="2"/>
-  <text x="518.5" y="391.2" dy="6" font-size="18" fill="#1a1a1a" text-anchor="middle" transform="rotate(-9 518.5 391.2)">Hedonismus</text>
+  <path d="M564.8,326 A185,185 0 0 1 582.7,438.9 L451.4,418.1 A52,52 0 0 0 446.3,386.4 Z" fill="#eceee0" stroke="#ffffff" stroke-width="2"/>
+  <text x="519.5" y="387.5" dy="6" font-size="18" fill="#1a1a1a" text-anchor="middle" transform="rotate(-6 519.5 387.5)">Hedonismus</text>
   <path d="M582.7,438.9 A185,185 0 0 1 530.8,540.8 L436.8,446.8 A52,52 0 0 0 451.4,418.1 Z" fill="#fbecd3" stroke="#ffffff" stroke-width="2"/>
   <text x="506.9" y="464.5" dy="6" font-size="18" fill="#1a1a1a" text-anchor="middle" transform="rotate(27 506.9 464.5)">Leistung</text>
   <path d="M530.8,540.8 A185,185 0 0 1 428.9,592.7 L408.1,461.4 A52,52 0 0 0 436.8,446.8 Z" fill="#fbecd3" stroke="#ffffff" stroke-width="2"/>

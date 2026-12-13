@@ -6,15 +6,15 @@
     </marker>
   </defs>
 
-  <!-- Meilensteine 1 und 2 (über der ersten Reihe) -->
+  <!-- Prüfpunkte 1 und 2 (über der ersten Reihe) -->
   <g font-size="18" fill="#1a1a1a" text-anchor="middle">
     <rect x="20" y="20" width="226" height="86" rx="8" fill="#e3ecf7" stroke="#3b6fb6" stroke-width="2"/>
-    <text x="133" y="46" font-weight="700">Meilenstein 1</text>
+    <text x="133" y="46" font-weight="700">Prüfpunkt 1</text>
     <text x="133" y="72">Anspruchsgruppen</text>
     <text x="133" y="96">priorisiert</text>
 
     <rect x="287" y="20" width="493" height="86" rx="8" fill="#ddf0ee" stroke="#2a9d8f" stroke-width="2"/>
-    <text x="533" y="56" font-weight="700">Meilenstein 2</text>
+    <text x="533" y="56" font-weight="700">Prüfpunkt 2</text>
     <text x="533" y="84">Profile erstellt</text>
   </g>
 
@@ -77,14 +77,14 @@
     <text x="574" y="400">unterschreiben?</text>
   </g>
 
-  <!-- Meilensteine 3 und 4 (unter der zweiten Reihe) -->
+  <!-- Prüfpunkte 3 und 4 (unter der zweiten Reihe) -->
   <g font-size="18" fill="#1a1a1a" text-anchor="middle">
     <rect x="20" y="498" width="493" height="86" rx="8" fill="#fbecd3" stroke="#e9a23b" stroke-width="2"/>
-    <text x="266" y="534" font-weight="700">Meilenstein 3</text>
+    <text x="266" y="534" font-weight="700">Prüfpunkt 3</text>
     <text x="266" y="562">Werteversprechen formuliert</text>
 
     <rect x="554" y="498" width="226" height="86" rx="8" fill="#f6e0db" stroke="#c8553d" stroke-width="2"/>
-    <text x="667" y="524" font-weight="700">Meilenstein 4</text>
+    <text x="667" y="524" font-weight="700">Prüfpunkt 4</text>
     <text x="667" y="550">Werteversprechen</text>
     <text x="667" y="574">validiert</text>
   </g>
