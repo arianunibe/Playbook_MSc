@@ -2,7 +2,7 @@
 
 /* Wider content column: the right-hand table of contents is replaced by sections in the left sidebar. */
 :root {
-	--sl-content-width: 56rem;
+	--sl-content-width: clamp(56rem, 72vw, 100rem);
 }
 
 /* Print: tables keep their full width on A4 instead of being cut off (they scroll on screen). */
@@ -41,6 +41,7 @@
 	--pb-beispiel: #a8d89a;
 	--pb-fehler: #efa99c;
 	--pb-pruefen: #e6d27a;
+	--pb-pruefen-stark: #c9a92e;
 	--pb-quellen: #b8bec7;
 }
 :root[data-theme='light'] {
@@ -51,7 +52,7 @@
 
 /* ---------- Readable line length: text narrow, tables and figures may use the full width ---------- */
 .sl-markdown-content :is(p, ul, ol, blockquote):not(:where(.not-content *, aside *, td *, li *)) {
-	max-width: 44rem;
+	max-width: clamp(44rem, 45vw, 52rem);
 }
 
 /* ---------- Section stripes ---------- */
