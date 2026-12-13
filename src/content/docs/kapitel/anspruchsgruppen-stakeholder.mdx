@@ -11,59 +11,134 @@ import Figure from '../../../components/Figure.astro';
 import stakeholderMap from '../../../assets/images/stakeholder-map.svg';
 
 :::caution[Entwurf]
-Dieses Kapitel wird gerade neu aufgebaut.
+Dieses Kapitel ist ein Entwurf und wird noch überprüft.
 :::
 
 <ChapterHead
-	leitfrage="…"
-	ergebnis="…"
-	format="…"
+	leitfrage="Wen betrifft das Vorhaben, wer entscheidet mit, und was brauchen diese Stakeholder wirklich?"
+	ergebnis="Stakeholder-Liste mit Analyse, begründete Stakeholder-Map und Nutzerbedürfnisse der wichtigsten Stakeholder, jeweils als Beleg oder Annahme gekennzeichnet."
+	format="Arbeitssitzung der Projektinitiant:innen, ergänzt durch Kurzgespräche mit je einer Vertretung der wichtigsten Stakeholder; die Problembeschreibung aus Kapitel 1 liegt vor."
 	bautAuf={[{ label: '1. Transformationsnotwendigkeit und Kontext', href: '../transformationsnotwendigkeit/' }]}
 	liefertAn={[
 		{ label: '3. Zielbild', href: '../zielbild/' },
+		{ label: '4. Werteversprechen', href: '../werteversprechen/' },
+		{ label: '5. Anforderungen', href: '../anforderungen/' },
 		{ label: '7. Governance und Stakeholder-Management', href: '../governance-rollen/' },
 	]}
 />
 
 ## Kurz erklärt
 
-…
+**Wer ist ein Stakeholder?** Stakeholder oder Anspruchsgruppen sind alle Gruppen und Personen, die das Erreichen der Ziele beeinflussen können oder davon betroffen sind (Freeman, 2010). Dazu gehören also nicht nur jene, die eine Lösung nutzen, sondern auch jene, die entscheiden, Grenzen setzen oder etwas verlieren.
+
+**Nicht alle erwarten dasselbe.** Jede Anspruchsgruppe hat eine eigene Aufgabe, eine eigene Belastung und eigene Erwartungen. Deshalb braucht jede Gruppe ein eigenes Vorgehen (Krapf & Geiger, 2026b, Folien 24–26). Eine Stakeholder-Map ordnet die Gruppen nach Einfluss und Interesse in vier Felder: eng einbinden, zufriedenstellen, informieren, beobachten ([Mendelow, 1981](https://aisel.aisnet.org/icis1981/20); Krapf & Geiger, 2026b, Folie 26).
+
+**Was im öffentlichen Sektor anders ist.** Die Adressat:innen sind keine Kundschaft, die zu einem anderen Anbieter wechseln kann. Sie haben Rechte und Pflichten, und manche Gruppen haben kaum eine Stimme, obwohl sie die Folgen tragen. Viele Stakeholder ergeben sich zudem aus Zuständigkeiten: Wer laut Gesetz oder Reglement mitreden muss, etwa der Datenschutz, gehört auf die Liste, auch wenn das Interesse gering ist. Die Akteursebenen der Digitalpolitik helfen beim Suchen: Bund, Kantone und Gemeinden, Parlamente und Gerichte, Verwaltung, Wirtschaft und Technologieanbieter, Wissenschaft und Zivilgesellschaft, Bevölkerung und betroffene Gruppen (Krapf & Geiger, 2026a, Folie 41).
+
+**Bedürfnis statt Lösungswunsch.** Ein Nutzerbedürfnis beschreibt, was Menschen tatsächlich tun können müssen, nicht welches Werkzeug sie sich wünschen. Die Formel dazu lautet: «Als [konkrete Personengruppe] muss ich [Aufgabe] erledigen können, damit [Zweck].» (Krapf & Geiger, 2026b, Folie 39). «Wir brauchen ein Wiki» ist ein Lösungswunsch; das Bedürfnis dahinter ist zum Beispiel, eine bestehende Vorlage schnell zu finden.
+
+**Belege und Annahmen trennen.** Was aus Gesprächen, Beobachtungen oder Daten stammt, ist ein Beleg. Was das Projektteam vermutet, ist eine Annahme. Beides darf in die Planung einfliessen, aber Annahmen müssen als solche sichtbar sein und später geprüft werden.
 
 ## So gehst du vor
 
-1. …
+1. **Stakeholder sammeln:** entlang von vier Perspektiven (eigene Zusammenstellung, in Anlehnung an Krapf & Geiger, 2026b, Folie 30): *Nutzende und Betroffene* (wer arbeitet mit dem Ergebnis, wer trägt die Folgen?), *Mitwirkende* (wer baut, betreibt und pflegt?), *Entscheidende* (wer gibt Mittel und Freigaben?) und *Grenzen Setzende* (wer prüft Recht, Datenschutz, Informatik, Aufsicht?). Gruppen so konkret wie möglich benennen, nicht «alle Mitarbeitenden».
+2. **Lücken schliessen:** die Liste mit dem Organigramm, den Zuständigkeiten aus Gesetzen und Reglementen und den Akteursebenen abgleichen. Die ersten Gesprächspartner:innen fragen: «Wen haben wir vergessen?» Besonders auf Gruppen achten, die etwas verlieren, und auf Gruppen ohne eigene Stimme.
+3. **Analysieren:** für jede Gruppe die sechs Analysefragen beantworten (Werkzeug unten).
+4. **Auf der Map einordnen:** Einfluss und Interesse einschätzen und die Einordnung in einem Satz begründen. Einfluss heisst nicht nur Hierarchie: Auch ein Vetorecht oder informelles Gewicht zählt. Eine Gruppe darf bewusst höher eingestuft werden, wenn sie die Hauptlast trägt, aber wenig Gehör findet. Diesen Entscheid festhalten.
+5. **Bedürfnisse erheben:** mit je einer Vertretung der wichtigsten Gruppen ein Kurzgespräch führen oder die Arbeit beobachten. Drei Fragen genügen: Was belastet dich heute? Was erwartest du? Was darf auf keinen Fall passieren (No-Go)? Die Antworten als Nutzerbedürfnisse formulieren und als Beleg oder Annahme kennzeichnen.
+6. **Übergeben:** Die Bedürfnisse fliessen ins Zielbild (Kapitel 3), ins Werteversprechen (Kapitel 4) und in die Anforderungen (Kapitel 5). Die Map ist die Grundlage der Stakeholder-Matrix in [Kapitel 7](../governance-rollen/) und wird an jedem Meilenstein überprüft.
 
 ## Werkzeug / Entscheidungshilfe
 
-- Stakeholder-Map (Einfluss × Interesse) nach Mendelow (1981) – auf sie verweisen die Kapitel [«Zielbild»](../zielbild/) und [«Werteversprechen»](../werteversprechen/)
+### Analyseraster
+
+Eine Zeile pro Stakeholder; die Spalten sind die sechs Analysefragen nach Krapf und Geiger (2026b, Folie 25), ergänzt um die Herkunft der Antwort.
+
+| Stakeholder | Welche Aufgabe möchte die Gruppe erledigen? | Welche Belastung erlebt sie? | Welchen Nutzen erwartet sie? | Welche Rechte oder Pflichten bestehen? | Welche Entscheidungen kann sie beeinflussen? | Welche Werte könnten gefährdet sein? | Beleg oder Annahme? |
+|---|---|---|---|---|---|---|---|
+| … | … | … | … | … | … | … | … |
+
+### Stakeholder-Map
+
+Einfluss: Wie stark kann die Gruppe das Vorhaben fördern oder blockieren? Interesse: Wie stark ist sie betroffen oder engagiert? Die Grundhaltung pro Feld steht in der Grafik; die konkrete Beteiligungsform legt Kapitel 7 fest.
 
 <Figure
 	src={stakeholderMap}
-	alt="Vier-Felder-Matrix mit den Achsen Einfluss (senkrecht) und Interesse (waagrecht). Hoher Einfluss und hohes Interesse: eng einbinden; hoher Einfluss bei tiefem Interesse: zufriedenstellen; tiefer Einfluss bei hohem Interesse: informieren; beides tief: beobachten. Als Punkte eingezeichnet sind die Beispielgruppen Datenschutz, Informatik, Abteilungsleitung, Mitarbeitende und Neueintretende."
-	caption="Stakeholder-Map (Einfluss × Interesse) mit den Beispielgruppen des Playbooks"
+	alt="Vier-Felder-Matrix mit den Achsen Einfluss (senkrecht) und Interesse (waagrecht). Hoher Einfluss und hohes Interesse: eng einbinden, mit Pilot-Professur sowie Doktorierenden und wissenschaftlichen Mitarbeitenden. Hoher Einfluss bei tiefem Interesse: zufriedenstellen, mit Institutsleitung, übrigen Professuren und Datenschutz. Tiefer Einfluss bei hohem Interesse: informieren, mit Neueintretenden und Hilfsassistenzen; ein gestrichelter Pfeil zeigt, dass die Hilfsassistenzen bewusst ins Feld eng einbinden hochgestuft werden. Beides tief: beobachten, mit der Informatik."
+	caption="Stakeholder-Map (Einfluss × Interesse) mit den Stakeholdern des Fallbeispiels"
 />
+
+### Nutzerbedürfnis formulieren
+
+> Als **[konkrete Personengruppe]** muss ich **[Aufgabe]** erledigen können, damit **[Zweck]**.
+> Beleg oder Annahme: **[Quelle: Gespräch, Beobachtung, Daten – oder Vermutung]**
+
+Prüffragen (eigene Zusammenstellung): Ist die Gruppe konkret? Beschreibt die Aufgabe eine Tätigkeit und keine Lösung? Ist der Zweck aus Sicht der Gruppe formuliert?
 
 ## Beispiel aus dem Anwendungsfall
 
 :::note[Beispiel: Wiederverwendbare Umfrage-Ressourcen]
-…
+**Stakeholder nach Perspektive**
+
+- Nutzende und Betroffene: Hilfsassistenzen (bereiten Daten auf), Doktorierende und wissenschaftliche Mitarbeitende, Neueintretende
+- Mitwirkende: Ressourcen-Verantwortliche je Professur, Projektteam
+- Entscheidende: Pilot-Professur (nationale Umfrage), Institutsleitung, übrige Professuren
+- Grenzen Setzende: Datenschutz und Informatik der Universität
+
+**Analyse (Auszug)**
+
+| Stakeholder | Aufgabe | Belastung | Erwarteter Nutzen | Beeinflussbare Entscheidungen | Gefährdete Werte |
+|---|---|---|---|---|---|
+| Hilfsassistenzen | Freitextantworten codieren | langwierige, fehleranfällige Codierung | einfach verständliches Werkzeug; klarer Auftrag | kaum; ihre Beschwerden haben wenig Gewicht | faire Verteilung der Last |
+| Doktorierende | passende Items und Ressourcen finden | Suchen und Anpassen kostet Zeit | geprüfte Ressourcen ohne grosse Anpassung | Nutzung im eigenen Projekt | Selbstbestimmung bei der Methode |
+| Professuren | Forschung leiten, Personal koordinieren | Mittelbeschaffung, Koordination | Ressourcen sparen, mehr Zeit fürs Team | Arbeitszeit freigeben, mitmachen oder nicht | Methodenfreiheit |
+| Datenschutz | Rechtmässigkeit prüfen | – | keine Personendaten am gemeinsamen Ort | kann blockieren | Schutz der Befragten |
+
+Quelle der Antworten zu Hilfsassistenzen, Doktorierenden und Professuren: simulierte Kurzinterviews, also **Annahmen**. Echte Gespräche waren im Projektstadium nicht möglich; sie werden vor dem Konzept-Meilenstein nachgeholt.
+
+**Einordnung auf der Map** (siehe Grafik oben): Pilot-Professur sowie Doktorierende und wissenschaftliche Mitarbeitende → eng einbinden. Institutsleitung, übrige Professuren und Datenschutz → zufriedenstellen. Informatik → beobachten. Neueintretende → informieren. **Entscheid:** Die Hilfsassistenzen werden bewusst von «informieren» auf «eng einbinden» hochgestuft. Sie tragen die Hauptlast der Datenaufbereitung, finden aber wenig Gehör.
+
+**Nutzerbedürfnisse (Annahmen)**
+
+- Als Hilfsassistenz muss ich Berufsangaben einer Kategorie zuordnen können, ohne jede Antwort von Hand zu codieren, damit die Daten rechtzeitig und einheitlich vorliegen.
+- Als Doktorandin muss ich geprüfte Lookup-Tabellen und Code für meine Umfrage finden können, damit ich sie ohne grosse Anpassung übernehmen kann.
+- Als Professorin muss ich entscheiden können, ob mein Team eine geteilte Ressource nutzt, damit meine Methodenfreiheit gewahrt bleibt.
+
+**Erkenntnis:** Wer den Nutzen hat, entscheidet nicht; wer entscheidet, spürt die Belastung kaum. Diese Spannung nimmt das Werteversprechen (Kapitel 4) auf.
 :::
 
 ## Typische Fehler
 
-- …
+- Nur die Lauten und die Mächtigen erfassen und Gruppen ohne Stimme übersehen.
+- Zu grobe Gruppen bilden («alle Mitarbeitenden»), deren Bedürfnisse sich widersprechen.
+- Lösungswünsche als Bedürfnisse übernehmen («wir brauchen ein Wiki»).
+- Annahmen über Bedürfnisse wie Belege behandeln.
+- Einfluss mit Hierarchie gleichsetzen und Vetorechte (z. B. Datenschutz) übersehen.
+- Die Map einmal zeichnen und nie mehr anschauen, obwohl sich Einfluss und Interesse im Projektverlauf ändern.
 
 ## Prüfen und weiter
 
 <Milestones
 	id="anspruchsgruppen-stakeholder"
 	items={[
-		'Stakeholder sind identifiziert',
-		'Interessen, Einfluss und Betroffenheit sind analysiert (z. B. Stakeholder-Map)',
-		'Form der Einbindung pro Gruppe ist festgelegt',
+		{
+			label: 'Stakeholder identifiziert',
+			details: ['Abgeschlossen, wenn alle vier Perspektiven abgedeckt sind und die Liste mit Organigramm, Zuständigkeiten und der Frage «Wen haben wir vergessen?» abgeglichen ist.'],
+		},
+		{
+			label: 'Stakeholder analysiert und eingeordnet',
+			details: ['Abgeschlossen, wenn für jede Gruppe die sechs Analysefragen beantwortet sind und ihre Position auf der Map in einem Satz begründet ist, inklusive bewusster Hochstufungen.'],
+		},
+		{
+			label: 'Bedürfnisse erhoben',
+			details: ['Abgeschlossen, wenn für die wichtigsten Stakeholder mindestens ein Nutzerbedürfnis formuliert und als Beleg oder Annahme gekennzeichnet ist.'],
+		},
 	]}
 />
 
 ## Quellen
 
-- …
+- Freeman, R. E. (2010). *Strategic management: A stakeholder approach*. Cambridge University Press. [https://doi.org/10.1017/CBO9781139192675](https://doi.org/10.1017/CBO9781139192675)
+- Krapf, J., & Geiger, C. (2026a). *Transformation, Innovation und Public Sector* [Folien, On-Campus-Session 1, 24.09.2026]. Grundlagen Transformation, MSc Digital Government, BFH.
+- Krapf, J., & Geiger, C. (2026b). *Auf dem Weg zum Playbook* [Folien, On-Campus-Session 1, 24.09.2026]. Grundlagen Transformation, MSc Digital Government, BFH.
+- Mendelow, A. L. (1981). Environmental scanning: The impact of the stakeholder concept. *ICIS 1981 Proceedings*, 20. [https://aisel.aisnet.org/icis1981/20](https://aisel.aisnet.org/icis1981/20)

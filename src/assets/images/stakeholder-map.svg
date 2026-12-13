@@ -1,8 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 650" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 676" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" role="img" aria-labelledby="title">
   <title id="title">Stakeholder-Map: Einfluss und Interesse</title>
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M0,0 L10,5 L0,10 z" fill="#888"/>
+    </marker>
+    <marker id="arrow-up" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c8553d"/>
     </marker>
   </defs>
 
@@ -11,38 +14,51 @@
     <!-- hoch Einfluss / tief Interesse -->
     <rect x="120" y="40" width="316" height="256" rx="8" fill="#fbecd3" stroke="#e9a23b" stroke-width="2"/>
     <text x="278" y="78" font-size="20" font-weight="700" text-anchor="middle">zufriedenstellen</text>
-    <text x="278" y="104" text-anchor="middle">auf ihre Anliegen ausrichten</text>
+    <text x="278" y="104" text-anchor="middle">vor Entscheiden konsultieren</text>
 
     <!-- hoch Einfluss / hoch Interesse -->
     <rect x="444" y="40" width="316" height="256" rx="8" fill="#e3ecf7" stroke="#3b6fb6" stroke-width="2"/>
     <text x="602" y="78" font-size="20" font-weight="700" text-anchor="middle">eng einbinden</text>
-    <text x="602" y="104" text-anchor="middle">Versprechen gemeinsam</text>
-    <text x="602" y="128" text-anchor="middle">entwickeln</text>
+    <text x="602" y="104" text-anchor="middle">mitentscheiden oder mitwirken</text>
 
     <!-- tief Einfluss / tief Interesse -->
     <rect x="120" y="304" width="316" height="256" rx="8" fill="#e9ecef" stroke="#6c757d" stroke-width="2"/>
     <text x="278" y="342" font-size="20" font-weight="700" text-anchor="middle">beobachten</text>
-    <text x="278" y="368" text-anchor="middle">kein eigenes Versprechen</text>
+    <text x="278" y="368" text-anchor="middle">bei Bedarf informieren</text>
 
     <!-- tief Einfluss / hoch Interesse -->
     <rect x="444" y="304" width="316" height="256" rx="8" fill="#ddf0ee" stroke="#2a9d8f" stroke-width="2"/>
     <text x="602" y="342" font-size="20" font-weight="700" text-anchor="middle">informieren</text>
-    <text x="602" y="368" text-anchor="middle">regelmässig kommunizieren</text>
+    <text x="602" y="368" text-anchor="middle">laufend informieren, in Tests</text>
+    <text x="602" y="392" text-anchor="middle">mitwirken lassen</text>
   </g>
 
-  <!-- Beispielgruppen -->
+  <!-- Stakeholder des Fallbeispiels -->
   <g font-size="18" fill="#1a1a1a">
-    <circle cx="190" cy="180" r="8" fill="#6c757d"/>
-    <text x="206" y="186">Datenschutz</text>
-    <circle cx="400" cy="150" r="8" fill="#6c757d"/>
-    <text x="384" y="156" text-anchor="end">Informatik</text>
-    <circle cx="530" cy="180" r="8" fill="#6c757d"/>
-    <text x="546" y="186">Abteilungsleitung</text>
-    <circle cx="590" cy="246" r="8" fill="#6c757d"/>
-    <text x="606" y="252">Mitarbeitende</text>
-    <circle cx="555" cy="470" r="8" fill="#6c757d"/>
-    <text x="571" y="476">Neueintretende</text>
+    <circle cx="160" cy="150" r="8" fill="#6c757d"/>
+    <text x="176" y="156">Institutsleitung</text>
+    <circle cx="190" cy="200" r="8" fill="#6c757d"/>
+    <text x="206" y="206">übrige Professuren</text>
+    <circle cx="230" cy="250" r="8" fill="#6c757d"/>
+    <text x="246" y="256">Datenschutz</text>
+
+    <circle cx="700" cy="150" r="8" fill="#6c757d"/>
+    <text x="684" y="156" text-anchor="end">Pilot-Professur</text>
+    <circle cx="470" cy="215" r="8" fill="#6c757d"/>
+    <text x="486" y="221">Doktorierende, wiss. MA</text>
+
+    <circle cx="180" cy="460" r="8" fill="#6c757d"/>
+    <text x="196" y="466">Informatik</text>
+
+    <circle cx="700" cy="440" r="8" fill="#c8553d"/>
+    <text x="684" y="446" text-anchor="end">Hilfsassistenzen</text>
+    <circle cx="520" cy="510" r="8" fill="#6c757d"/>
+    <text x="536" y="516">Neueintretende</text>
   </g>
+
+  <!-- Bewusst hochgestuft -->
+  <line x1="700" y1="428" x2="700" y2="262" stroke="#c8553d" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrow-up)"/>
+  <text x="688" y="290" font-size="16" fill="#c8553d" text-anchor="end">hochgestuft</text>
 
   <!-- Achsen -->
   <g stroke="#888" stroke-width="2" fill="none" marker-end="url(#arrow)">
@@ -59,5 +75,8 @@
   </g>
 
   <!-- Legende und Quelle -->
-  <text x="440" y="642" font-size="16" fill="#888" text-anchor="middle">Punkte: Beispielgruppen aus den Kapiteln Zielbild und Werteversprechen · nach Mendelow (1981)</text>
+  <g font-size="16" fill="#888" text-anchor="middle">
+    <text x="440" y="642">Punkte: Stakeholder des Fallbeispiels · rot gestrichelt: bewusst höher eingestuft</text>
+    <text x="440" y="664">nach Mendelow (1981)</text>
+  </g>
 </svg>
