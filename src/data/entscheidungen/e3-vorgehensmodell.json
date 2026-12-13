@@ -3,11 +3,23 @@
 	"kapitel": "projektorganisation-vorgehen",
 	"titel": "E3 – Nach welchem Vorgehen?",
 	"typ": "kriterien",
-	"pole": ["klassisch", "agil"],
+	"pole": [
+		"klassisch",
+		"agil"
+	],
 	"optionen": {
-		"klassisch": { "titel": "klassisch" },
-		"agil": { "titel": "agil" },
-		"hybrid": { "titel": "hybrid" }
+		"klassisch": {
+			"titel": "klassisch",
+			"folge": "HERMES-Phasen mit Freigabe an jedem Phasenende; Anforderungen und Pflichtenheft stehen vor der Umsetzung; Berichte an den Meilensteinen; Beschaffung über ein Pflichtenheft."
+		},
+		"agil": {
+			"titel": "agil",
+			"folge": "Kurze Iterationen mit nutzbaren Ergebnissen; die fachliche Vertretung priorisiert laufend (Product Owner); Anforderungen als Liste, die wächst; Steuerung über Reviews statt Phasenfreigaben. Setzt Spielraum bei Budget und Beschaffung voraus."
+		},
+		"hybrid": {
+			"titel": "hybrid",
+			"folge": "Klassischer Rahmen mit wenigen Freigaben (Kapitel 8), Umsetzung in Iterationen oder Releases; Muss-Anforderungen bleiben fest, Soll und Kann werden verfeinert (Kapitel 5); Berichte an den Lenkungsausschuss pro Meilenstein, Reviews im Team pro Iteration."
+		}
 	},
 	"kriterien": [
 		{
@@ -41,9 +53,11 @@
 			"agil": "Spielraum für Iterationen"
 		}
 	],
-	"lesart": "Zeigen die Kriterien in verschiedene Richtungen, ist **hybrid** die Regel: klassischer Rahmen mit Freigaben, agile Umsetzung dort, wo die Lösung in der Nutzung entsteht.",
+	"lesart": "Zählen: Zeigen mindestens vier der sechs Kriterien zum selben Pol, gilt dieser. Sonst ist **hybrid** die Regel. Vorrang hat ein Kriterium: Sind die Fehlerfolgen hoch (Rechte, Rechtssicherheit, Geld), braucht es immer einen klassischen Rahmen mit Freigaben; agil gearbeitet wird dann höchstens innerhalb der Umsetzung.",
 	"beispiel": {
-		"wahl": ["hybrid"],
+		"wahl": [
+			"hybrid"
+		],
 		"begruendung": "HERMES-Phasen mit wenigen klaren Freigaben für eine ausgelastete Leitung und für die formale Prüfung der harten Leitplanken (Datenschutz). Iterativ in der Umsetzung, weil sich der Bedarf erst in der Nutzung zeigt."
 	}
 }

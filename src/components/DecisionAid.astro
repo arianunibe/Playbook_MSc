@@ -120,5 +120,15 @@ const pole = e.pole ?? [];
 			</table>
 		)
 	}
+	{e.typ === 'fragenfolge' && <p class="hint">Die Fragen der Reihe nach beantworten: Das erste «Ja» entscheidet; bei «Nein» weiter mit der nächsten Frage.</p>}
 	{e.lesart && <p set:html={`<strong>Lesart:</strong> ${inline(e.lesart)}`} />}
+	{
+		e.typ === 'kriterien' && Object.values(e.optionen).some((o) => o.folge) && (
+			<ul class="folgen">
+				{Object.values(e.optionen).filter((o) => o.folge).map((o) => (
+					<li set:html={`<strong>Folge ${escape(o.titel)}:</strong> ${inline(o.folge!)}`} />
+				))}
+			</ul>
+		)
+	}
 </section>

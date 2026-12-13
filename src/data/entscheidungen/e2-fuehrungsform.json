@@ -19,11 +19,15 @@
 		"portfolio": {
 			"titel": "Portfolio-Entscheid",
 			"folge": "Priorität und Mittel werden von der Leitung festgelegt, bevor das Vorhaben startet."
+		},
+		"uebergabe": {
+			"titel": "Projekt mit Übergabe an die Linie",
+			"folge": "Der Aufbau läuft als befristetes Projekt; Betrieb und Pflege gehen vor Projektende an eine Rolle in der Linie über (Kapitel 7, Betrieb nach dem Projekt)."
 		}
 	},
 	"fragen": [
 		{
-			"frage": "Ist es eine Daueraufgabe ohne Ende statt ein befristetes Vorhaben?",
+			"frage": "Ist es eine Daueraufgabe, für die nichts Neues aufgebaut werden muss?",
 			"wennJa": "linie"
 		},
 		{
@@ -34,12 +38,19 @@
 	"sonst": "projekt",
 	"zusatzfragen": [
 		{
+			"frage": "Muss zuerst etwas aufgebaut werden, das danach dauerhaft betrieben und gepflegt wird?",
+			"wennJa": "uebergabe"
+		},
+		{
 			"frage": "Konkurriert das Vorhaben mit anderen um dieselben Mittel?",
 			"wennJa": "portfolio"
 		}
 	],
 	"beispiel": {
-		"wahl": ["projekt"],
-		"begruendung": "Projekt, kein Programm: ein Institut, ein Ziel, keine Teilvorhaben mit eigenem Nutzen. Geführt in zwei Stufen: Pilot in einer Professur → Go/No-Go-Entscheid der Institutsleitung → Ausweitung auf alle Professuren."
+		"wahl": [
+			"projekt",
+			"uebergabe"
+		],
+		"begruendung": "Projekt, kein Programm: ein Institut, ein Ziel, keine Teilvorhaben mit eigenem Nutzen. Geführt in zwei Stufen: Pilot in einer Professur → Go/No-Go-Entscheid der Institutsleitung → Ausweitung auf alle Professuren. Die Pflege der Ressourcen ist eine Daueraufgabe und geht an die Ressourcen-Verantwortlichen je Professur über."
 	}
 }
