@@ -6,26 +6,112 @@ sidebar:
 ---
 
 import Milestones from '../../../components/Milestones.astro';
+import ChapterHead from '../../../components/ChapterHead.astro';
 
 :::caution[Entwurf]
-Dieses Kapitel wird gerade neu aufgebaut.
+Diese Seite ist ein Entwurf und wird noch überprüft.
 :::
 
-## Wirkungskette
+<ChapterHead
+	leitfrage="Woran erkennen wir, ob das Vorhaben wirkt, und was ändern wir, wenn nicht?"
+	ergebnis="Wirkungskette mit wenigen Indikatoren, Ausgangs- und Zielwerten und Prüfpunkten an den Meilensteinen; vereinbart ist, wer misst und wer bei Abweichungen entscheidet."
+	format="Arbeitssitzung von Projektleitung, fachlicher Vertretung und Auftraggeber:in; Zielbild, Anforderungen und Meilensteinplan liegen vor."
+	bautAuf={[
+		{ label: '3. Zielbild', href: '../zielbild/' },
+		{ label: '5. Anforderungen', href: '../anforderungen/' },
+		{ label: '8. Phasen und Meilensteine', href: '../phasen-meilensteinplanung/' },
+	]}
+/>
 
-…
+## Kurz erklärt
 
-## Indikatoren und Prüfpunkte
+**Die Wirkungskette.** Das IOOI-Modell unterscheidet vier Stufen (Krapf & Geiger, 2026a, Folie 25):
 
-…
+- **Input:** die eingesetzten finanziellen, personellen und zeitlichen Ressourcen.
+- **Output:** die direkten Ergebnisse der Arbeit, etwa eine Lösung, ein Dokument, eine Schulung.
+- **Outcome:** die Wirkung bei einer bestimmten Zielgruppe, also eine Veränderung im Verhalten oder im Bewusstsein.
+- **Impact:** die langfristige Veränderung in Organisation oder Gesellschaft, zu der die Outcomes beitragen.
+
+Viele Vorhaben messen nur den Output: Die Lösung ist eingeführt, also gilt das Projekt als Erfolg. Ob sie genutzt wird und etwas verändert, zeigt erst das Outcome. Der Impact lässt sich einem Vorhaben selten allein zuschreiben; er wird deshalb meist beschrieben und nicht gemessen.
+
+**Was im öffentlichen Sektor anders ist.** Erfolg ist mehrdimensional. Neben Output und Effizienz zählen Servicequalität, Wirkung, Public Value, Legitimität und Resilienz (Krapf & Geiger, 2026a, Folien 23–24). Wer nur Effizienz misst, übersieht, ob das Vorhaben auch seine Werteversprechen einlöst.
+
+**Messen, um zu entscheiden.** Ein Indikator ist nur nützlich, wenn er einen Ausgangswert, einen Zielwert und einen Zeitpunkt der Prüfung hat und wenn jemand daraus einen Entscheid ableitet. Gemessen wird deshalb an den Meilensteinen: weiterführen, anpassen oder stoppen. Die Indikatoren kommen aus der Kette Qualitätsmerkmal → überprüfbare Anforderung → Indikator ([Kapitel 3](../zielbild/) und [5](../anforderungen/)).
+
+## So gehst du vor
+
+1. **Wirkungskette aufstellen:** Vom Zielbild ausgehend für jede Stufe festhalten, was dort geschieht: Was setzen wir ein, was entsteht, was verändert sich bei wem, wozu trägt das bei?
+2. **Wenige Indikatoren wählen:** pro Stufe ein bis zwei, mindestens einer für das Outcome. Anforderungen, die über Daten geprüft werden, liefern gute Kandidaten.
+3. **Ausgangswert erheben:** vor dem Start, sonst lässt sich keine Veränderung zeigen. Im Meilensteinplan als Abhängigkeit eintragen ([Kapitel 8](../phasen-meilensteinplanung/)).
+4. **Zielwert und Prüfpunkt festlegen:** pro Indikator den Zielwert, den Meilenstein, an dem geprüft wird, die Datenquelle und die Rolle, die misst.
+5. **Lernen an den Meilensteinen:** Indikatoren und offene Annahmen mit dem Lern-Check prüfen und den Entscheid festhalten. Wer entscheidet, regelt die Governance ([Kapitel 7](../governance-rollen/)).
+6. **Nach dem Projekt weitermessen:** Die Messung an die Linie übergeben. Die Wirkung zeigt sich oft erst, wenn das Projekt abgeschlossen ist.
+
+## Werkzeug / Entscheidungshilfe
+
+### Wirkungskette (Vorlage)
+
+| Stufe | Was geschieht? | Indikator | Ausgangswert | Zielwert | Quelle | Prüfpunkt | Wer misst? |
+|---|---|---|---|---|---|---|---|
+| Input | … | … | – | … | … | … | … |
+| Output | … | … | … | … | … | … | … |
+| Outcome | … | … | … | … | … | … | … |
+| Impact | … | beschreiben statt messen | – | – | … | Review | … |
+
+### Lern-Check an jedem Meilenstein (eigene Zusammenstellung)
+
+1. Was zeigen die Indikatoren im Vergleich zum Ausgangswert?
+2. Welche Annahmen haben sich bestätigt, welche nicht (Kapitel 2)?
+3. Gibt es unbeabsichtigte Wirkungen, positiv oder negativ?
+4. Was folgt daraus: weiterführen, anpassen oder stoppen?
+5. Wer entscheidet, und wo ist der Entscheid festgehalten?
+
+## Beispiel aus dem Anwendungsfall
+
+:::note[Beispiel: Wiederverwendbare Umfrage-Ressourcen]
+| Stufe | Was geschieht? | Indikator | Ausgangswert | Zielwert | Prüfpunkt |
+|---|---|---|---|---|---|
+| Input | Arbeitszeit für Aufbau und Pflege | Pflegestunden der Ressourcen-Verantwortlichen | – | im Pensum festgehalten | M4 |
+| Output | Lookup-Tabellen mit Synonymlisten, Code und Tools am gemeinsamen Ort | Anzahl geprüfter, dokumentierter Ressourcen | 0 | Lookup-Tabellen für Beruf und Studienfach | M3 |
+| Outcome | weniger manuelles Nachcodieren, Ressourcen werden wiederverwendet | Stunden Nachcodierung pro Umfrage | letzte vergleichbare Umfrage | mindestens 30 % weniger (Gate), halbiert bis Ende 2027 | M3, M4, M5 |
+| Outcome | | Anteil Freitextantworten bei Beruf und Studienfach | letzte vergleichbare Umfrage | sinkt | M3 |
+| Outcome | | Anteil neuer Umfragen, die bestehende Lookup-Tabellen nutzen | 0 | steigt nach der Ausweitung | M5 |
+| Impact | mehr Zeit und vergleichbare Daten für die Forschung | beschreiben: Rückmeldungen der Professuren im Review | – | – | M5 |
+
+- **Wer misst:** die fachliche Vertretung im Pilot, danach die Ressourcen-Verantwortlichen.
+- **Unbeabsichtigte Wirkung, die geprüft wird:** zu grobe Kategorien, durch die Information verloren geht. Deshalb wird die Qualität der Zuordnung an M3 stichprobenweise geprüft.
+- **Entscheid an M4:** Die Institutsleitung entscheidet über die Ausweitung anhand der Nachcodier-Zeit und der Stichprobe.
+:::
+
+## Typische Fehler
+
+- Nur den Output messen («Lösung eingeführt») und nicht fragen, ob sie etwas verändert.
+- Keinen Ausgangswert erheben; dann lässt sich keine Veränderung zeigen.
+- Zu viele Indikatoren wählen, die niemand auswertet.
+- Messen, ohne dass daraus ein Entscheid folgt.
+- Den Impact dem Vorhaben allein zuschreiben.
+- Mit dem Projektende aufhören zu messen.
 
 ## Prüfen und weiter
 
 <Milestones
 	id="indikatoren-lernen"
 	items={[
-		'Indikatoren für Fortschritt und Wirkung sind definiert',
-		'Rhythmus für Überprüfung und Lernen ist festgelegt',
-		'Prozess für Anpassungen ist vereinbart',
+		{
+			label: 'Wirkungskette und Indikatoren festgelegt',
+			details: ['Abgeschlossen, wenn jede Stufe beschrieben ist, mindestens ein Outcome-Indikator besteht und jeder Indikator Ausgangswert, Zielwert, Quelle und verantwortliche Rolle hat.'],
+		},
+		{
+			label: 'Prüfpunkte im Meilensteinplan',
+			details: ['Abgeschlossen, wenn jeder Indikator einem Meilenstein zugeordnet und der Ausgangswert vor dem Start erhoben ist.'],
+		},
+		{
+			label: 'Lernen vereinbart',
+			details: ['Abgeschlossen, wenn feststeht, wer an den Meilensteinen den Lern-Check durchführt, wer bei Abweichungen entscheidet und wer nach dem Projekt weitermisst.'],
+		},
 	]}
 />
+
+## Quellen
+
+- Krapf, J., & Geiger, C. (2026a). *Transformation, Innovation und Public Sector* [Folien, On-Campus-Session 1, 24.09.2026]. Grundlagen Transformation, MSc Digital Government, BFH.

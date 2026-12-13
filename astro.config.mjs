@@ -46,6 +46,7 @@ export default defineConfig({
 					items: [
 						'kapitel/indikatoren-lernen',
 						'kapitel/gestaltungsprinzipien-grenzen',
+						'kapitel/glossar',
 						'kapitel/quellen-ki-deklaration',
 					],
 				},
