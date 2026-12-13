@@ -19,10 +19,14 @@ export default defineConfig({
 				root: { label: 'Deutsch', lang: 'de' },
 			},
 			customCss: ['./src/styles/custom.css'],
+			// Page sections are shown in the left sidebar (SidebarWithToc) instead of a right-hand column.
+			tableOfContents: false,
+			components: { Sidebar: './src/components/SidebarWithToc.astro' },
 			sidebar: [
 				{ label: 'Einstieg', items: [{ label: 'Übersicht', link: '/' }] },
 				{
 					label: 'Teil 1 · Warum und wohin?',
+					collapsed: true,
 					items: [
 						'kapitel/transformationsnotwendigkeit',
 						'kapitel/anspruchsgruppen-stakeholder',
@@ -33,6 +37,7 @@ export default defineConfig({
 				},
 				{
 					label: 'Teil 2 · Wie?',
+					collapsed: true,
 					items: [
 						'kapitel/projektorganisation-vorgehen',
 						'kapitel/governance-rollen',
@@ -43,6 +48,7 @@ export default defineConfig({
 				},
 				{
 					label: 'Abschluss',
+					collapsed: true,
 					items: [
 						'kapitel/indikatoren-lernen',
 						'kapitel/gestaltungsprinzipien-grenzen',

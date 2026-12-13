@@ -1,1 +1,6 @@
 /* Project-wide style overrides for Starlight. Keep this small. */
+
+/* Wider content column: the right-hand table of contents is replaced by sections in the left sidebar. */
+:root {
+	--sl-content-width: 56rem;
+}

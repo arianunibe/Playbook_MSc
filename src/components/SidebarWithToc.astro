@@ -1,0 +1,126 @@
+---
+/**
+ * Sidebar override: Starlight's default sidebar plus the sections of the current page.
+ *
+ * The right-hand "Auf dieser Seite" column is switched off (tableOfContents: false in astro.config.mjs).
+ * Instead, the page's h2/h3 headings are listed under the current page in the left sidebar,
+ * collapsed by default. A small inline script moves the list below the current link.
+ */
+import Default from '@astrojs/starlight/components/Sidebar.astro';
+
+const headings = Astro.locals.starlightRoute.headings ?? [];
+
+type Section = { slug: string; text: string; children: { slug: string; text: string }[] };
+const sections: Section[] = [];
+for (const h of headings) {
+	if (h.depth === 2) sections.push({ slug: h.slug, text: h.text, children: [] });
+	else if (h.depth === 3 && sections.length > 0) sections.at(-1)!.children.push({ slug: h.slug, text: h.text });
+}
+---
+
+<Default />
+
+{
+	sections.length > 0 && (
+		<details class="page-toc" id="page-toc" hidden>
+			<summary>
+				<span>Abschnitte</span>
+				<svg aria-hidden="true" class="caret" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+					<path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z" />
+				</svg>
+			</summary>
+			<ul>
+				{sections.map((s) =>
+					s.children.length === 0 ? (
+						<li>
+							<a href={`#${s.slug}`}>{s.text}</a>
+						</li>
+					) : (
+						<li>
+							<details>
+								<summary>
+									<a href={`#${s.slug}`}>{s.text}</a>
+									<svg aria-hidden="true" class="caret" width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+										<path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z" />
+									</svg>
+								</summary>
+								<ul>
+									{s.children.map((c) => (
+										<li>
+											<a href={`#${c.slug}`}>{c.text}</a>
+										</li>
+									))}
+								</ul>
+							</details>
+						</li>
+					),
+				)}
+			</ul>
+		</details>
+	)
+}
+
+<script is:inline>
+	(() => {
+		const toc = document.getElementById('page-toc');
+		if (!toc) return;
+		const current = toc.parentElement?.querySelector('a[aria-current="page"]');
+		if (current && current.parentElement) current.parentElement.appendChild(toc);
+		toc.hidden = false;
+	})();
+</script>
+
+<style>
+	.page-toc {
+		margin: 0.25rem 0 0.25rem 0.75rem;
+		border-inline-start: 1px solid var(--sl-color-hairline-light);
+		padding-inline-start: 0.5rem;
+		font-size: var(--sl-text-sm);
+	}
+	.page-toc summary {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 0.25rem;
+		cursor: pointer;
+		list-style: none;
+		padding: 0.2em 0.25rem;
+		color: var(--sl-color-gray-2);
+	}
+	.page-toc summary::-webkit-details-marker,
+	.page-toc summary::marker {
+		display: none;
+	}
+	.page-toc .caret {
+		flex-shrink: 0;
+		transition: transform 0.2s ease-in-out;
+	}
+	.page-toc details[open] > summary > .caret,
+	.page-toc[open] > summary > .caret {
+		transform: rotate(90deg);
+	}
+	.page-toc ul {
+		list-style: none;
+		padding: 0;
+		margin: 0;
+	}
+	.page-toc ul ul {
+		margin-inline-start: 0.5rem;
+		border-inline-start: 1px solid var(--sl-color-hairline-light);
+		padding-inline-start: 0.5rem;
+	}
+	.page-toc a {
+		display: block;
+		padding: 0.2em 0.25rem;
+		color: var(--sl-color-gray-2);
+		text-decoration: none;
+		line-height: 1.4;
+	}
+	.page-toc summary > a {
+		padding: 0;
+	}
+	.page-toc a:hover,
+	.page-toc a:focus {
+		color: var(--sl-color-white);
+	}
+</style>
