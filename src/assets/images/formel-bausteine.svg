@@ -55,15 +55,15 @@
   <text x="40" y="454" font-size="20" font-weight="700" fill="#1a1a1a">Beispiel</text>
   <g font-size="18" fill="#1a1a1a">
     <rect x="36" y="472" width="728" height="40" rx="8" fill="#e3ecf7" stroke="#3b6fb6" stroke-width="2"/>
-    <text x="52" y="498">Für <tspan font-weight="700">Neueintretende</tspan></text>
+    <text x="52" y="498">Für <tspan font-weight="700">Hilfsassistenzen</tspan></text>
 
     <rect x="36" y="520" width="728" height="40" rx="8" fill="#ddf0ee" stroke="#2a9d8f" stroke-width="2"/>
-    <text x="52" y="546">ermöglicht die Transformation <tspan font-weight="700">einen schnellen und selbstständigen Einstieg</tspan>,</text>
+    <text x="52" y="546">ermöglicht die Transformation <tspan font-weight="700">weniger Handarbeit und Fehler beim Codieren</tspan>,</text>
 
     <rect x="36" y="568" width="728" height="40" rx="8" fill="#fbecd3" stroke="#e9a23b" stroke-width="2"/>
-    <text x="52" y="594">indem <tspan font-weight="700">Vorlagen und Ansprechpersonen an einem bekannten Ort auffindbar sind</tspan>,</text>
+    <text x="52" y="594">indem <tspan font-weight="700">Antworten über geteilte Synonymlisten zugeordnet werden</tspan>,</text>
 
     <rect x="36" y="616" width="728" height="40" rx="8" fill="#f6e0db" stroke="#c8553d" stroke-width="2"/>
-    <text x="52" y="642">unter Wahrung von <tspan font-weight="700">Datenschutz und Informationssicherheit</tspan>.</text>
+    <text x="52" y="642">unter Wahrung von <tspan font-weight="700">Datenschutz und qualitativer Belastbarkeit</tspan>.</text>
   </g>
 </svg>
