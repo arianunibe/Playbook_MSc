@@ -1,4 +1,5 @@
 ---
+import Download from './Download.astro';
 /**
  * Reading view of a decision point. Content lives in src/data/entscheidungen/*.json, so the reading view,
  * the play view and the printable roadmap all use the same source.
@@ -51,7 +52,7 @@ const pole = e.pole ?? [];
 ---
 
 <section class="decision-aid" id={`entscheidung-${e.id}`}>
-	<h3>{e.titel}</h3>
+	<h3>{e.titel}<Download file={`${e.id}-entscheidungshilfe`} /></h3>
 	{
 		e.typ === 'fragenfolge' && (
 			<table>

@@ -232,6 +232,46 @@ KAPITEL = [
 ]
 
 
+# One small workbook per tool, for the download button next to each tool heading on the website.
+# Key = file name in public/vorlagen/einzeln/, value = sheet names (as in KAPITEL) that belong to the tool.
+EINZELN = {
+    "01-problemsatz": ["Problemsatz"],
+    "01-strategiebezug": ["Strategiebezug"],
+    "01-trends-szenarien-exnovation": ["Trendradar", "Szenarien", "Exnovation"],
+    "01-rahmenblatt": ["Rahmenblatt"],
+    "01-spannungsfeld-check": ["Spannungsfeld-Check"],
+    "02-analyseraster": ["Stakeholder-Liste", "Analyseraster"],
+    "02-wissensrisiko": ["Wissensrisiko"],
+    "02-stakeholder-map": ["Stakeholder-Map"],
+    "02-nutzerbeduerfnisse": ["Nutzerbedürfnisse"],
+    "03-zielbild-canvas": ["Zielbild-Canvas"],
+    "03-rahmenbedingungen": ["Rahmenbedingungen"],
+    "03-messkaskade": ["Messkaskade"],
+    "03-zielbild-check": ["Zielbild-Check"],
+    "04-priorisierung": ["Priorisierung"],
+    "04-profil-und-werte": ["Profil und Werte"],
+    "04-werteversprechen": ["Werteversprechen", "Zielkonflikte"],
+    "04-wertdimensionen": ["Wertdimensionen"],
+    "05-anforderungsliste": ["Anforderungsliste"],
+    "07-gremien-und-rollen": ["Gremien", "AKV-Rollen", "Handlungsspielraum"],
+    "07-eskalationstreppe": ["Eskalationstreppe"],
+    "07-stakeholder-matrix": ["Stakeholder-Matrix"],
+    "07-betrieb-nach-dem-projekt": ["Betrieb nach dem Projekt"],
+    "08-zeitplan": ["Zeitplan"],
+    "08-meilensteine": ["Meilensteine"],
+    "08-meilenstein-check": ["Meilenstein-Check"],
+    "08-abhaengigkeiten": ["Abhängigkeiten"],
+    "08-risikoliste": ["Risikoliste"],
+    "09-impact-und-readiness": ["Impact und Readiness"],
+    "09-kommunikationsplan": ["Kommunikationsplan"],
+    "09-change-plan": ["Change-Plan", "Massnahmen"],
+    "10-fuehrungshandlungen": ["Führungshandlungen"],
+    "10-kulturzielbild": ["Kulturzielbild"],
+    "11-wirkungskette": ["Wirkungskette"],
+    "11-lern-check": ["Lern-Check"],
+}
+
+
 def add_validation(ws, options, col_idx, first_row, last_row):
     letter = get_column_letter(col_idx)
     dv = DataValidation(type="list", formula1='"' + ",".join(options) + '"', allow_blank=True)
@@ -421,6 +461,24 @@ def main():
             row += 1
         wb.save(OUT / f"kapitel-{nr}-{slug}.xlsx")
     alle.save(OUT / "playbook-vorlagen-alle.xlsx")
+    # single-tool workbooks
+    einzeln = OUT / "einzeln"
+    einzeln.mkdir(exist_ok=True)
+    specs = {}
+    for nr, slug, chapter_title, sheets in KAPITEL:
+        for name, spec in sheet_specs(chapter_title, sheets):
+            specs[name] = spec
+            if spec["type"] == "decision":
+                wb = Workbook()
+                fill(wb.active, spec)
+                wb.active.title = name[:31]
+                wb.save(einzeln / f"{spec['data']['id']}-entscheidungshilfe.xlsx")
+    for file, names in EINZELN.items():
+        wb = Workbook()
+        wb.remove(wb.active)
+        for name in names:
+            fill(wb.create_sheet(name[:31]), specs[name])
+        wb.save(einzeln / f"{file}.xlsx")
     print("ok", len(KAPITEL), "chapter workbooks +", row - 5, "sheets in playbook-vorlagen-alle.xlsx")
 
 

@@ -1,0 +1,52 @@
+---
+/**
+ * Small download button for an Excel template, placed next to a tool heading.
+ *
+ * Usage in an .mdx chapter:  ### Analyseraster <Download file="02-analyseraster" />
+ * The file lives in public/vorlagen/einzeln/<file>.xlsx (built by scripts/vorlagen.py).
+ */
+interface Props {
+	file: string;
+	label?: string;
+}
+
+const { file, label = 'Excel' } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const href = `${base}/vorlagen/einzeln/${file}.xlsx`;
+---
+
+<a class="download-btn not-content" href={href} download title="Vorlage als Excel-Datei herunterladen">
+	<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+		<path d="M12 3a1 1 0 0 1 1 1v9.59l3.3-3.3a1 1 0 1 1 1.4 1.42l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.42l3.3 3.3V4a1 1 0 0 1 1-1Zm-8 15a1 1 0 0 1 1 1v1h14v-1a1 1 0 1 1 2 0v2a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1Z" />
+	</svg>
+	{label}
+</a>
+
+<style>
+	.download-btn {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.3rem;
+		margin-inline-start: 0.6rem;
+		padding: 0.15rem 0.55rem;
+		border: 1px solid var(--sl-color-accent);
+		border-radius: 999px;
+		font-size: var(--sl-text-xs);
+		font-weight: 600;
+		line-height: 1.6;
+		color: var(--sl-color-accent);
+		text-decoration: none;
+		vertical-align: middle;
+		white-space: nowrap;
+	}
+	.download-btn:hover,
+	.download-btn:focus {
+		background: var(--sl-color-accent);
+		color: var(--sl-color-text-invert);
+	}
+	@media print {
+		.download-btn {
+			display: none;
+		}
+	}
+</style>
