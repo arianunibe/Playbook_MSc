@@ -56,7 +56,6 @@ export default defineConfig({
 						'kapitel/quellen-ki-deklaration',
 					],
 				},
-				{ label: 'Theorie', collapsed: true, items: [{ autogenerate: { directory: 'theorie' } }] },
 			],
 		}),
 	],
