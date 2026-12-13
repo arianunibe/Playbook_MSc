@@ -53,7 +53,7 @@
 			"agil": "Spielraum für Iterationen"
 		}
 	],
-	"lesart": "Zählen: Zeigen mindestens vier der sechs Kriterien zum selben Pol, gilt dieser. Sonst ist **hybrid** die Regel. Vorrang hat ein Kriterium: Sind die Fehlerfolgen hoch (Rechte, Rechtssicherheit, Geld), braucht es immer einen klassischen Rahmen mit Freigaben; agil gearbeitet wird dann höchstens innerhalb der Umsetzung.",
+	"lesart": "Die Kriterien sind eine Entscheidungsgrundlage, keine Rechenregel. Die Auftraggeber:in entscheidet, nachdem sie die Kriterien gewichtet hat. Zeigen sie in verschiedene Richtungen, liegt **hybrid** nahe: ein klassischer Rahmen mit Freigaben, agile Umsetzung dort, wo die Lösung in der Nutzung entsteht. Besonderes Gewicht haben in der Regel die Fehlerfolgen.",
 	"beispiel": {
 		"wahl": [
 			"hybrid"

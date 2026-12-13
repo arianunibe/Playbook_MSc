@@ -49,8 +49,6 @@
 
     <circle cx="180" cy="460" r="8" fill="#6c757d"/>
     <text x="196" y="466">Informatik</text>
-    <circle cx="180" cy="515" r="8" fill="#6c757d"/>
-    <text x="196" y="521">Befragte der Umfrage</text>
 
     <circle cx="700" cy="440" r="8" fill="#c8553d"/>
     <text x="684" y="446" text-anchor="end">Hilfsassistenzen</text>
