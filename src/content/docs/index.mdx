@@ -1,60 +1,86 @@
 ---
 title: Übersicht
-description: Schritt-für-Schritt-Leitfaden für Projekte der digitalen Transformation im Wissensmanagement.
+description: Schritt-für-Schritt-Leitfaden für Vorhaben der digitalen Transformation im Wissensmanagement öffentlicher Organisationen.
 template: splash
 hero:
   title: Playbook Digitale Transformation im Wissensmanagement
-  tagline: Ein wiederverwendbarer Leitfaden für Projekte der digitalen Transformation im Wissensmanagement – mit Schritt-für-Schritt-Anleitung, verlinkter Theorie und Meilensteinen pro Kapitel.
+  tagline: Ein Arbeitsinstrument für Vorhaben in öffentlichen Organisationen – mit Werkzeugen, Entscheidungshilfen, einem durchgängigen Anwendungsfall und Meilensteinen pro Kapitel.
   actions:
-    - text: Zum Kapitel Zielbild
-      link: kapitel/zielbild/
+    - text: Mit Kapitel 1 beginnen
+      link: kapitel/transformationsnotwendigkeit/
       icon: right-arrow
-    - text: Zum Kapitel Werteversprechen
-      link: kapitel/werteversprechen/
+    - text: Gestaltungsprinzipien
+      link: kapitel/gestaltungsprinzipien-grenzen/
       icon: right-arrow
       variant: secondary
 ---
 
 import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
 
-:::caution[Work in Progress]
-Dieses Playbook entsteht schrittweise im Kurs *Grundlagen Transformation* des MSc Digital Government (BFH). Die Kapitel werden laufend ergänzt; noch nicht ausgearbeitete Kapitel sind als Entwurf markiert.
+:::note[Stand: 13. Dezember 2026]
+Entstanden im Kurs *Grundlagen Transformation* des MSc Digital Government (BFH). Seiten, die noch überprüft werden, sind als Entwurf markiert.
 :::
 
-## Für die Bewertung
+## Für wen ist dieses Playbook?
 
-Für die Teilabgabe vom 18. Oktober 2026 wurden die Kapitel Zielbild und Werteversprechen ausgearbeitet; seither sind die Rückmeldungen vom Oktober 2026 sowie Grafiken eingearbeitet. Als Zwischenstand ist zudem das Kapitel Governance (heute «Governance und Stakeholder-Management») in einer ersten vollständigen Fassung verfügbar (Stand: November 2026):
+Für Personen, die in einer öffentlichen Organisation eine Veränderung im Wissensmanagement anstossen oder verantworten, zum Beispiel Projekt- oder Teamleitungen. Gemeint sind Verwaltungen ebenso wie Hochschulen und andere öffentlich finanzierte Organisationen. Das Playbook führt von der Frage, warum es eine Veränderung braucht, bis zur Frage, wie sie in der Organisation verankert wird.
 
-<CardGrid>
-	<LinkCard
-		title="3. Zielbild"
-		href="kapitel/zielbild/"
-		description="Ziel, Wirkung und Leitplanken der Transformation festlegen."
-	/>
-	<LinkCard
-		title="4. Werteversprechen und Public Value"
-		href="kapitel/werteversprechen/"
-		description="Klären, welchen Nutzen die Transformation für wen stiftet."
-	/>
-	<LinkCard
-		title="7. Governance und Stakeholder-Management"
-		href="kapitel/governance-rollen/"
-		description="Gremien, Rollen mit AKV und Eskalationswege des Vorhabens gestalten."
-	/>
-</CardGrid>
-
-## Aufbau des Playbooks
-
-Das Playbook richtet sich an Personen, die in einer öffentlichen Organisation eine Veränderung im Wissensmanagement verantworten, zum Beispiel Team- oder Projektleitungen. Die Kapitel bauen aufeinander auf: Jedes erzeugt ein Ergebnis, das spätere Kapitel weiterverwenden – etwa die Stakeholder-Map oder das Zielbild. In der Praxis verläuft eine Transformation selten linear; es ist vorgesehen, zu früheren Kapiteln zurückzukehren, etwa vom Werteversprechen zurück zum Zielbild. Ein durchgängiges Beispiel – die Neuorganisation der Ablage einer Abteilung – begleitet die Kapitel. Die Beispiele stammen aus dem Umfeld einer öffentlichen Hochschule; vieles gilt genauso in einer Verwaltung, einzelne Rahmenbedingungen unterscheiden sich aber je nach Organisation und Trägerschaft.
+## So ist jedes Kapitel aufgebaut
 
 <CardGrid>
-	<Card title="Schritt für Schritt" icon="list-format">
-		Jedes Kapitel führt durch eine Phase des Transformationsprojekts.
+	<Card title="Leitfrage und Ergebnis" icon="information">
+		Oben steht, welche Frage das Kapitel beantwortet, was am Ende vorliegt, wer mitarbeitet und auf welchen Kapiteln es aufbaut.
 	</Card>
-	<Card title="Theorie verlinkt" icon="open-book">
-		Kurze Theorieseiten erklären die Konzepte hinter den Schritten.
+	<Card title="Kurz erklärt" icon="open-book">
+		Das Nötigste an Theorie, mit den Besonderheiten des öffentlichen Sektors.
 	</Card>
-	<Card title="Meilensteine" icon="approve-check">
-		Pro Kapitel abhakbare Meilensteine – der Fortschritt wird lokal im Browser gespeichert.
+	<Card title="So gehst du vor" icon="list-format">
+		Die Arbeitsschritte, dazu Werkzeuge, Vorlagen und Entscheidungshilfen.
+	</Card>
+	<Card title="Beispiel, Fehler, Meilensteine" icon="approve-check">
+		Ein Beispiel aus dem Anwendungsfall, typische Fehler und abhakbare Meilensteine; der Fortschritt wird lokal im Browser gespeichert.
 	</Card>
 </CardGrid>
+
+## Aufbau
+
+Die Kapitel bauen aufeinander auf: Jedes erzeugt ein Ergebnis, das spätere Kapitel weiterverwenden. In der Praxis verläuft eine Transformation selten linear; zu früheren Kapiteln zurückzukehren ist vorgesehen.
+
+**Teil 1 · Warum und wohin?**
+
+| Kapitel | Worum es geht |
+|---|---|
+| [1. Transformationsnotwendigkeit und Kontext](kapitel/transformationsnotwendigkeit/) | Begründen, warum es eine Transformation braucht, und den Rahmen klären. |
+| [2. Anspruchsgruppen und Bedürfnisse](kapitel/anspruchsgruppen-stakeholder/) | Stakeholder identifizieren, nach Einfluss und Interesse einordnen und ihre Bedürfnisse erheben. |
+| [3. Zielbild](kapitel/zielbild/) | Den angestrebten Zustand mit Wirkung, Qualitätsmerkmalen und Leitplanken festlegen. |
+| [4. Werteversprechen und Public Value](kapitel/werteversprechen/) | Klären, weshalb sich die Transformation für die einzelnen Anspruchsgruppen lohnt und welchen Preis sie bezahlen. |
+| [5. Anforderungen](kapitel/anforderungen/) | Aus Bedürfnissen, öffentlichen Werten und formalen Vorgaben prüfbare Anforderungen ableiten und priorisieren. |
+
+**Teil 2 · Wie?**
+
+| Kapitel | Worum es geht |
+|---|---|
+| [6. Vorhaben einordnen und Vorgehen wählen](kapitel/projektorganisation-vorgehen/) | Projekt, Programm oder Portfolio-Entscheid; klassisch, agil oder hybrid. |
+| [7. Governance und Stakeholder-Management](kapitel/governance-rollen/) | Gremien, Rollen mit AKV, Eskalationsweg und Beteiligung der Stakeholder. |
+| [8. Phasen und Meilensteine](kapitel/phasen-meilensteinplanung/) | Den Weg in Phasen gliedern, Meilensteine als Entscheidungspunkte setzen, Abhängigkeiten sichtbar machen. |
+| [9. Change Management](kapitel/change-management/) | Impact und Readiness einschätzen, einen Change-Ansatz wählen und die Massnahmen mit den Meilensteinen verzahnen. |
+| [10. Leadership und Kultur](kapitel/leadership-kultur/) | Konkrete Führungshandlungen festlegen und die gewünschte Kultur mit Entwicklungswegen beschreiben. |
+
+**Abschluss:** [Wirkung messen](kapitel/indikatoren-lernen/) · [Gestaltungsprinzipien und Grenzen](kapitel/gestaltungsprinzipien-grenzen/) · [Glossar](kapitel/glossar/) · [Quellen und KI-Deklaration](kapitel/quellen-ki-deklaration/)
+
+## Entscheidungshilfen
+
+An vier Stellen muss eine Grundsatzfrage entschieden werden, bevor es weitergeht. Dafür gibt es Entscheidungshilfen mit Leitfragen oder Kriterien:
+
+<CardGrid>
+	<LinkCard title="E1 · Wie tief geht die Veränderung?" href="kapitel/transformationsnotwendigkeit/" description="Fortführen, optimieren oder transformieren (Kapitel 1)" />
+	<LinkCard title="E2 · Wie wird das Vorhaben geführt?" href="kapitel/projektorganisation-vorgehen/" description="Linienaufgabe, Projekt, Programm oder Portfolio-Entscheid (Kapitel 6)" />
+	<LinkCard title="E3 · Nach welchem Vorgehen?" href="kapitel/projektorganisation-vorgehen/" description="Klassisch, agil oder hybrid (Kapitel 6)" />
+	<LinkCard title="E6 · Welcher Change-Ansatz?" href="kapitel/change-management/" description="Geplant, iterativ oder kombiniert (Kapitel 9)" />
+</CardGrid>
+
+## Der Anwendungsfall
+
+An einem Institut einer Schweizer Universität mit vier Professuren und rund 50 Mitarbeitenden liegen Tools, Code und Lookup-Tabellen für Umfragen lokal bei einzelnen Personen. Das Wissen hängt an Personen, und gleiche Arbeiten werden für jede Umfrage neu erledigt. Ein Beispiel ist das Nachcodieren von Freitextantworten zu Beruf oder Studienfach. Das Vorhaben will diese Ressourcen an einem gemeinsamen Ort wiederverwendbar machen, beginnend mit einem Pilot in einer grossen nationalen Umfrage.
+
+Der Fall ist real und steht am Anfang. Er begleitet die Kapitel als Beispiel und zeigt, wie die Werkzeuge angewendet werden; was noch nicht belegt ist, ist als Annahme gekennzeichnet. Das Playbook selbst bleibt allgemein und ist für andere Vorhaben gedacht, etwa ein Portal für offene Verwaltungsdaten.
