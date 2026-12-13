@@ -7,6 +7,8 @@ sidebar:
 
 import Milestones from '../../../components/Milestones.astro';
 import ChapterHead from '../../../components/ChapterHead.astro';
+import Figure from '../../../components/Figure.astro';
+import organigramm from '../../../assets/images/organigramm.svg';
 
 <ChapterHead
 	leitfrage="Wer entscheidet, wer arbeitet mit, und wie werden die Stakeholder beteiligt?"
@@ -36,14 +38,25 @@ Mehrfache Genehmigungen durch Vorgesetzte und Gremien verteilen Verantwortung, b
 
 ## So gehst du vor
 
-1. **Gremien festlegen:** Auftraggeber:in (genau eine Person, nicht zugleich Projektleitung), Lenkungsausschuss und Projektteam. Bei kleinen Vorhaben übernimmt die Auftraggeberin die Aufgaben des Lenkungsausschusses allein, mit einem festen, protokollierten Steuerungstermin; sonst besteht der Lenkungsausschuss aus vier bis sechs Personen. Festhalten, ob der Lenkungsausschuss entscheidet oder nur empfiehlt. Stakeholder ohne Sitz im Lenkungsausschuss können in einem informellen Sounding Board ihr Wissen einbringen.
+1. **Gremien festlegen:** Auftraggeber:in (genau eine Person, nicht zugleich Projektleitung), Lenkungsausschuss und Projektteam. Bei kleinen Vorhaben übernimmt die Auftraggeberin die Aufgaben des Lenkungsausschusses allein, mit einem festen, protokollierten Steuerungstermin; sonst besteht der Lenkungsausschuss aus vier bis sechs Personen. Festhalten, ob der Lenkungsausschuss entscheidet oder nur empfiehlt. Stakeholder ohne Sitz im Lenkungsausschuss können in einem informellen Sounding Board ihr Wissen einbringen. Ändert das Vorhaben Arbeitsabläufe, die Personalvertretung früh einbeziehen; je nach Ebene hat sie Mitwirkungsrechte.
 2. **Rollen mit AKV beschreiben:** mindestens die drei Pflichtrollen Auftraggeber:in, Projektleitung und fachliche Vertretung; Doppelrollen ausschliessen.
 3. **Handlungsspielraum schriftlich festhalten:** Was darf das Projektteam ohne Rückfrage entscheiden? Was bleibt zwingend bei der Linie (z. B. Personalrecht, Unterschriften)?
 4. **Eskalationsweg festlegen:** Projektteam → Projektleitung → Auftraggeber:in → Leitung der Organisation, mit Auslösern und vereinbarten Fristen.
 5. **Stakeholder-Matrix erstellen:** Für jeden Stakeholder aus der Map Beteiligungsform, Massnahme und verantwortliche Rolle festlegen. Wann die Massnahmen stattfinden, legt der Change-Plan in [Kapitel 9](../change-management/) fest.
-6. **An jedem Meilenstein überprüfen:** Haben sich Einfluss oder Interesse eines Stakeholders verändert? Sind neue Stakeholder dazugekommen?
+6. **Betrieb nach dem Projekt festlegen:** Wer pflegt die Inhalte, wer prüft sie wie oft, wann wird gelöscht oder archiviert, und wer entscheidet über die Struktur? Diese Daueraufgaben gehen vor Projektende an Rollen in der Linie über.
+7. **An jedem Meilenstein überprüfen:** Haben sich Einfluss oder Interesse eines Stakeholders verändert? Sind neue Stakeholder dazugekommen?
 
 ## Werkzeug / Entscheidungshilfe
+
+### Projekt-Organigramm
+
+Die Grafik zeigt die Gremien und Rollen als Vorlage; grau steht die Besetzung im Fallbeispiel. Gestrichelt sind die Linie, die Arbeitszeit freigibt, und die beratenden Stellen.
+
+<Figure
+	src={organigramm}
+	alt="Organigramm von oben nach unten: Leitung der Organisation (Fall: Institutsleitung), Auftraggeber:in und Lenkungsausschuss (Fall: Pilot-Professur, ab Ausweitung Institutsleitung; kein Lenkungsausschuss, fester Steuerungstermin), darunter Projektleitung (Fall: Doktorandin der Pilot-Professur) und fachliche Vertretung (Fall: wissenschaftlicher Mitarbeiter), darunter das Projektteam (Fall: Hilfsassistenzen der Pilot-Professur). Gestrichelt verbunden: links die Linie, die Arbeitszeit freigibt (Fall: Professuren), rechts beratend Datenschutz, Informatik, Personalvertretung und Sounding Board. Ganz unten: nach dem Projekt Betrieb in der Linie (Fall: Ressourcen-Verantwortliche je Professur)."
+	caption="Projekt-Organigramm als Vorlage, mit der Besetzung im Fallbeispiel"
+/>
 
 ### AKV-Tabelle der Pflichtrollen
 
@@ -80,6 +93,18 @@ Stark Betroffene mit wenig Einfluss dürfen nicht übergangen werden. Wer die Ha
 
 **Schritt 2 – Matrix ausfüllen:** eine Zeile pro Stakeholder mit den Spalten Stakeholder · Feld · Beteiligungsform · Massnahme · verantwortliche Rolle. Ein ausgefülltes Beispiel folgt unten.
 
+### Betrieb nach dem Projekt (eigene Zusammenstellung)
+
+Im Wissensmanagement entscheidet der Betrieb darüber, ob das Ergebnis nach dem Projekt lebt oder veraltet. Vor Projektende wird jede Daueraufgabe einer Rolle in der Linie übergeben.
+
+| Daueraufgabe | Leitfrage | Rolle in der Linie | Rhythmus |
+|---|---|---|---|
+| Inhalte pflegen | Wer ergänzt und korrigiert? | … | laufend |
+| Inhalte prüfen | Sind sie noch aktuell und korrekt? | … | z. B. jährlich |
+| Löschen oder archivieren | Was ist veraltet? Was ist geschäftsrelevant und muss nach Aufbewahrungsfristen abgelegt oder dem Archiv angeboten werden (Aktenführung, in vielen Verwaltungen über GEVER)? | … | … |
+| Struktur weiterentwickeln | Wer entscheidet über Kategorien, Ablageorte und Regeln? | … | bei Bedarf |
+| Einführen | Wer zeigt Neueintretenden, wo was liegt? | … | bei Eintritt |
+
 ## Beispiel aus dem Anwendungsfall
 
 :::note[Beispiel: Wiederverwendbare Umfrage-Ressourcen]
@@ -97,6 +122,17 @@ Stark Betroffene mit wenig Einfluss dürfen nicht übergangen werden. Wer die Ha
 | Datenschutz | zufriedenstellen | konsultieren | Datenschutz-Check des Konzepts | Projektleitung |
 | Informatik | beobachten | bei Bedarf informieren | Einordnung an Meilensteinen prüfen | Projektleitung |
 | Neueintretende | informieren | informieren | Kurzanleitung und gemeinsamer Ort | fachliche Vertretung |
+| Befragte der Umfrage | beobachten | informieren | Eingabehilfe verständlich halten; Datenschutzhinweis der Umfrage | fachliche Vertretung |
+**Betrieb nach dem Projekt (Vorschlag)**
+
+| Daueraufgabe | Rolle in der Linie | Rhythmus |
+|---|---|---|
+| Ressourcen pflegen, neue Codierungen einarbeiten | Ressourcen-Verantwortliche je Professur | laufend |
+| Ressourcen prüfen | Ressourcen-Verantwortliche gemeinsam | vor jeder grösseren Umfrage |
+| Veraltetes kennzeichnen | Ressourcen-Verantwortliche | bei jeder neuen Version; alte Versionen bleiben erhalten, damit frühere Auswertungen nachvollziehbar sind |
+| Struktur weiterentwickeln | Treffen der Ressourcen-Verantwortlichen (Community of Practice) | halbjährlich |
+| Neueintretende einführen | Vorgesetzte, mit Kurzanleitung | bei Eintritt |
+
 :::
 
 ## Typische Fehler
@@ -128,6 +164,10 @@ Stark Betroffene mit wenig Einfluss dürfen nicht übergangen werden. Wer die Ha
 		{
 			label: 'Stakeholder-Matrix erstellt',
 			details: ['Abgeschlossen, wenn für jeden Stakeholder Beteiligungsform, Massnahme und verantwortliche Rolle feststehen.'],
+		},
+		{
+			label: 'Betrieb nach dem Projekt geklärt',
+			details: ['Abgeschlossen, wenn jede Daueraufgabe (pflegen, prüfen, löschen oder archivieren, Struktur, Einführen) einer Rolle in der Linie zugeordnet ist und einen Rhythmus hat.'],
 		},
 	]}
 />
