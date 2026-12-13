@@ -50,9 +50,10 @@ Im öffentlichen Sektor zählen zwei Lehren besonders. Erstens das **Kritischste
 | Arbeitsergebnisse | … | … | … | … |
 | Externe Termine und Abhängigkeiten | … | … | … | … |
 | Change und Beteiligung (aus Kapitel 9) | … | … | … | … |
+| Ressourcen und Budget | … | … | … | … |
 | Meilensteine | | M1 | | … |
 
-Externe Termine sind Fixpunkte, die das Vorhaben nicht selbst steuert, etwa Budgetzyklen, Sitzungen anderer Gremien oder Stellungnahmen. Ein ausgefüllter Zeitplan folgt im Beispiel unten.
+Externe Termine sind Fixpunkte, die das Vorhaben nicht selbst steuert, etwa Budgetzyklen, Sitzungen anderer Gremien, Stellungnahmen oder eine Beschaffung, die oft Monate dauert. In der Zeile «Ressourcen und Budget» steht, wann welche Arbeitszeit und welche Mittel gebraucht werden und bis wann sie beantragt sein müssen; in der Verwaltung bestimmt der Budgetprozess oft den frühesten Start. Ein ausgefüllter Zeitplan folgt im Beispiel unten.
 
 ### Meilenstein-Tabelle (Vorlage)
 
@@ -62,7 +63,7 @@ Externe Termine sind Fixpunkte, die das Vorhaben nicht selbst steuert, etwa Budg
 | M2 … | … | … | … |
 | Mn Projektabschluss | Übergabe an die Linie, Erfahrungen | Betrieb und Verantwortung nach dem Projekt geregelt | Auftraggeber:in |
 
-Die Meilensteine tragen in Zeitplan und Tabelle dieselben Nummern.
+Die Meilensteine tragen in Zeitplan und Tabelle dieselben Nummern. Der **Projektauftrag** (M1) bündelt die Ergebnisse der Initialisierung: Zielbild, Anforderungen, Vorgehen, Rollen mit Handlungsspielraum, Eskalationsweg und Grobplan. Die Projektleitung entwirft ihn, die Auftraggeber:in gibt ihn frei.
 
 ### Meilenstein-Check
 
@@ -91,6 +92,14 @@ Abhängigkeiten finden – Leitfragen pro Art:
 
 **Lesart:** Externe Abhängigkeiten kommen in die Zeile «Externe Termine und Abhängigkeiten» des Zeitplans. Kritisch ist eine Abhängigkeit, wenn ihr Fehlen das Ende verschiebt (kritischer Pfad) oder das Zielbild gefährdet. Kritische Abhängigkeiten werden im Zeitplan markiert, erhalten früh eine Massnahme und werden wenn nötig zum Entscheidungskriterium am nächsten Meilenstein.
 
+### Risikoliste (eigene Zusammenstellung)
+
+Abhängigkeiten zeigen, was zuerst fertig sein muss. Risiken sind Ereignisse, die eintreten können, aber nicht müssen. Die Liste wird an jedem Meilenstein-Check nachgeführt; auch Widerstand, der trotz Massnahmen bleibt (Kapitel 4 und 9), gehört hierher.
+
+| Risiko | Wahrscheinlichkeit | Auswirkung | Massnahme | Verantwortlich |
+|---|---|---|---|---|
+| … | tief · mittel · hoch | tief · mittel · hoch | vermeiden, vermindern, überwälzen oder bewusst tragen | Rolle |
+
 ## Beispiel aus dem Anwendungsfall
 
 :::note[Beispiel: Wiederverwendbare Umfrage-Ressourcen]
@@ -110,6 +119,15 @@ Abhängigkeiten finden – Leitfragen pro Art:
 | Konzept (M2) braucht die Stellungnahme des Datenschutzes | rechtlich-organisatorisch | extern | das Konzept kann nicht freigegeben werden | Datenschutz früh im Konzept anfragen | nein |
 | Go/No-Go (M4) braucht die Nachcodier-Zeit der letzten Umfrage als Ausgangswert | fachlich | Vorhaben | das Kriterium «30 % weniger» ist nicht prüfbar | Ausgangswert in der Initialisierung erheben | ja |
 | Ausweitung braucht Pflegezeit der Ressourcen-Verantwortlichen | personell | extern (Professuren) | die geteilten Ressourcen veralten, das Projekt verliert seinen Sinn | Pflegezeit im Pensum vor M4 vereinbaren | ja |
+**Risikoliste (Auszug, Annahmen)**
+
+| Risiko | Wahrscheinlichkeit | Auswirkung | Massnahme | Verantwortlich |
+|---|---|---|---|---|
+| Die Pflegezeit wird nach dem Pilot nicht freigegeben | mittel | hoch: Die Ressourcen veralten | Pilotzahlen vor M4 zeigen; Pflegezeit als Bedingung des Go-Entscheids | Projektleitung |
+| Wichtige Personen verlassen das Institut während des Pilots | mittel | mittel | Wissensrisiko-Raster (Kapitel 2); Logik und Code früh dokumentieren | fachliche Vertretung |
+| Zu grobe Kategorien senken die Datenqualität | tief | hoch | anerkannte Klassifikationen; Qualitätsstichprobe an M3 | fachliche Vertretung |
+| Professuren nutzen das Angebot nicht | mittel | mittel | Demo je Professur; Angebot statt Vorschrift; Culture Check | fachliche Vertretung |
+
 :::
 
 <Figure
@@ -142,7 +160,7 @@ Abhängigkeiten finden – Leitfragen pro Art:
 		},
 		{
 			label: 'Abhängigkeiten erfasst',
-			details: ['Abgeschlossen, wenn die Abhängigkeitsliste vorliegt, die kritischen Abhängigkeiten im Zeitplan markiert sind und eine Massnahme haben.'],
+			details: ['Abgeschlossen, wenn die Abhängigkeitsliste vorliegt, die kritischen Abhängigkeiten im Zeitplan markiert sind und eine Massnahme haben und die Risikoliste angelegt ist.'],
 		},
 	]}
 />
