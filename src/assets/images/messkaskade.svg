@@ -16,20 +16,20 @@
   <circle cx="48" cy="50" r="14" fill="#3b6fb6"/>
   <text x="48" y="56" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
   <text x="72" y="57" font-size="20" font-weight="700" fill="#1a1a1a">Qualitätsmerkmal</text>
-  <text x="72" y="92" font-size="18" fill="#1a1a1a">«Neueintretende arbeiten sich schneller ein»</text>
+  <text x="72" y="92" font-size="18" fill="#1a1a1a">«Weniger Handarbeit beim Codieren»</text>
 
   <rect x="20" y="156" width="550" height="100" rx="8" fill="#ddf0ee" stroke="#2a9d8f" stroke-width="2"/>
   <circle cx="48" cy="186" r="14" fill="#2a9d8f"/>
   <text x="48" y="192" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
   <text x="72" y="193" font-size="20" font-weight="700" fill="#1a1a1a">Überprüfbare Anforderung</text>
-  <text x="72" y="228" font-size="18" fill="#1a1a1a">«Weniger Nachfragen zu Speicherorten»</text>
+  <text x="72" y="228" font-size="18" fill="#1a1a1a">«Nachcodier-Zeit mindestens 30 % tiefer»</text>
 
   <rect x="20" y="292" width="550" height="126" rx="8" fill="#fbecd3" stroke="#e9a23b" stroke-width="2"/>
   <circle cx="48" cy="322" r="14" fill="#c27c12"/>
   <text x="48" y="328" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
   <text x="72" y="329" font-size="20" font-weight="700" fill="#1a1a1a">Indikator</text>
-  <text x="72" y="364" font-size="18" fill="#1a1a1a">«Anzahl Nachfragemails zu Speicherorten pro Monat,</text>
-  <text x="72" y="392" font-size="18" fill="#1a1a1a">Abnahme innerhalb von drei Monaten nach Einführung»</text>
+  <text x="72" y="364" font-size="18" fill="#1a1a1a">«Stunden Nachcodierung pro Umfrage, verglichen</text>
+  <text x="72" y="392" font-size="18" fill="#1a1a1a">mit der letzten vergleichbaren Umfrage»</text>
 
   <!-- Prüfhilfe SMART -->
   <rect x="595" y="20" width="185" height="398" rx="8" fill="#eceef0" stroke="#6c757d" stroke-width="2"/>
@@ -53,17 +53,17 @@
 
   <g font-size="18" fill="#1a1a1a" text-anchor="middle">
     <rect x="30" y="506" width="170" height="68" rx="8" fill="#eceef0" stroke="#6c757d" stroke-width="2"/>
-    <text x="115" y="534">Ist-Zustand</text>
-    <text x="115" y="560">(Ausgangswert)</text>
+    <text x="115" y="534">Ausgangswert</text>
+    <text x="115" y="560">(letzte Umfrage)</text>
 
     <rect x="220" y="506" width="170" height="68" rx="8" fill="#eceef0" stroke="#6c757d" stroke-width="2"/>
-    <text x="305" y="547">Einführung</text>
+    <text x="305" y="534">Pilot</text><text x="305" y="560">(neue Umfrage)</text>
 
     <rect x="410" y="506" width="170" height="68" rx="8" fill="#fbecd3" stroke="#e9a23b" stroke-width="2"/>
-    <text x="495" y="534">Messung nach</text>
-    <text x="495" y="560">3 Monaten</text>
+    <text x="495" y="534">Messung am</text>
+    <text x="495" y="560">Go/No-Go (M4)</text>
 
     <rect x="600" y="506" width="170" height="68" rx="8" fill="#eceef0" stroke="#6c757d" stroke-width="2"/>
-    <text x="685" y="547">Review-Termin</text>
+    <text x="685" y="547">Review (M5)</text>
   </g>
 </svg>

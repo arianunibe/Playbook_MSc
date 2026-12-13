@@ -6,23 +6,66 @@ sidebar:
 ---
 
 import Milestones from '../../../components/Milestones.astro';
+import ChapterHead from '../../../components/ChapterHead.astro';
 import Figure from '../../../components/Figure.astro';
 import zielbildCanvas from '../../../assets/images/zielbild-canvas.svg';
 import messkaskade from '../../../assets/images/messkaskade.svg';
 import ablaufZielbild from '../../../assets/images/ablauf-zielbild.svg';
 
-## Ziel der Phase
+:::caution[Entwurf]
+Dieses Kapitel wurde in den neuen Aufbau überführt und wird noch überprüft.
+:::
+
+<ChapterHead
+	leitfrage="Wohin wollen wir, und woran erkennen wir, dass wir angekommen sind?"
+	ergebnis="Zielbild in höchstens drei Sätzen mit Zeitpunkt, Anspruchsgruppen, Wirkung und harten Rahmenbedingungen, eine bewusste Nicht-Zielsetzung sowie Qualitätsmerkmale mit überprüfbaren Anforderungen und Indikatoren."
+	format="Workshop des Kernteams mit der Auftraggeber:in; die Problembeschreibung aus Kapitel 1 und die Stakeholder-Analyse aus Kapitel 2 liegen vor."
+	bautAuf={[
+		{ label: '1. Transformationsnotwendigkeit und Kontext', href: '../transformationsnotwendigkeit/' },
+		{ label: '2. Anspruchsgruppen und Bedürfnisse', href: '../anspruchsgruppen-stakeholder/' },
+	]}
+	liefertAn={[
+		{ label: '4. Werteversprechen und Public Value', href: '../werteversprechen/' },
+		{ label: '5. Anforderungen', href: '../anforderungen/' },
+	]}
+/>
+
+## Kurz erklärt
 
 Bevor wir eine Transformation einleiten, ist es wichtig, sich deren Ziel bewusst zu werden. Die Neuorganisation von Wissensmanagement hat keinen inhärenten Wert: Ihr Wert entsteht erst dort, wo Menschen Wissen leichter finden, wiederverwenden und teilen. Mit der Formulierung eines Zielbildes wollen wir späteren Nutzer:innen nachvollziehbar den Rahmen des Prozesses vermitteln und gleichzeitig klare Leitplanken festlegen.
 
-Wenn das Zielbild formuliert ist, müssen folgende Punkte geklärt sein:
+**Was ist ein Zielbild?** Ein Zielbild beschreibt den angestrebten Zustand nach der Transformation. Es ist so konkret, dass es Orientierung für Entscheidungen gibt, ohne einen Lösungsweg vorzugeben. Es nennt den angestrebten Zustand, die beabsichtigte Wirkung, die Veränderungen für die Anspruchsgruppen, zentrale Werte und Qualitätsmerkmale sowie Grenzen und nicht verhandelbare Anforderungen (Krapf & Geiger, 2026b, Folie 14). Kotter (2012) beschreibt eine Vision als ein Bild der Zukunft, das zugleich erklärt, weshalb es sich lohnt, diese Zukunft anzustreben. Das Zielbild übernimmt diesen Gedanken, ist aber enger gefasst: Es bezieht sich auf einen klar abgegrenzten Bereich, nennt einen Zeithorizont und lässt sich überprüfen.
 
-- Weshalb ist Transformation nötig?
-- Wie sieht der angestrebte Zustand aus?
-- Wie wirkt die Transformation?
-- Was verändert die Transformation bei betroffenen Gruppen?
-- Wie können wir die Qualität und den Fortschritt der Transformation messen?
-- Was ist der fixe Rahmen, in welchem die Transformation stattfindet?
+Im Wissensmanagement entspricht das Zielbild den Wissenszielen nach [Probst, Raub und Romhardt (2012)](https://doi.org/10.1007/978-3-8349-4563-1). Wissensziele geben den Aktivitäten des Wissensmanagements eine Richtung und bilden den Massstab, an dem sich deren Erfolg später bewerten lässt.
+
+| Begriff | Leitfrage | Beispiel aus dem Anwendungsfall |
+|---|---|---|
+| Vision | Wofür stehen wir langfristig? | «Wissen bleibt am Institut, auch wenn Personen gehen.» |
+| Zielbild | Welcher Zustand soll bis wann für wen erreicht sein? | siehe Beispiel unten |
+| Indikator | Woran messen wir den Fortschritt? | Stunden Nachcodierung pro Umfrage |
+| Lösung | Wie erreichen wir den Zustand? | Autocomplete mit geteilter Synonymliste |
+
+Das Zielbild steht zwischen Vision und Lösung. Ist es zu allgemein, gibt es keine Orientierung. Nennt es bereits eine Lösung, schränkt es die Gestaltung unnötig ein.
+
+**Zielbild oder Lösungsvorgabe?** «Wir führen bis 2030 eine vollständig KI-basierte Plattform für alle Baubewilligungen ein» ist kein Zielbild: Die Technologie ist vorgegeben, Nutzen und öffentliche Wirkung bleiben unklar, Anspruchsgruppen und rechtliche Anforderungen fehlen (Krapf & Geiger, 2026b, Folien 16–17).
+
+**Was im öffentlichen Sektor anders ist.** Ein Zielbild muss nicht nur wünschenswert sein. Es muss auch legitim und machbar sein: einen öffentlichen Wert stiften, politisch und organisatorisch gestützt werden und von der Organisation umgesetzt werden können (Krapf & Geiger, 2026a, Folie 32). Harte Rahmenbedingungen wie Datenschutz oder Archivierungspflichten gehören deshalb ins Zielbild.
+
+**Bewusste Unschärfe.** Berührt das Vorhaben Spannungsfelder aus Kapitel 1, kann es sinnvoll sein, das Zielbild an dieser Stelle bewusst etwas offen zu formulieren, damit verschiedene Anspruchsgruppen es mittragen können – strategische Ambiguität (Eisenberg, 1984). Unschärfe ist nützlich, solange festgehalten ist, wo sie gewollt ist und bis wann sie aufgelöst wird. Nicht offen bleiben dürfen die harten Rahmenbedingungen.
+
+## So gehst du vor
+
+Die folgenden Bausteine werden der Reihe nach bearbeitet. Das Zielbild-Canvas unter «Werkzeug» führt durch alle Bausteine.
+
+1. **Ist-Zustand beschreiben.** Dieser Punkt beschreibt das bestehende Problem und baut auf dem Kapitel [«Transformationsnotwendigkeit und Kontext»](../transformationsnotwendigkeit/) auf. Im Kontext des Wissensmanagements betrifft das oft die Aspekte von Struktur (Wo wird Information abgelegt?), Zuständigkeiten (Wer kann Information einsehen und bearbeiten?), Wartung (Wer unterhält die Informationen?) und Standards (Wie wird Information abgelegt?). Dies ist die Referenzsituation, an der sich später der Erfolg messen lässt.
+2. **Soll-Zustand beschreiben.** Hier geht es nicht darum, eine Lösung auszuarbeiten, sondern zu beschreiben, wie der Umgang mit Wissen nach der Transformation aussehen soll.
+3. **Wirkung beschreiben.** Die Wirkung beschreibt, was der veränderte Zustand wem bringt, zum Beispiel einen Qualitätsgewinn aufgrund wiederverwendbarer Ressourcen. Einmal aufwändig erstellte Ressourcen vervielfachen ihren Wert durch erleichterte Mehrfachnutzung.
+4. **Veränderung bei betroffenen Gruppen beschreiben.** Dieser Aspekt erläutert, wie die Wirkung sich bei Anspruchsgruppen konkret manifestiert, zum Beispiel als verkürzte Einarbeitung von Neueintretenden. Die Gruppen kommen aus der Stakeholder-Analyse in [Kapitel 2](../anspruchsgruppen-stakeholder/).
+5. **Qualitätsmerkmale festlegen.** Basierend auf dem Ist-Zustand müssen hier konkret messbare Grössen definiert werden. Dazu gehört ein fixer Zeithorizont, der auch in der Kommunikation essenziell ist. Von der Aussage zur Messung führen drei Stufen: Ein **Qualitätsmerkmal** beschreibt, was am Soll-Zustand gut sein soll. Daraus leiten wir eine **überprüfbare Anforderung** ab, die sich durch Test, Daten oder dokumentierte Prüfung beurteilen lässt (Krapf & Geiger, 2026b, Folie 18). Der **Indikator** legt schliesslich fest, womit und bis wann gemessen wird. Als Prüfhilfe eignen sich die SMART-Kriterien (Doran, 1981): Ein Qualitätsmerkmal ist spezifisch, messbar, einer verantwortlichen Person zugeordnet, realistisch und terminiert. Die vollständige Liste der Anforderungen entsteht in [Kapitel 5](../anforderungen/).
+6. **Rahmenbedingungen festhalten.** Rahmenbedingungen sind die Bedingungen, unter denen die Transformation stattfindet und die das Projekt selbst nicht oder nur begrenzt beeinflussen kann. **Harte Rahmenbedingungen** sind nicht verhandelbar; sie gelten unabhängig davon, ob sie im Projekt erwünscht sind. So darf beispielsweise eine Open-Source-Lösung den Datenschutz oder die Informationssicherheit nicht verletzen, auch wenn sie an anderer Stelle Mehrwert schafft. **Weiche Rahmenbedingungen** sind gegeben, lassen sich aber mit Aufwand verändern, etwa ein Budget, das aufgestockt, oder eine Frist, die verschoben werden kann. Harte Rahmenbedingungen gehören ins Zielbild, weil sie den Lösungsraum begrenzen: Sie sind die «nicht verhandelbaren Anforderungen», die später im [Werteversprechen](../werteversprechen/) jeder Anspruchsgruppe zugesichert werden. Weiche Rahmenbedingungen halten wir fest, damit später nachvollziehbar ist, auf welchen Annahmen das Zielbild beruht.
+7. **Eine bewusste Nicht-Zielsetzung festhalten.** Was gehört ausdrücklich nicht zum Vorhaben? Eine klare Abgrenzung verhindert, dass Erwartungen entstehen, die das Vorhaben nicht erfüllen will (Krapf & Geiger, 2026b, Folie 20).
+8. **Kurzform formulieren.** In der Umsetzung kann es helfen, sich zu limitieren. Es sollte möglich sein, alle wichtigen Konzepte in höchstens drei Sätzen zu beschreiben. Um so viel Inhalt in diese Kurzform zu reduzieren, ist ein tiefes Verständnis nötig. Als Test kann das Zielbild einer nicht beteiligten Person gezeigt werden. Wenn diese daraus Zeitpunkt, Anspruchsgruppen und Wirkung benennen kann – und erkennt, dass keine Lösung vorgegeben ist –, ist das Zielbild bereits nicht schlecht.
+9. **Prüfen und verabschieden.** Das Zielbild mit dem Zielbild-Check prüfen, den relevanten Anspruchsgruppen vorstellen und von der zuständigen Rolle freigeben lassen. Ein Review-Termin stellt sicher, dass später anhand der Indikatoren geprüft wird, ob das Zielbild erreicht wird oder angepasst werden muss (siehe [«Wirkung messen»](../indikatoren-lernen/)).
 
 <Figure
 	src={ablaufZielbild}
@@ -30,65 +73,17 @@ Wenn das Zielbild formuliert ist, müssen folgende Punkte geklärt sein:
 	caption="Ablauf: von der Ausgangslage zum verabschiedeten Zielbild"
 />
 
-## Konzept
+## Werkzeug / Entscheidungshilfe
 
-### Was ist ein Zielbild?
-
-Ein Zielbild beschreibt den angestrebten Zustand nach der Transformation. Es ist so konkret, dass es Orientierung für Entscheidungen gibt, ohne einen Lösungsweg vorzugeben. Kotter (2012) beschreibt eine Vision als ein Bild der Zukunft, das zugleich erklärt, weshalb es sich lohnt, diese Zukunft anzustreben. Das Zielbild übernimmt diesen Gedanken, ist aber enger gefasst: Es bezieht sich auf einen klar abgegrenzten Bereich, nennt einen Zeithorizont und lässt sich überprüfen.
-
-Im Wissensmanagement entspricht das Zielbild den Wissenszielen nach [Probst, Raub und Romhardt (2012)](https://doi.org/10.1007/978-3-8349-4563-1). Wissensziele geben den Aktivitäten des Wissensmanagements eine Richtung und bilden den Massstab, an dem sich deren Erfolg später bewerten lässt.
-
-| Begriff | Leitfrage | Beispiel |
-|---|---|---|
-| Vision | Wofür stehen wir langfristig? | «Wissen ist bei uns für alle zugänglich.» |
-| Zielbild | Welcher Zustand soll bis wann für wen erreicht sein? | siehe Beispiel unter «Meilensteine und Anwendung» |
-| Indikator | Woran messen wir den Fortschritt? | Nachfragen zu Speicherorten nehmen innerhalb von drei Monaten ab |
-| Lösung | Wie erreichen wir den Zustand? | neue Ablagestruktur im bestehenden System |
-
-Das Zielbild steht zwischen Vision und Lösung. Ist es zu allgemein, gibt es keine Orientierung. Nennt es bereits eine Lösung, schränkt es die Gestaltung unnötig ein.
-
-Die folgenden fünf Bausteine werden der Reihe nach bearbeitet: Ist-Zustand, Soll-Zustand, Wirkung, Veränderung bei betroffenen Gruppen und Qualitätsmerkmale – eingerahmt von den Rahmenbedingungen. Jeder Baustein beantwortet eine der Fragen aus «Ziel der Phase». Das Zielbild-Canvas unter «Werkzeuge & Vorlagen» führt durch alle Bausteine.
-
-### Ist-Zustand
-
-Dieser Punkt beschreibt das bestehende Problem und baut auf dem Kapitel [«Transformationsnotwendigkeit und Kontext»](../transformationsnotwendigkeit/) auf. Im Kontext des Wissensmanagements betrifft das oft die Aspekte von Struktur (Wo wird Information abgelegt?), Zuständigkeiten (Wer kann Information einsehen und bearbeiten?), Wartung (Wer unterhält die Informationen?) und Standards (Wie wird Information abgelegt?). Dies ist die Referenzsituation, an der sich später der Erfolg messen lässt.
-
-### Soll-Zustand
-
-Hier geht es nicht darum, eine Lösung auszuarbeiten, sondern zu beschreiben, wie der Umgang mit Wissen nach der Transformation aussehen soll.
-
-:::note[Beispiel]
-Die Mitarbeitenden wissen, wo bestimmte Dateien gespeichert sind, und kennen die Ansprechpersonen, wenn es bei einer spezifischen Datei ein Problem gibt.
-:::
-
-### Wirkung
-
-Die Wirkung beschreibt, was der veränderte Zustand wem bringt. Wenn wir das Beispiel vom Soll-Zustand weiterführen, könnte das ein Qualitätsgewinn aufgrund wiederverwendbarer Ressourcen sein. Einmal aufwändig erstellte Ressourcen vervielfachen ihren Wert durch erleichterte Mehrfachnutzung.
-
-### Veränderung bei betroffenen Gruppen
-
-Dieser Aspekt erläutert, wie die Wirkung sich bei Anspruchsgruppen konkret manifestiert. Wenn die Wirkung Qualitätssteigerung ist, kann die Veränderung bei betroffenen Gruppen eine verkürzte Einarbeitung von Neueintretenden sein.
-
-### Qualitätsmerkmale
-
-Basierend auf dem Ist-Zustand müssen hier konkret messbare Grössen definiert werden. Dazu gehört ein fixer Zeithorizont, der auch in der Kommunikation essenziell ist.
-
-Von der Aussage zur Messung führen drei Stufen: Ein **Qualitätsmerkmal** beschreibt, was am Soll-Zustand gut sein soll – zum Beispiel «Neueintretende arbeiten sich schneller ein». Daraus leiten wir eine **überprüfbare Anforderung** ab, die sich beurteilen lässt: «Es gibt weniger Nachfragen zu Speicherorten.» Der **Indikator** legt schliesslich fest, womit und bis wann gemessen wird: die Anzahl Nachfragemails zu Speicherorten pro Monat, mit einer Abnahme innerhalb von drei Monaten nach Einführung des neuen Systems. Gezählt wird durch die Ansprechpersonen selbst, die eingehende Nachfragen festhalten – nicht durch eine Auswertung fremder Postfächer.
-
-Als Prüfhilfe eignen sich die SMART-Kriterien (Doran, 1981). Ein Qualitätsmerkmal ist spezifisch, messbar, einer verantwortlichen Person zugeordnet, realistisch und terminiert.
+### Zielbild-Canvas
 
 <Figure
-	src={messkaskade}
-	alt="Dreistufige Kaskade vom Qualitätsmerkmal «Neueintretende arbeiten sich schneller ein» über die überprüfbare Anforderung «Weniger Nachfragen zu Speicherorten» zum Indikator «Anzahl Nachfragemails zu Speicherorten pro Monat». Eine Zeitachse zeigt Ausgangswert, Einführung, Messung nach drei Monaten und Review-Termin."
-	caption="Vom Qualitätsmerkmal zum messbaren Indikator"
+	src={zielbildCanvas}
+	alt="Vorlage mit fünf Bausteinen eines Zielbilds (Ist-Zustand, Soll-Zustand, Wirkung, Veränderung bei Gruppen, Qualitätsmerkmale) innerhalb der Rahmenbedingungen. Alle Bausteine fliessen in eine Kurzform von höchstens drei Sätzen mit Zeitpunkt, Wirkung und Anspruchsgruppen, ohne Lösung."
+	caption="Zielbild-Canvas: von den Bausteinen zur Kurzform"
 />
 
-### Rahmenbedingungen und nicht verhandelbare Anforderungen
-
-Rahmenbedingungen sind die Bedingungen, unter denen die Transformation stattfindet und die das Projekt selbst nicht oder nur begrenzt beeinflussen kann. Wir unterscheiden zwei Arten:
-
-- **Harte Rahmenbedingungen** sind nicht verhandelbar. Sie gelten unabhängig davon, ob sie im Projekt erwünscht sind. So darf beispielsweise eine Open-Source-Lösung den Datenschutz oder die Informationssicherheit nicht verletzen, auch wenn sie an anderer Stelle Mehrwert schafft.
-- **Weiche Rahmenbedingungen** sind gegeben, lassen sich aber mit Aufwand verändern, etwa ein Budget, das aufgestockt, oder eine Frist, die verschoben werden kann.
+### Rahmenbedingungen sammeln
 
 | Bereich | Beispiele im Wissensmanagement | Art |
 |---|---|---|
@@ -97,22 +92,59 @@ Rahmenbedingungen sind die Bedingungen, unter denen die Transformation stattfind
 | Technisch | bestehende Systeme, Vorgaben der Informatik, Schnittstellen | hart oder weich |
 | Kulturell | gewohnte Arbeitsweisen, Bereitschaft, Wissen zu teilen | weich |
 
-Harte Rahmenbedingungen gehören ins Zielbild, weil sie den Lösungsraum begrenzen: Sie sind die «nicht verhandelbaren Anforderungen», die später im [Werteversprechen](../werteversprechen/) jeder Anspruchsgruppe zugesichert werden. Weiche Rahmenbedingungen halten wir fest, damit später nachvollziehbar ist, auf welchen Annahmen das Zielbild beruht. Die vollständige Analyse des Umfelds erfolgt im Kapitel [«Transformationsnotwendigkeit und Kontext»](../transformationsnotwendigkeit/).
+### Vom Qualitätsmerkmal zum Indikator
 
-**Bewusste Unschärfe.** Berührt das Vorhaben Spannungsfelder aus Kapitel 1, kann es sinnvoll sein, das Zielbild an dieser Stelle bewusst etwas offen zu formulieren, damit verschiedene Anspruchsgruppen es mittragen können – strategische Ambiguität (Eisenberg, 1984). Unschärfe ist nützlich, solange festgehalten ist, wo sie gewollt ist und bis wann sie aufgelöst wird. Nicht offen bleiben dürfen die harten Rahmenbedingungen.
+<Figure
+	src={messkaskade}
+	alt="Dreistufige Kaskade vom Qualitätsmerkmal «Weniger Handarbeit beim Codieren» über die überprüfbare Anforderung «Nachcodier-Zeit mindestens 30 % tiefer» zum Indikator «Stunden Nachcodierung pro Umfrage, verglichen mit der letzten vergleichbaren Umfrage». Daneben die SMART-Kriterien als Prüfhilfe. Eine Zeitachse zeigt Ausgangswert, Pilot, Messung am Go/No-Go-Entscheid (M4) und Review (M5)."
+	caption="Vom Qualitätsmerkmal zum messbaren Indikator, am Anwendungsfall"
+/>
 
-## Meilensteine und Anwendung
+### Zielbild-Check
 
-In der Umsetzung kann es helfen, sich zu limitieren. Es sollte möglich sein, alle wichtigen Konzepte in höchstens drei Sätzen zu beschreiben.
-Um so viel Inhalt in diese Kurzform zu reduzieren, ist ein tiefes Verständnis nötig. Als Test kann das Zielbild einer nicht beteiligten Person gezeigt werden. Wenn diese daraus Zeitpunkt, Anspruchsgruppen und Wirkung benennen kann – und erkennt, dass keine Lösung vorgegeben ist –, ist das Zielbild bereits nicht schlecht.
+Eigene Zusammenstellung nach dem strategischen Dreieck von Moore (Krapf & Geiger, 2026a, Folie 32) und den Kriterien für gute Zielbilder (Krapf & Geiger, 2026b, Folien 16–18):
 
-:::note[Beispiel für ein vollständiges Zielbild]
-Bis Ende 2027 finden die Mitarbeitenden der Abteilung X Vorlagen und Fachdokumente an einem bekannten Ort und wissen, wer dafür zuständig ist. Neueintretende erledigen dadurch nach zwei Wochen Standardaufgaben selbstständig, und einmal erstellte Ressourcen werden mehrfach genutzt. Datenschutz, Informationssicherheit und Archivierungspflichten bleiben dabei gewahrt.
+| Kriterium | Prüffrage |
+|---|---|
+| wünschenswert | Löst das Zielbild ein Problem der Anspruchsgruppen und stiftet es einen öffentlichen Wert? |
+| legitim | Wird es von den Entscheidenden gestützt, und bleiben die nicht verhandelbaren Anforderungen gewahrt? |
+| machbar | Hat die Organisation die Kapazität, es umzusetzen? |
+| überprüfbar | Hat jedes Qualitätsmerkmal mindestens eine überprüfbare Anforderung und einen Indikator? |
+| lösungsoffen | Kommt das Zielbild ohne bestimmte Technologie oder Lösung aus? |
+
+## Beispiel aus dem Anwendungsfall
+
+:::note[Beispiel: Wiederverwendbare Umfrage-Ressourcen]
+| Baustein | Anwendungsfall |
+|---|---|
+| Ist-Zustand | Tools, Code und Lookup-Tabellen liegen lokal oder nur in kleinen Einheiten geteilt; es gibt keinen gemeinsamen Ort. Wissen hängt an Personen. Gleiche Abläufe werden mehrfach erledigt, etwa Lookup-Tabellen für Beruf oder Studienfach für jede Umfrage neu. Ohne Lookup entstehen Freitextantworten, die aufwändig nachcodiert werden müssen. |
+| Warum jetzt? | Eine grosse nationale Umfrage wird gerade aufgegleist: Jetzt aufgebaut, lässt sich das Ergebnis sofort nutzen. |
+| Soll-Zustand | Wiederverwendbare Ressourcen liegen an einem gemeinsamen, bekannten Ort, und es ist klar, wer sie pflegt. |
+| Wirkung | Zeit gespart, kaum noch manuelles Nachcodieren; mehr Zeit und vergleichbare Daten für die Forschung. |
+| Veränderung bei Gruppen | Hilfsassistenzen codieren weniger von Hand; Doktorierende übernehmen geprüfte Ressourcen; Neueintretende arbeiten sich schneller ein. |
+| Qualitätsmerkmale | weniger Handarbeit beim Codieren (Indikator: Stunden Nachcodierung pro Umfrage); Wiederverwendung (Anteil neuer Umfragen, die bestehende Lookup-Tabellen nutzen) |
+| Harte Rahmenbedingungen | Datenschutz; qualitative Belastbarkeit: Ressourcen sind geprüft, dokumentiert und versioniert |
+| Weiche Rahmenbedingungen | Arbeitszeit für die Pflege, Bereitschaft zum Teilen |
+| Nicht-Zielsetzung | Geteilt werden Werkzeuge (Code, Lookup-Tabellen, Vorlagen), keine Umfragedaten. |
+
+**Kurzform:** Bis Ende 2027 finden die Mitarbeitenden des Instituts wiederverwendbare Ressourcen für Umfragen – Lookup-Tabellen, Code und Tools – an einem gemeinsamen, bekannten Ort und wissen, wer sie pflegt. Neue Umfragen bauen auf diesen geprüften Ressourcen auf, statt sie neu zu erstellen, und Neueintretende arbeiten sich schneller ein. Datenschutz und die qualitative Belastbarkeit der Ressourcen bleiben gewahrt.
+
+- **Check:** Zeitpunkt (Ende 2027), Anspruchsgruppen (Mitarbeitende, Neueintretende), Wirkung (Wiederverwendung, schnellere Einarbeitung) und harte Rahmenbedingungen sind genannt. Eine Lösung gibt das Zielbild nicht vor: Autocomplete und Synonymlisten kommen erst in den Anforderungen (Kapitel 5) vor.
+- **Bewusste Unschärfe:** «wissen, wer sie pflegt» lässt offen, ob jede Professur ihre Ressourcen selbst pflegt oder ob es zentrale Ressourcen-Verantwortliche gibt. Aufgelöst wird das beim Go/No-Go-Entscheid (M4), zusammen mit der Freigabe der Pflegezeit.
 :::
 
-Das Beispiel nennt einen Zeitpunkt (Ende 2027), die Anspruchsgruppen (Mitarbeitende, Neueintretende), die Wirkung (Mehrfachnutzung, schnellere Einarbeitung) und die harten Rahmenbedingungen. Eine Lösung, etwa ein bestimmtes System, gibt es nicht vor.
+## Typische Fehler
 
-Diese Meilensteine dienen als Hilfe zur Selbsteinschätzung, ob der Schritt Zielbild komplett ist. Der Review-Termin im letzten Meilenstein stellt sicher, dass später anhand der Indikatoren geprüft wird, ob das Zielbild erreicht wird oder angepasst werden muss (siehe [«Wirkung messen»](../indikatoren-lernen/)).
+- Eine Lösung statt eines Zielbilds formulieren («Wir führen System X ein»).
+- So allgemein bleiben, dass das Zielbild keine Entscheidung mehr leitet; dann ist es eine Vision.
+- Anspruchsgruppen oder rechtliche Anforderungen weglassen.
+- Keinen Zeithorizont nennen.
+- Qualitätsmerkmale ohne Ausgangswert festlegen; dann lässt sich keine Veränderung zeigen.
+- Unschärfe stehen lassen, ohne festzuhalten, bis wann sie aufgelöst wird.
+
+## Prüfen und weiter
+
+Diese Meilensteine dienen als Hilfe zur Selbsteinschätzung, ob der Schritt Zielbild komplett ist.
 
 <Milestones
 	id="zielbild"
@@ -128,7 +160,7 @@ Diese Meilensteine dienen als Hilfe zur Selbsteinschätzung, ob der Schritt Ziel
 			details: [
 				'Zielbild ist in höchstens drei Sätzen formuliert mit Zeitpunkt, Wirkung und Anspruchsgruppen',
 				'Hilfsschritt: Zielbild ist als kurze Geschichte in einer Anwendungssituation beschrieben.',
-				'Abgeschlossen, wenn das Zielbild keine Lösung vorgibt, Wirkung und Anspruchsgruppen nennt und es vom Kernteam akzeptiert ist',
+				'Abgeschlossen, wenn das Zielbild keine Lösung vorgibt, Wirkung und Anspruchsgruppen nennt, eine bewusste Nicht-Zielsetzung festgehalten ist und es vom Kernteam akzeptiert ist',
 			],
 		},
 		{
@@ -142,22 +174,10 @@ Diese Meilensteine dienen als Hilfe zur Selbsteinschätzung, ob der Schritt Ziel
 			label: 'Zielbild prüfen und verabschieden',
 			details: [
 				'Das Zielbild ist verbindlich und bei den relevanten Anspruchsgruppen verankert',
-				'Abgeschlossen, wenn das Zielbild den relevanten Anspruchsgruppen vorgestellt wurde, die entscheidende Stelle es freigegeben hat und ein Review-Termin feststeht',
+				'Abgeschlossen, wenn das Zielbild den Zielbild-Check besteht, den relevanten Anspruchsgruppen vorgestellt wurde, die zuständige Rolle oder das zuständige Gremium es freigegeben hat und ein Review-Termin feststeht',
 			],
 		},
 	]}
-/>
-
-## Werkzeuge & Vorlagen
-
-- Zielbild-Canvas: Vorlage mit den fünf Bausteinen und der Kurzform in höchstens drei Sätzen
-- Stakeholder-Map (Einfluss × Interesse), aus dem Kapitel [«Anspruchsgruppen und Bedürfnisse»](../anspruchsgruppen-stakeholder/)
-- SMART-Kriterien zur Prüfung der Qualitätsmerkmale
-
-<Figure
-	src={zielbildCanvas}
-	alt="Vorlage mit fünf Bausteinen eines Zielbilds (Ist-Zustand, Soll-Zustand, Wirkung, Veränderung bei Gruppen, Qualitätsmerkmale) innerhalb der Rahmenbedingungen. Alle Bausteine fliessen in eine Kurzform von höchstens drei Sätzen mit Zeitpunkt, Wirkung und Anspruchsgruppen, ohne Lösung."
-	caption="Zielbild-Canvas: von den Bausteinen zur Kurzform"
 />
 
 ## Quellen
@@ -165,4 +185,6 @@ Diese Meilensteine dienen als Hilfe zur Selbsteinschätzung, ob der Schritt Ziel
 - Doran, G. T. (1981). There's a S.M.A.R.T. way to write management's goals and objectives. *Management Review, 70*(11), 35–36.
 - Eisenberg, E. M. (1984). Ambiguity as strategy in organizational communication. *Communication Monographs, 51*(3), 227–242.
 - Kotter, J. P. (2012). *Leading change*. Harvard Business Review Press.
+- Krapf, J., & Geiger, C. (2026a). *Transformation, Innovation und Public Sector* [Folien, On-Campus-Session 1, 24.09.2026]. Grundlagen Transformation, MSc Digital Government, BFH.
+- Krapf, J., & Geiger, C. (2026b). *Auf dem Weg zum Playbook* [Folien, On-Campus-Session 1, 24.09.2026]. Grundlagen Transformation, MSc Digital Government, BFH.
 - Probst, G., Raub, S. & Romhardt, K. (2012). *Wissen managen: Wie Unternehmen ihre wertvollste Ressource optimal nutzen* (7. Aufl.). Springer Gabler. [https://doi.org/10.1007/978-3-8349-4563-1](https://doi.org/10.1007/978-3-8349-4563-1)
